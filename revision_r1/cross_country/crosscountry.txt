@@ -1,0 +1,47 @@
+Cross-country popular-host comparison. CrUX country lists Aug 2026, rank <= 10,000, hosts under the national ccTLD.
+Scan: one vantage (AS9551, KMUTT, Bangkok), 11 Nov 2026; hosts whose DNS failed in pass 1 were rescanned the same day. Brackets = 95% CI, cluster bootstrap over registrable domains.
+
+country      selected  reach            PQ, all reachable  CDN share                     PQ | CDN                   PQ | other
+Thailand         1053    987  405/987   41.0% [37.1-45.2]      30.3%  285/299   95.3% [92.7-97.4]  120/688   17.4% [14.2-21.0]
+Singapore        1376   1365  962/1365  70.5% [67.4-73.8]      57.7%  764/788   97.0% [95.6-98.1]  198/577   34.3% [29.6-39.5]
+Malaysia         2167   1881  852/1881  45.3% [41.3-49.4]      33.9%  614/637   96.4% [94.7-97.8]  238/1244  19.1% [16.0-22.5]
+Indonesia        1323   1166  585/1166  50.2% [42.8-58.2]      39.4%  436/459   95.0% [91.6-97.3]  149/707   21.1% [17.5-25.2]
+Vietnam          2471   2206  725/2206  32.9% [29.9-35.9]      22.1%  462/488   94.7% [92.5-96.7]  263/1718  15.3% [13.0-17.9]
+Philippines      1234   1143  633/1143  55.4% [50.9-59.6]      44.3%  440/506   87.0% [83.3-90.3]  193/637   30.3% [24.6-36.6]
+Japan            5203   5043 2492/5043  49.4% [46.6-52.2]      40.8% 1935/2059  94.0% [92.5-95.2]  557/2984  18.7% [16.0-22.2]
+South Korea      3378   3071  511/3071  16.6% [14.9-18.4]      11.6%  334/357   93.6% [90.6-96.4]  177/2714   6.5% [ 5.4- 7.7]
+Germany          4411   4333 2315/4333  53.4% [51.8-55.1]      36.7% 1473/1592  92.5% [91.2-93.9]  842/2741  30.7% [28.7-32.8]
+
+Government and academic second-level domains
+country      gov SLD                          PQ gov  CDN share gov edu SLD                        PQ edu  CDN share edu
+Thailand     go.th       105/340   30.9% [24.1-38.6]          23.8% ac.th      48/155   31.0% [21.9-40.1]          15.5%
+Singapore    gov.sg      174/204   85.3% [79.5-90.8]          77.5% edu.sg     80/149   53.7% [43.2-67.4]          44.3%
+Malaysia     gov.my       80/424   18.9% [13.5-25.4]          13.0% edu.my     79/254   31.1% [17.2-48.0]          23.6%
+Indonesia    go.id       105/315   33.3% [23.9-45.0]          17.1% ac.id      86/242   35.5% [28.7-43.7]          28.5%
+Vietnam      gov.vn        6/117    5.1% [ 1.6- 9.9]           0.9% edu.vn    104/476   21.8% [16.7-27.4]          14.1%
+Philippines  gov.ph       96/188   51.1% [38.1-66.4]          34.0% edu.ph    103/209   49.3% [39.5-58.9]          36.8%
+Japan        go.jp/lg.jp  123/194   63.4% [53.5-72.8]          51.0% ac.jp      14/28    50.0% [28.0-66.7]          35.7%
+South Korea  go.kr        16/344    4.7% [ 1.6- 8.1]           0.0% ac.kr      13/264    4.9% [ 2.1- 8.5]           1.1%
+Germany      -                                     -              - -                                   -              -
+
+How much of the between-country spread does CDN share explain?
+   pooled PQ rate inside CDNs 93.8%, outside 19.5%
+   Thailand     actual  41.0%  predicted from CDN share alone  42.0%  residual  -1.0 pp
+   Singapore    actual  70.5%  predicted from CDN share alone  62.4%  residual  +8.0 pp
+   Malaysia     actual  45.3%  predicted from CDN share alone  44.7%  residual  +0.6 pp
+   Indonesia    actual  50.2%  predicted from CDN share alone  48.8%  residual  +1.4 pp
+   Vietnam      actual  32.9%  predicted from CDN share alone  36.0%  residual  -3.1 pp
+   Philippines  actual  55.4%  predicted from CDN share alone  52.4%  residual  +2.9 pp
+   Japan        actual  49.4%  predicted from CDN share alone  49.9%  residual  -0.5 pp
+   South Korea  actual  16.6%  predicted from CDN share alone  28.2%  residual -11.5 pp
+   Germany      actual  53.4%  predicted from CDN share alone  46.8%  residual  +6.6 pp
+   between-country variance in PQ rate explained by CDN share alone: R^2 = 0.86; actual range 16.6-70.5%
+
+Rank buckets (all countries pooled): PQ | CDN and PQ | other
+   top   1000: CDN 851/927 (91.8%) | other 280/1215 (23.0%)
+   top   5000: CDN 2817/2988 (94.3%) | other 1169/5486 (21.3%)
+   top  10000: CDN 3075/3270 (94.0%) | other 1288/7309 (17.6%)
+
+Reachable hosts by scan pass: th 987/0, sg 1365/0, my 1880/1, id 1165/1, vn 2205/1, ph 1142/1, jp 2975/2068, kr 0/3071, de 0/4333  (pass 1 / retry)
+
+Thai hosts measured on 3 Oct (NT vantage) and in this scan (KMUTT vantage): 980; same PQ status 923 (94.2%); classical->PQ 45, PQ->classical 12

@@ -1,0 +1,126 @@
+== 1. Agreement between CDN signals (reachable hosts)
+
+ -- web: 320 hosts; paper attribution: 152 CDN-fronted
+    asn_first asn_any header cname : hosts
+        0        0       0      0   : 166
+        1        1       1      0   : 66
+        1        1       1      1   : 61
+        1        1       0      1   : 10
+        0        0       1      1   : 7
+        1        1       0      0   : 4
+        0        0       1      0   : 4
+        0        0       0      1   : 2
+    agreement of asn_first with paper attribution: 309/320 (96.6%)
+    agreement of asn_any   with paper attribution: 309/320 (96.6%)
+    agreement of header    with paper attribution: 306/320 (95.6%)
+    agreement of cname     with paper attribution: 244/320 (76.2%)
+    hosts where two signals name DIFFERENT CDNs: 0
+
+ -- app: (per-host rows withheld; app hostnames are not released)
+ -- popular: 1039 hosts; paper attribution: 361 CDN-fronted
+    asn_first asn_any header cname : hosts
+        0        0       0      0   : 646
+        1        1       1      0   : 185
+        1        1       1      1   : 113
+        0        0       1      1   : 38
+        0        0       0      1   : 32
+        1        1       0      1   : 12
+        0        0       1      0   : 10
+        1        1       0      0   : 3
+    agreement of asn_first with paper attribution: 991/1039 (95.4%)
+    agreement of asn_any   with paper attribution: 991/1039 (95.4%)
+    agreement of header    with paper attribution: 1024/1039 (98.6%)
+    agreement of cname     with paper attribution: 809/1039 (77.9%)
+    hosts where two signals name DIFFERENT CDNs: 2 -> www.thaipbs.or.th ['Imperva', 'Imperva', 'CloudFront', 'Imperva'], www.kfc.co.th ['Akamai', 'Akamai', 'CloudFront', 'Akamai']
+
+== 2. Headline comparisons under alternative CDN attributions
+attribution                                                | web CDN vs other        | web PD CDN-share | PD in CDN / other | popular P+I CDN vs other | app svc/content CDN-share
+paper (headers for CloudFront/Akamai, else first-IP ASN)   | 148/152  97.4% vs  6/168  3.6% | PD 16/46 home 125/250 | 16/16 /  0/30 | 98/102  96.1% vs 21/178 11.8% | 19/55 vs 38/56
+first-IP ASN only                                          | 139/141  98.6% vs 15/179  8.4% | PD 15/46 home 116/250 | 15/15 /  1/31 |  80/82  97.6% vs 39/198 19.7% | 14/55 vs 32/56
+any-IP ASN                                                 | 139/141  98.6% vs 15/179  8.4% | PD 15/46 home 116/250 | 15/15 /  1/31 |  80/82  97.6% vs 39/198 19.7% | 14/55 vs 33/56
+headers only                                               | 135/138  97.8% vs 19/182 10.4% | PD 13/46 home 114/250 | 13/13 /  3/33 |  92/96  95.8% vs 27/184 14.7% | 14/55 vs 31/56
+CNAME only                                                 |   78/80  97.5% vs 76/240 31.7% | PD 11/46 home 62/250 | 11/11 /  5/35 |  47/50  94.0% vs 72/230 31.3% | 15/55 vs 19/56
+union: any signal                                          | 148/154  96.1% vs  6/166  3.6% | PD 16/46 home 127/250 | 16/16 /  0/30 | 100/105  95.2% vs 19/175 10.9% | 23/55 vs 41/56
+strict: paper AND >=2 signals                              | 146/148  98.6% vs  8/172  4.7% | PD 16/46 home 121/250 | 16/16 /  0/30 |  94/97  96.9% vs 25/183 13.7% | 18/55 vs 38/56
+
+== 3. Worst case: every host whose signals disagree is moved to the group that most weakens the CDN finding
+   (ambiguous PQ hosts -> 'other', ambiguous classical hosts -> 'CDN')
+   web          ambiguous hosts 27/320 | CDN 126/132 (95.5%) vs other 28/188 (14.9%) | gap 80.6 pp
+   popular P+I  ambiguous hosts 29/280 | CDN 74/79 (93.7%) vs other 45/201 (22.4%) | gap 71.3 pp
+   popular all  ambiguous hosts 95/1039 | CDN 293/320 (91.6%) vs other 112/719 (15.6%) | gap 76.0 pp
+
+== 4. Exceptions under the paper attribution
+
+ -- web: non-CDN but PQ = 6; any other signal says CDN for 0 of them
+      www2.starr.com                             sig=['-', '-', '-', '-']
+      www.mfuhospitalbkk.com                     sig=['-', '-', '-', '-']
+      info.rajburi.org                           sig=['-', '-', '-', '-']
+      www.mnst.go.th                             sig=['-', '-', '-', '-']
+      www.mission-hospital.org                   sig=['-', '-', '-', '-']
+      www.obec.go.th                             sig=['-', '-', '-', '-']
+    CDN-fronted but classical = 4
+      bank-host-28                               sig=['Cloudflare', 'Cloudflare', '-', '-'] server=
+      www.fwd.co.th                              sig=['-', '-', 'CloudFront', '-'] server=volt-adc
+      www.maesot-hospital.com                    sig=['Cloudflare', 'Cloudflare', 'Cloudflare', '-'] server=cloudflare
+      www.royalthaipolice.go.th                  sig=['-', '-', 'Akamai', '-'] server=
+
+ -- popular: non-CDN but PQ = 51; any other signal says CDN for 12 of them
+      www.roojai.com                             sig=['-', '-', '-', 'Akamai']
+      login.kfc.co.th                            sig=['-', '-', '-', 'Akamai']
+      bank-crux-19                               sig=['-', '-', '-', 'Akamai']
+      ebiz.chubbinsured.co.th                    sig=['-', '-', '-', 'Akamai']
+      agency.allianz.co.th                       sig=['-', '-', '-', 'Akamai']
+      healthcare.krungthai-axa.co.th             sig=['-', '-', '-', 'Akamai']
+      bank-crux-25                               sig=['-', '-', '-', 'Akamai']
+      ams.krungthai-axa.co.th                    sig=['-', '-', '-', 'Akamai']
+      www.thailandpost.co.th                     sig=['-', '-', '-', 'Akamai']
+      postbase.thailandpost.co.th                sig=['-', '-', '-', 'Akamai']
+      www.krungthai-axa.co.th                    sig=['-', '-', '-', 'Akamai']
+      ams.chubblife-agency.in.th                 sig=['-', '-', '-', 'Akamai']
+      www.aurora.co.th                           sig=['-', '-', '-', '-']
+      www.google.co.th                           sig=['-', '-', '-', '-']
+      www.ndlp.go.th                             sig=['-', '-', '-', '-']
+      farmer.doae.go.th                          sig=['-', '-', '-', '-']
+      dltv.ac.th                                 sig=['-', '-', '-', '-']
+      translate.google.co.th                     sig=['-', '-', '-', '-']
+      www.renthub.in.th                          sig=['-', '-', '-', '-']
+      m.google.co.th                             sig=['-', '-', '-', '-']
+      m-learning.ru.ac.th                        sig=['-', '-', '-', '-']
+      moodle.rmutsv.ac.th                        sig=['-', '-', '-', '-']
+      saraban-elibrary.rta.mi.th                 sig=['-', '-', '-', '-']
+      globalhouse.co.th                          sig=['-', '-', '-', '-']
+      sso.kmutnb.ac.th                           sig=['-', '-', '-', '-']
+      www.busonlineticket.co.th                  sig=['-', '-', '-', '-']
+      efarmer.doae.go.th                         sig=['-', '-', '-', '-']
+      efiling.led.go.th                          sig=['-', '-', '-', '-']
+      ondemand.ru.ac.th                          sig=['-', '-', '-', '-']
+      reg.up.ac.th                               sig=['-', '-', '-', '-']
+      paymentweb.payment.mpay.ais.th             sig=['-', '-', '-', '-']
+      www.coway.co.th                            sig=['-', '-', '-', '-']
+      lms.crma.ac.th                             sig=['-', '-', '-', '-']
+      www.eucerin.co.th                          sig=['-', '-', '-', '-']
+      goedu.kmitl.ac.th                          sig=['-', '-', '-', '-']
+      enroll.tsu.ac.th                           sig=['-', '-', '-', '-']
+      apdsouth.fisheries.go.th                   sig=['-', '-', '-', '-']
+      admission.reg.cmu.ac.th                    sig=['-', '-', '-', '-']
+      udh-dh.moph.go.th                          sig=['-', '-', '-', '-']
+      www.kstsystem.co.th                        sig=['-', '-', '-', '-']
+      myoffice2569.brm1.go.th                    sig=['-', '-', '-', '-']
+      sasom.co.th                                sig=['-', '-', '-', '-']
+      mpp.sbpac.go.th                            sig=['-', '-', '-', '-']
+      sru.ac.th                                  sig=['-', '-', '-', '-']
+      www.lcbp.co.th                             sig=['-', '-', '-', '-']
+      e-saraban.moi.go.th                        sig=['-', '-', '-', '-']
+      www.sgb.co.th                              sig=['-', '-', '-', '-']
+      registrar.ku.ac.th                         sig=['-', '-', '-', '-']
+      thephub.in.th                              sig=['-', '-', '-', '-']
+      www.reg.cmu.ac.th                          sig=['-', '-', '-', '-']
+      su-mooc.su.ac.th                           sig=['-', '-', '-', '-']
+    CDN-fronted but classical = 7
+      www.watsons.co.th                          sig=['-', '-', 'Akamai', 'Akamai'] server=AkamaiGHost
+      khanthep.in.th                             sig=['Cloudflare', 'Cloudflare', 'Cloudflare', '-'] server=cloudflare
+      eoffice.excise.go.th                       sig=['Cloudflare', 'Cloudflare', 'Cloudflare', 'Cloudflare'] server=cloudflare
+      www.tnews.co.th                            sig=['Cloudflare', 'Cloudflare', 'Cloudflare', '-'] server=cloudflare
+      www.fwd.co.th                              sig=['-', '-', 'CloudFront', '-'] server=volt-adc
+      erp2.sitemcorp.co.th                       sig=['Cloudflare', 'Cloudflare', 'Cloudflare', '-'] server=cloudflare
+      www.bathandbodyworks.co.th                 sig=['Cloudflare', 'Cloudflare', 'Cloudflare', 'Cloudflare'] server=cloudflare

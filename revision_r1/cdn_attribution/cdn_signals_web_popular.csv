@@ -1,0 +1,1360 @@
+sample,host,pq,grp,asn_first,asn_any,header,cname,paper,first_as,server,chain,n_sig,ambiguous
+web,bank-host-23,False,homepage,,,,,,(withheld),(withheld),(withheld),0,False
+web,bank-crux-19,True,homepage,Akamai,Akamai,,Akamai,Akamai,(withheld),(withheld),(withheld),3,True
+web,bank-host-09,False,homepage,,,,,,(withheld),(withheld),(withheld),0,False
+web,bank-host-32,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,(withheld),(withheld),(withheld),3,False
+web,bank-host-04,True,homepage,,,CloudFront,CloudFront,CloudFront,(withheld),(withheld),(withheld),2,True
+web,bank-host-02,True,b2b,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+web,bank-crux-35,False,homepage,,,,,,(withheld),(withheld),(withheld),0,False
+web,bank-host-31,True,homepage,Akamai,Akamai,,Akamai,Akamai,(withheld),(withheld),(withheld),3,True
+web,bank-host-17,False,homepage,,,,,,(withheld),(withheld),(withheld),0,False
+web,bank-host-26,False,homepage,,,,,,(withheld),(withheld),(withheld),0,False
+web,bank-host-03,True,homepage,Akamai,Akamai,Akamai,Akamai,Akamai,(withheld),(withheld),(withheld),4,False
+web,bank-host-27,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,(withheld),(withheld),(withheld),3,False
+web,bank-crux-30,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+web,bank-host-21,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+web,bank-host-22,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+web,bank-host-25,False,homepage,,,,,,(withheld),(withheld),(withheld),0,False
+web,bank-crux-27,True,homepage,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,(withheld),(withheld),(withheld),4,False
+web,bank-host-19,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+web,bank-crux-28,False,homepage,,,,,,(withheld),(withheld),(withheld),0,False
+web,bank-host-10,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+web,bank-crux-29,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+web,bank-host-28,False,homepage,Cloudflare,Cloudflare,,,Cloudflare,(withheld),(withheld),(withheld),2,True
+web,bank-host-33,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,(withheld),(withheld),(withheld),3,False
+web,bank-host-29,True,homepage-redirect,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,(withheld),(withheld),(withheld),3,False
+web,bank-crux-03,False,homepage,,,,,,(withheld),(withheld),(withheld),0,False
+web,bank-host-20,False,staff,,,,,,(withheld),(withheld),(withheld),0,False
+web,bank-crux-10,False,homepage,,,,,,(withheld),(withheld),(withheld),0,False
+web,bank-crux-01,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+web,bank-host-24,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,(withheld),(withheld),(withheld),3,False
+web,bank-host-13,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+web,bank-host-11,True,public-data,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+web,bank-host-08,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+web,www.tlife.co.th,False,homepage,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,,,0,False
+web,onlinesale.tlife.co.th,False,public-data,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,,,0,False
+web,www.prudential.co.th,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,vp5x6o7.x.incapdns.net,4,False
+web,online.prudential.co.th,False,public-data,,,,,,"AMAZON-02 - Amazon.com, Inc., US",,saas-sg-prd-alb-wan-tenant-553141033.ap-southeast-1.elb.amazonaws.com,0,False
+web,services.prudential.co.th,True,b2b,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,99oajkx.impervadns.net,4,False
+web,www.tokiomarine.com,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Apache,fhh4u6g.x.incapdns.net,4,False
+web,www.philliplife.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,online.philliplife.com,False,public-data,,,,,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",nginx/1.24.0 (Ubuntu),,0,False
+web,iservice.philliplife.com,False,public-data,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,Microsoft-IIS/8.5,,0,False
+web,www.krungthai-axa.co.th,True,homepage,Akamai,Akamai,,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",,www.krungthai-axa.co.th.edgekey.net e180225.b.akamaiedge.net,3,True
+web,www.rabbitlife.co.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.thailife.com,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,zlmr2cr.ng.impervadns.net,4,False
+web,www.thairelife.co.th,False,homepage,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,,app440258.prod.cudawaas.com waas-prod-app-85e60bb674a7315be01b86e3594db8f5.traff,0,False
+web,www.fwd.co.th,False,homepage,,,CloudFront,,CloudFront,"F5 - F5 Networks SARL, FR",volt-adc,ves-io-28a4aa66-145c-49c2-8de6-e2f708e4e577.ac.vh.ves.io,1,True
+web,www.dhipayalife.co.th,False,homepage,,,,,,INET-TH-AS - Internet Thailand Company L,Microsoft-IIS/10.0,,0,False
+web,www.tiplife.com,True,homepage-redirect,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,qcwr6rh.ng.impervadns.net,4,False
+web,www.southeastlife.co.th,False,homepage,,,,,,"HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK",,bcf8f77b93d04cc2b2abfe71b008a44d.vip1.huaweicloudwaf.com,0,False
+web,www.chubb.com,True,homepage,Akamai,Akamai,Akamai,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",AkamaiGHost,www.chubb.com.edgekey.net e7494.dscb.akamaiedge.net,4,False
+web,apac.myaccount.chubb.com,True,public-data,Akamai,Akamai,,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",,apac.myaccount.chubb.com.edgekey.net e346938.dscb.akamaiedge.net,3,True
+web,www.muangthai.co.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.muangthai.co.th.cdn.cloudflare.net,4,False
+web,samsunglife.co.th,False,homepage,,,,,,NTPCL-AS-AP - National Telecom Public Co,Microsoft-IIS/8.5,,0,False
+web,customer.samsunglife.co.th,False,public-data,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,Apache,,0,False
+web,www.builife.com,False,homepage,,,,,,METRABYTE-TH - 453 Ladplacout Jorakhaebu,nginx,,0,False
+web,www.aia.co.th,True,homepage,Akamai,Akamai,Akamai,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",AkamaiGHost,aia.com.edgekey.net e40391.x.akamaiedge.net,4,False
+web,iservice.aia.co.th,True,b2b,Akamai,Akamai,Akamai,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",AkamaiGHost,aia.com.edgekey.net e40391.x.akamaiedge.net,4,False
+web,agent.aia.co.th,False,staff,,,,,,"F5 - F5 Networks SARL, FR",volt-adc,ves-io-59c1e828-1b7a-477e-b9d0-5584f240576e.ac.vh.ves.io,0,False
+web,www.healthcare.aia.co.th,True,institutional-data,Akamai,Akamai,Akamai,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",AkamaiGHost,www.healthcare.aia.co.th.edgekey.net e118055.a.akamaiedge.net,4,False
+web,irpas.aia.co.th,False,public-data,,,,,,"F5 - F5 Networks SARL, FR",volt-adc,ves-io-9d2199f8-2456-4604-9dd2-d3668dbece45.ac.vh.ves.io,0,False
+web,www.kwilife.com,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",elb,ks9irzi.impervadns.net,4,False
+web,generali.co.th,True,homepage,Imperva,Imperva,Imperva,,Imperva,"INCAPSULA - Incapsula Inc, US",,,3,False
+web,gen-click.generali.co.th,True,public-data,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,mxbe6o2.impervadns.net,4,False
+web,webapp2.generali.co.th,True,b2b,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,r9ye445.impervadns.net,4,False
+web,www.azay.co.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.azay.co.th.cdn.cloudflare.net,4,False
+web,www.sahalife.co.th,False,homepage,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,nginx,,0,False
+web,www.ocean.co.th,False,homepage,,,,,,"UIH-BBB-AS-AP - UIH, TH",nginx,prdocean.waf-cybertron.com,0,False
+web,iservice.ocean.co.th,False,public-data,,,,,,INET-TH-AS - Internet Thailand Company L,Oceanlife,,0,False
+web,www.siamsmileinsurance.co.th,False,homepage,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,nginx,,0,False
+web,www.mittare.com,False,homepage,,,,,,COMNET-TH - KSC Commercial Internet Co. ,,,0,False
+web,e-training.mittare.com,False,staff,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,nginx,,0,False
+web,www.thaihealth.co.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,jaymartinsurance.co.th,True,homepage,Imperva,Imperva,,,Imperva,"INCAPSULA - Incapsula Inc, US",,,2,True
+web,www.jaymartinsurance.co.th,True,homepage-redirect,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Microsoft-IIS/10.0,dgld6yr.impervadns.net,4,False
+web,www.thaivivat.co.th,False,homepage,,,,,,"AMAZON-02 - Amazon.com, Inc., US",hide,,0,False
+web,www.aig.co.th,True,homepage,,,CloudFront,,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",Apache,cdnsites.dmpprodapps.net,1,True
+web,www2.starr.com,True,homepage,,,,,,"AMAZON-AES - Amazon.com, Inc., US",,go.pardot.com app-ue1-public.fe.pardot.com,0,False
+web,www.viriyah.co.th,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,n63m9jx.impervadns.net,4,False
+web,eservice.viriyah.co.th,True,public-data,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,cjddyr3.impervadns.net,4,False
+web,www.navakij.co.th,False,homepage,,,,,,"UIH-BBB-AS-AP - UIH, TH",nginx/1.20.1,,0,False
+web,www.ergo.co.th,False,homepage,,,,,,PROLEXIC-IP-PROTECT - Akamai Internation,Apache/2.4.62 (Red Hat En,,0,False
+web,www.msig-thai.com,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",nginx,xu8xoge.x.incapdns.net,4,False
+web,msigbizlink.msig-thai.com,True,b2b,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",hide,fydyjgt.ng.impervadns.net,4,False
+web,mservices.msig-thai.com,True,public-data,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",hide,yazjjr4.ng.impervadns.net,4,False
+web,jsmart.msig-thai.com,True,public-data,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",nginx,y256ex9.impervadns.net,4,False
+web,insurverse.co.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,insure.insurverse.co.th,True,public-data,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.thanachartinsurance.co.th,False,homepage,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,,,0,False
+web,www.falconinsurance.co.th,False,homepage,,,,,,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",nginx,falconinsurance.co.th,0,False
+web,falconinsurance.co.th,False,homepage-redirect,,,,,,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",nginx,,0,False
+web,www.aioibkkins.co.th,False,homepage,,,,,,AIOI-AS-AP - AIOI BANGKOK INSURANCE PCL.,kong/3.8.0,,0,False
+web,sundayinsurance.co.th,True,homepage,,,CloudFront,,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,,1,True
+web,www.dhipaya.co.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.thaire.co.th,False,homepage,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,,app598620.prod.cudawaas.com waas-prod-app-a416b6effdbec41b80218ca509370238.traff,0,False
+web,www.aianonlife.co.th,False,homepage,,,,,,"F5 - F5 Networks SARL, FR",volt-adc,ves-io-97ff9fbe-8b7a-4bfa-9a03-d6aa905aead3.ac.vh.ves.io,0,False
+web,www.axa.co.th,True,homepage,Akamai,Akamai,,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",,www.axa.co.th.edgekey.net e347106.b.akamaiedge.net,3,True
+web,www.kpi.co.th,False,homepage,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx,,0,False
+web,epolicy.kpi.co.th,False,public-data,,,,,,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",,,0,False
+web,member.kpi.co.th,False,public-data,,,,,,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",,,0,False
+web,www.muangthaiinsurance.com,False,homepage,,,,,,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",,,0,False
+web,www.thaipat.co.th,False,homepage,,,,,,PACIFICINTERNET-AS-AP - Pacific Internet,Microsoft-IIS/10.0,,0,False
+web,www.rvp.co.th,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,628g2kk.ng.impervadns.net,4,False
+web,www.generali.co.th,True,homepage,Imperva,Imperva,,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,kaggqv9.impervadns.net,3,True
+web,www.icare-insurance.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.indara.co.th,False,homepage,,,,,,"HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK",,,0,False
+web,www.charaninsurance.co.th,False,homepage,,,,,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",Apache,,0,False
+web,charaninsurance.co.th,False,homepage-redirect,,,,,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",Apache,,0,False
+web,www.deves.co.th,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Microsoft-IIS/10.0,dly96dm.x.incapdns.net,4,False
+web,www.roojai.com,True,homepage,Akamai,Akamai,,Akamai,Akamai,"AKAMAI-AS - Akamai Technologies, Inc., U",nginx,www.roojai.com.edgekey.net e8671.b.akamaiedge.net,3,True
+web,www.tsi.co.th,False,homepage,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,nginx/1.18.0 (Ubuntu),,0,False
+web,apiservices.tsi.co.th,False,public-data,,,,,,INET-TH-AS - Internet Thailand Company L,Microsoft-IIS/8.5,,0,False
+web,www.union-insurance.com,False,homepage,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Apache/2,,0,False
+web,www.bhi.co.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,bhi.bdms.co.th,True,homepage-redirect,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,bhi.bdms.co.th.cdn.cloudflare.net,4,False
+web,www.ms-ins.co.th,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,pcc9tgy.x.incapdns.net,4,False
+web,www.pacificcrosshealth.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARESPECTRUM - Cloudflare London, ",cloudflare,cdn.webflow.com,3,False
+web,www.sompo.co.th,True,homepage,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,d2k4aucp7aibvo.cloudfront.net,2,True
+web,www.bui.co.th,False,homepage,,,,,,COMNET-TH - KSC Commercial Internet Co. ,nginx,,0,False
+web,www.thaipaiboon.com,False,homepage,,,,,,"AMAZON-02 - Amazon.com, Inc., US",nginx/1.25.5,,0,False
+web,www.bangkokinsurance.com,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,hivzpri.ng.impervadns.net,4,False
+web,bkiws.bangkokinsurance.com,True,unclear,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,v2ira2k.ng.impervadns.net,4,False
+web,tuneprotect.co.th,True,homepage,Imperva,Imperva,Imperva,,Imperva,"INCAPSULA - Incapsula Inc, US",,,3,False
+web,galya.go.th,False,homepage,,,,,,GMO-Z-COM-TH - GMO-Z com NetDesign Holdi,nginx,,0,False
+web,www.galya.go.th,False,homepage-redirect,,,,,,GMO-Z-COM-TH - GMO-Z com NetDesign Holdi,nginx,,0,False
+web,www.navavej.com,False,homepage,,,,,,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",nginx/1.25.3,,0,False
+web,www.vimut.com,False,homepage,,,,,,"AMAZON-02 - Amazon.com, Inc., US",nginx,albvimutwebprod0001-986067887.ap-southeast-1.elb.amazonaws.com,0,False
+web,bangyaihospital.moph.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,bangyaihospital.moph.go.th.cdn.cloudflare.net,4,False
+web,www.ubonrak.co.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.somdet.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.chulalongkornhospital.go.th,False,homepage,,,,,,INET-TH-AS - Internet Thailand Company L,nginx,,0,False
+web,www.vibhavadi.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.nakornthon.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.mthcancer.in.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.bumrungrad.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.bumrungrad.com.cdn.cloudflare.net,4,False
+web,auth.bumrungrad.com,True,public-data,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,bumrungrad.com.cdn.cloudflare.net,4,False
+web,www.pranangklao.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,pranangklaohospital.moph.go.th,True,homepage-redirect,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,pranangklaohospital.moph.go.th.cdn.cloudflare.net,4,False
+web,www.skhospital.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,gtw.skhospital.go.th,True,staff,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,zkbio.skhospital.go.th,True,staff,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.srth.go.th,False,homepage,,,,,,NA,,,0,False
+web,hospital.wu.ac.th,False,homepage,,,,,,NA,nginx,,0,False
+web,www.sbh.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,heart.kku.ac.th,False,homepage,,,,,,SNAKER-AS-AP - Ministry of University Af,nginx,rev-proxy-c00.kku.ac.th,0,False
+web,webappqshc.kku.ac.th,False,institutional-data,,,,,,SNAKER-AS-AP - Ministry of University Af,nginx,rev-proxy-c00.kku.ac.th,0,False
+web,www.nopparat.go.th,False,homepage,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache/2.4.52 (Ubuntu),,0,False
+web,www.mkh.go.th,False,homepage,,,,,,TTBP-AS-AP - Triple T Broadband Public C,nginx,mkh.go.th,0,False
+web,www.loeihospital.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.spph.go.th,False,homepage,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache,,0,False
+web,www.vachiraphuket.go.th,False,homepage,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,Apache,vachiraphuket.go.th,0,False
+web,yanhee.net,False,homepage,,,,,,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",nginx,,0,False
+web,www.yanhee.net,False,homepage-redirect,,,,,,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",nginx,yanhee.net,0,False
+web,smpkhos.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.bangkokhospital.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.gj.mahidol.ac.th,False,homepage,,,,,,"MAHIDOL-BORDER-AS - Mahidol University, ",Microsoft-IIS/10.0,gj.mahidol.ac.th,0,False
+web,www.theptarin.com,False,homepage,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Apache,theptarin.com,0,False
+web,www.suratcancer.go.th,False,homepage,,,,,,SIAMDATA-TH - Siamdata Communication Co.,Apache/2,,0,False
+web,www.bangmodhospital.com,False,homepage,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Apache/2,,0,False
+web,sk.nmd.go.th,False,homepage,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx,,0,False
+web,www.tsm.go.th,False,homepage,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,nginx,,0,False
+web,home.tsm.go.th,True,public-data,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.pmk.ac.th,False,homepage,,,,,,"F5 - F5 Networks SARL, FR",volt-adc,ves-io-69c0aafb-b80d-43f5-aeb8-c83404efefa2.ac.vh.ves.io,0,False
+web,dev34.pmk.ac.th,False,b2b,,,,,,"F5 - F5 Networks SARL, FR",volt-adc,ves-io-06e1beca-248b-4de1-a6eb-e8164fc7f438.ac.vh.ves.io,0,False
+web,wba.pmk.ac.th,False,public-data,,,,,,"F5 - F5 Networks SARL, FR",volt-adc,ves-io-06e1beca-248b-4de1-a6eb-e8164fc7f438.ac.vh.ves.io,0,False
+web,prehn.pmk.ac.th,False,public-data,,,,,,"F5 - F5 Networks SARL, FR",volt-adc,,0,False
+web,www.nonthavej.co.th,False,homepage,,,,,,PACIFICINTERNET-AS-AP - Pacific Internet,Microsoft-IIS/10.0,,0,False
+web,www.saintlouis.or.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.si.mahidol.ac.th,False,homepage,,,,,,"MAHIDOL-BORDER-AS - Mahidol University, ",Microsoft-IIS/10.0,,0,False
+web,www.kasemrad.co.th,True,homepage,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,d374pbckrxj8j0.cloudfront.net,2,True
+web,www.thianfah.org,False,homepage,,,,,,SIAMDATA-TH - Siamdata Communication Co.,nginx,,0,False
+web,smkh.moph.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,smkh.moph.go.th.cdn.cloudflare.net,4,False
+web,rayonghospital.go.th,False,homepage,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Apache/2,,0,False
+web,www.rayonghospital.go.th,False,homepage-redirect,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Apache/2,,0,False
+web,www.mfuhospitalbkk.com,True,homepage,,,,,,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",openresty,sites.readyplanet.net,0,False
+web,www.vejthani.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,hospital.pnu.ac.th,False,homepage,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache/2.4.62 (AlmaLinux),,0,False
+web,info.rajburi.org,True,homepage,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx,venus.rajburi.org,0,False
+web,www.srithanya.go.th,False,homepage,,,,,,TTBP-AS-AP - Triple T Broadband Public C,Apache/2.4.52 (Ubuntu),,0,False
+web,www.vichaiyut.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.nanhospital.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,pth.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,medicine.swu.ac.th,False,homepage,,,,,,"SWU-AS-UNINET - Education Network, TH",Apache/2.4.58 (Win64) Ope,,0,False
+web,pcmc.swu.ac.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,pcmc.swu.ac.th.cdn.cloudflare.net,4,False
+web,bamras.ddc.moph.go.th,False,homepage,,,,,,"JASTEL-NETWORK-IDC - JasTel Network, TH",Apache,,0,False
+web,www.ccit.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.hospital.tu.ac.th,False,homepage,,,,,,NTPCL-AS-AP - National Telecom Public Co,,hospital.tu.ac.th,0,False
+web,hospital.tu.ac.th,False,homepage-redirect,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx,,0,False
+web,tmc.hospital.tu.ac.th,False,public-data,,,,,,THAMMASAT-BORDER-AS - Thammasat Universi,,,0,False
+web,www.bhumibolhospital.rtaf.mi.th,False,homepage,,,,,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",nginx,,0,False
+web,bhumibolhospital.rtaf.mi.th,False,homepage-redirect,,,,,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",nginx,,0,False
+web,www.rajavithi.go.th,False,homepage,,,,,,TTBP-AS-AP - Triple T Broadband Public C,Apache,rajavithi.go.th,0,False
+web,www.mnrh.go.th,False,homepage,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+web,datainfo.mnrh.go.th,False,institutional-data,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,Apache/2.4.48 (Win64) Ope,,0,False
+web,www.ram-hosp.co.th,False,homepage,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,Apache/2.4.67 (Debian),,0,False
+web,www.surinhospital.org,True,homepage,Cloudflare,Cloudflare,,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",,,2,True
+web,www.siphhospital.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.siphhospital.com.cdn.cloudflare.net,4,False
+web,hospital.psu.ac.th,False,homepage,,,,,,PSU-TH-AS-AP - Prince of Songkla Univers,nginx,,0,False
+web,medhr.medicine.psu.ac.th,False,public-data,,,,,,PSU-TH-AS-AP - Prince of Songkla Univers,Apache,meddss.medicine.psu.ac.th,0,False
+web,www.sunpasit.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www1.sunpasit.go.th,True,unclear,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,appointment.sunpasit.go.th,True,public-data,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.crhospital.org,False,homepage,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,Microsoft-IIS/10.0,,0,False
+web,appointonline.crhospital.org,True,public-data,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.tropmedhospital.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.cpa.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.mahachaihospital.com,False,homepage,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,nginx/1.28.2,mahachai-website.azurewebsites.net waws-prod-sg1-063.sip.azurewebsites.windows.n,0,False
+web,www.sukumvithospital.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,rph.co.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.lph.go.th,False,homepage,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache/2.4.58 (Win64) Ope,lph-web-apse7-prod-01-1352137336.ap-southeast-7.elb.amazonaws.com,0,False
+web,www.patonghospital.go.th,False,homepage,,,,,,POP-IDC-TH - POPIDC powered by CSLoxinfo,Apache/2.4.67 (Debian),patonghospital.go.th,0,False
+web,www.hatyaihospital.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,hatyaihospital.moph.go.th,False,homepage-redirect,,,,,,INET-TH-AS - Internet Thailand Company L,nginx,,0,False
+web,www.ktbhos.go.th,False,homepage,,,,,,"AMAZON-02 - Amazon.com, Inc., US",nginx/1.24.0 (Ubuntu),,0,False
+web,www.spr.go.th,False,homepage,,,,,,TTBP-AS-AP - Triple T Broadband Public C,Apache/2.4.58 (Ubuntu),,0,False
+web,www.budhosp.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,hsc.buu.ac.th,False,homepage,,,,,,"UNINET-AS-AP - UNINET-TH, TH",Microsoft-IIS/10.0,hospital.buu.ac.th,0,False
+web,www.sansaihospital.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.vajira.ac.th,False,homepage,,,,Imperva,,"TOT-NET - TOT Public Company Limited, TH",nginx,hiyh4au.ng.impervadns.net,1,True
+web,www.khonkaenram.com,False,homepage,,,,,,"AMAZON-02 - Amazon.com, Inc., US",nginx/1.24.0 (Ubuntu),,0,False
+web,www.chaophya.com,False,homepage,,,,,,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",nginx,chaophya.com,0,False
+web,chaophya.com,False,homepage-redirect,,,,,,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",nginx,,0,False
+web,www.thonburihospital.com,False,homepage,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,nginx/1.24.0 (Ubuntu),,0,False
+web,www.thaksinhospital.com,False,homepage,,,,,,TTBP-AS-AP - Triple T Broadband Public C,openresty,,0,False
+web,www.mnst.go.th,True,homepage,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx/1.30.0,,0,False
+web,www.mission-hospital.org,True,homepage,,,,,,"AMAZON-02 - Amazon.com, Inc., US",LiteSpeed,mission-hospital.org,0,False
+web,www.bkkchristianhosp.th.com,False,homepage,,,,,,COMNET-TH - KSC Commercial Internet Co. ,,,0,False
+web,www.smhkorat.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.manarom.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.ruamjairak.com,False,homepage,,,,,,BANGMODENTERPRISE-TH - Bangmod Enterpris,nginx,ruamjairak.com,0,False
+web,bangpo-hospital.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.sichon-hospital.com,False,homepage,,,,,,GMO-Z-COM-TH - GMO-Z com NetDesign Holdi,Apache,sichon-hospital.com,0,False
+web,www.bkh.co.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.paolohospital.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.somdej.or.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.somdej.or.th.cdn.cloudflare.net,4,False
+web,medicalcenter.mfu.ac.th,False,homepage,,,,,,UNINET-AS-MFU - Mae Fah Luang University,nginx/1.18.0 (Ubuntu),,0,False
+web,carbooking.mch.mfu.ac.th,False,staff,,,,,,UNINET-AS-MFU - Mae Fah Luang University,nginx,,0,False
+web,www.lpch.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.lopburicancer.in.th,False,homepage,,,,,,NTPCL-AS-AP - National Telecom Public Co,Microsoft-IIS/8.5,lopburicancer.in.th,0,False
+web,www.nkp-hospital.go.th,False,homepage,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,XXXXXXXXXXXXXXXXXXXXXXX,,0,False
+web,his.nkp-hospital.go.th,False,public-data,,,,,,TTBP-AS-AP - Triple T Broadband Public C,Microsoft-IIS/8.0,,0,False
+web,www.sanpatonghospital.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,uboncancer.go.th,False,homepage,,,,,,eGov-AS-TH - Ministry of Infomation Comm,nginx/1.26.3 (Ubuntu),,0,False
+web,www.cbh.moph.go.th,False,homepage,,,,,,MOPH-TH-AP - Information Technology Offi,Apache/2.2.15 (CentOS),,0,False
+web,www.ppkhosp.go.th,False,homepage,,,,,,SIAMDATA-TH - Siamdata Communication Co.,Apache/2,,0,False
+web,www.priest-hospital.go.th,False,homepage,,,,,,SYMPHONY-AP-TH - Symphony Communication ,Apache,,0,False
+web,www.childrenhospital.go.th,False,homepage,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,nginx/1.21.6,,0,False
+web,url2.childrenhospital.go.th,False,public-data,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache/2.4.41 (Ubuntu),registry.childrenhospital.go.th,0,False
+web,lerdsin.go.th,False,homepage,,,,,,"TENCENT-NET-AP-CN - Tencent Building, Ke",nginx,,0,False
+web,www.maesot-hospital.com,False,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.rd.go.th,False,homepage,,,,,,"RD-TH-AS-AP - The Revenue Department, TH",Apache,,0,False
+web,efiling.rd.go.th,False,public-data,,,,,,"RD-TH-AS-AP - The Revenue Department, TH",nginx/1.26.1,,0,False
+web,www.dopa.go.th,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Apache,gg4drq7.ng.impervadns.net,4,False
+web,www.sso.go.th,False,homepage,,,,,,SOCIAL-TH - 88/28 Moo 4 Tiwanont Road No,,,0,False
+web,www.nhso.go.th,False,homepage,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache/2.4.62 (Ubuntu),,0,False
+web,eservices.nhso.go.th,False,public-data,,,,,,TOT-LLI-AS-AP - TOT Public Company Limit,,,0,False
+web,ppplatform.nhso.go.th,False,public-data,,,,,,NTPCL-AS-AP - National Telecom Public Co,Microsoft-IIS/10.0,,0,False
+web,vendor.nhso.go.th,False,b2b,,,,,,TOT-LLI-AS-AP - TOT Public Company Limit,,,0,False
+web,ucinfo.nhso.go.th,False,no-personal-data,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+web,eclaim.nhso.go.th,False,institutional-data,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+web,audit.nhso.go.th,False,staff,,,,,,TOT-LLI-AS-AP - TOT Public Company Limit,RomPager/4.07 UPnP/1.0,,0,False
+web,www.dol.go.th,True,homepage,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,436097a4ddd94117942d84f23378e7b7.v1.radwarecloud.net d296fczx6fdat7.cloudfront.n,2,True
+web,www.dlt.go.th,False,homepage,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,,,0,False
+web,www.immigration.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.royalthaipolice.go.th,False,homepage,,,Akamai,,Akamai,GLOBAL-TRANSIT-TOT-IIG-TH - TOT Public C,,,1,True
+web,www.coj.go.th,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Apache,pxk6hbj.ng.impervadns.net,4,False
+web,www.led.go.th,False,homepage,,,,,,"UIH-BBB-AS-AP - UIH, TH",,led.go.th,0,False
+web,www.dbd.go.th,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,kgr9ric.impervadns.net,4,False
+web,www.customs.go.th,False,homepage,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache,,0,False
+web,tariffeservice.customs.go.th,False,no-personal-data,,,,,,ThaiCustoms-AS-AP - Thai Customs Departm,Oracle-HTTP-Server,,0,False
+web,registeronline.customs.go.th,False,public-data,,,,,,ThaiCustoms-AS-AP - Thai Customs Departm,,,0,False
+web,postalbooking.customs.go.th,False,public-data,,,,,,GITS-TH-AS-AP - Government Information T,Apache,,0,False
+web,www.cgd.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.gpf.or.th,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,emvorco.ng.impervadns.net,4,False
+web,mygpf.gpf.or.th,True,public-data,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,3c3n5u9.ng.impervadns.net,4,False
+web,www.nsf.or.th,False,homepage,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache/2.4.6 (CentOS) Ope,,0,False
+web,eservice.nsf.or.th,False,public-data,,,,,,"ORCL-CHICAGO-PP - Oracle Corporation, US",istio-envoy,,0,False
+web,agent-service.nsf.or.th,False,staff,,,,,,COMNET-TH - KSC Commercial Internet Co. ,nginx,,0,False
+web,www.studentloan.or.th,False,homepage,,,,,,GITS-TH-AS-AP - Government Information T,openresty,,0,False
+web,www.mytcas.com,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,student.mytcas.com,True,public-data,Fastly,Fastly,,,Fastly,"FASTLY - Fastly, Inc., US",,,2,True
+web,www.obec.go.th,True,homepage,,,,,,OBEC-AS-AP - Office of the basic educati,openresty,,0,False
+web,e-ocs.obec.go.th,False,public-data,,,,,,SIAMDATA-TH - Siamdata Communication Co.,nginx,,0,False
+web,receipt.obec.go.th,False,staff,,,,,,"AS-VULTR - The Constant Company, LLC, US",nginx/1.24.0 (Ubuntu),,0,False
+web,www.doe.go.th,False,homepage,,,,,,GITS-TH-AS-AP - Government Information T,nginx,,0,False
+web,www.labour.go.th,False,homepage,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+web,itserver15.labour.go.th,False,public-data,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache,,0,False
+web,eservice.labour.go.th,False,unclear,,,,,,NTPCL-AS-AP - National Telecom Public Co,BigIP,,0,False
+web,www.consular.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,consular.mfa.go.th,True,homepage-redirect,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,consular.mfa.go.th.cdn.cloudflare.net,4,False
+web,www.ect.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.dga.or.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.moph.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.moph.go.th.cdn.cloudflare.net,4,False
+web,www.dms.go.th,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Microsoft-IIS/10.0,y3q74mp.ng.impervadns.net,4,False
+web,ddc.moph.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.dmh.go.th,False,homepage,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,Microsoft-IIS/10.0,,0,False
+web,dmh.go.th,False,homepage-redirect,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,Microsoft-IIS/10.0,,0,False
+web,www.fda.moph.go.th,False,homepage,,,,,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",nginx,,0,False
+web,www.dsi.go.th,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",nginx,juik25w.ng.impervadns.net,4,False
+web,www.glo.or.th,False,homepage,,,,,,INET-TH-AS - Internet Thailand Company L,,www.gt.glo.or.th,0,False
+web,www.mof.go.th,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,g4n4ain.ng.impervadns.net,4,False
+web,www.mea.or.th,False,homepage,,,,,,MEA-AS-AP - Metropolitan Electricity Aut,,,0,False
+web,www.pea.co.th,True,homepage,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,61af7fd976b441e885e7ac4a5aa7a6a9.v1.radwarecloud.net debd0u2hjjunk.cloudfront.ne,2,True
+web,eservice.pea.co.th,True,no-personal-data,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,b6a0238a80024c1fab101aad9bb26b08.v1.radwarecloud.net d1v1lo2vq49s1o.cloudfront.n,2,True
+web,sabuyservice.pea.co.th,True,public-data,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,79751fdaed604dc8825aaf75a43095e5.v1.radwarecloud.net d2dptj70bqresl.cloudfront.n,2,True
+web,www.mwa.co.th,False,homepage,,,,Imperva,,MWA-AS-AP - Metropolitan Waterworks Auth,Apache,9sfqymp.ng.impervadns.net,1,True
+web,eservicesapp.mwa.co.th,True,public-data,Imperva,Imperva,,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,oyrumfh.ng.impervadns.net,3,True
+web,www.pwa.co.th,False,homepage,,,,,,PWA-AS-TH - Provincial waterworks author,Microsoft-IIS/8.5,pwa.co.th,0,False
+web,eprocurement.pwa.co.th,False,b2b,,,,,,PWA-AS-TH - Provincial waterworks author,Apache/2,,0,False
+web,eservice.pwa.co.th,False,public-data,,,,,,PWA-AS-TH - Provincial waterworks author,nginx,,0,False
+web,register.pwa.co.th,False,public-data,,,,,,PWA-AS-TH - Provincial waterworks author,nginx,,0,False
+web,customer-application.pwa.co.th,False,public-data,,,,,,PWA-AS-TH - Provincial waterworks author,Apache/2,,0,False
+web,www.thailandpost.co.th,True,homepage,Akamai,Akamai,,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",,thailandpost-coth.edgekey.net e331282.dscb.akamaiedge.net,3,True
+web,www.pdpc.or.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.ncsa.or.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.bot.or.th,True,homepage,Akamai,Akamai,Akamai,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",,www.bot.or.th.edgekey.net e190828.dscb.akamaiedge.net,4,False
+web,www.sec.or.th,True,homepage,Akamai,Akamai,,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",,www.sec.or.th.edgekey.net e194207.b.akamaiedge.net,3,True
+web,www.oic.or.th,True,homepage,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Microsoft-IIS/10.0,r26s488.ng.impervadns.net,4,False
+web,www.etda.or.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,eservice.etda.or.th,True,b2b,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+web,www.nbtc.go.th,True,homepage,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.nbtc.go.th.cdn.cloudflare.net,4,False
+popular,www.railway.co.th,False,N,,,,,,GITS-TH-AS-AP - Government Information T,,,0,False
+popular,bank-crux-05,True,disputed,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+popular,www.aurora.co.th,True,P,,,,,,JASTEL-NETWORK-TH-IDC-AP - JasTel Networ,nginx,,0,False
+popular,unemploy.doe.go.th,False,P,,,,,,GITS-TH-AS-AP - Government Information T,nginx,,0,False
+popular,eworkpermit.doe.go.th,True,P,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,eworkpermit.doe.go.th.cdn.cloudflare.net,4,False
+popular,www.rd.go.th,False,N,,,,,,"RD-TH-AS-AP - The Revenue Department, TH",Apache,,0,False
+popular,www.google.co.th,True,N,,,,,,"GOOGLE - Google LLC, US",gws,,0,False
+popular,www.homepro.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.homepro.co.th.cdn.cloudflare.net,4,False
+popular,pdx.rta.mi.th,False,S,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,openresty,,0,False
+popular,www.flashexpress.co.th,False,N,,,,,,ALIBABA-CN-NET - Alibaba (US) Technology,,b8a2d07d.fexcloudw.com,0,False
+popular,www.honda.co.th,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,p6hsz6x.ng.impervadns.net,4,False
+popular,bank-crux-14,True,disputed,,,CloudFront,CloudFront,CloudFront,(withheld),(withheld),(withheld),2,True
+popular,welfareregis.pea.co.th,True,P,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,d153jah58wizqx.cloudfront.net,2,True
+popular,www.ais.th,True,N,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.ais.th.cdn.cloudflare.net,4,False
+popular,register-welfare.mof.go.th,False,P,,,,,,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",nginx,,0,False
+popular,www.matichon.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,propertyhub.in.th,False,P,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,istio-envoy,,0,False
+popular,www.ndlp.go.th,True,disputed,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,www.siamsport.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,ltax.dla.go.th,False,I,,,,,,INET-TH-AS - Internet Thailand Company L,Apache-Coyote/1.1,,0,False
+popular,obec.eef.or.th,False,I,,,,,,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",,,0,False
+popular,pages.lazada.co.th,False,disputed,,,,,,"TOT-NET - TOT Public Company Limited, TH",Tengine,pages.lazada.co.th.w.alikunlun.com,0,False
+popular,e-service.doe.go.th,False,P,,,,,,GITS-TH-AS-AP - Government Information T,nginx,,0,False
+popular,tfmweb.tfg.co.th,False,S,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,,,0,False
+popular,www.true.th,True,N,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,dpb1unujjdr5j.cloudfront.net,2,True
+popular,e-saraban.bangkok.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,e-saraban.bangkok.go.th.cdn.cloudflare.net,4,False
+popular,landsmaps.dol.go.th,False,N,,,,,,"DOL-AS-TH - Department of Lands, TH",nginx,,0,False
+popular,www.mitsubishi-motors.co.th,True,N,Fastly,Fastly,,Fastly,Fastly,"FASTLY - Fastly, Inc., US",nginx/1.27.1,mitsubishi.map.fastly.net,3,True
+popular,mrm.pea.co.th,False,S,,,,,,PEATHAILAND-AS-AP - Provincial Electrici,Microsoft-IIS/10.0,,0,False
+popular,www.khaosod.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.jib.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,epolicy4.rvp.co.th,False,S,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Microsoft-IIS/8.5,,0,False
+popular,bank-crux-31,False,disputed,,,,,,(withheld),(withheld),(withheld),0,False
+popular,heroobeccare.obec.go.th,False,I,,,,,,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",,,0,False
+popular,chordtabs.in.th,False,N,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Apache/2,,0,False
+popular,farmer.doae.go.th,True,disputed,,,,,,"UIH-BBB-AS-AP - UIH, TH",nginx,,0,False
+popular,process5.gprocurement.go.th,False,B,,,,,,CGD-AS-TH-AP - Comptroller General_s Dep,,,0,False
+popular,dmail2.minebea.co.th,False,N,,,,,,"NTTCT-AS-TH-AP - NTTCTNET, TH",Apache/2.4.62 (Rocky Linu,,0,False
+popular,process3.gprocurement.go.th,False,B,,,,,,CGD-AS-TH-AP - Comptroller General_s Dep,,,0,False
+popular,esvh.sso.go.th,False,disputed,,,,,,SOCIAL-TH - 88/28 Moo 4 Tiwanont Road No,,,0,False
+popular,www.advice.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.advice.co.th.cdn.cloudflare.net,4,False
+popular,eclaim2.blueventuregroup.co.th,False,I,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Microsoft-IIS/10.0,,0,False
+popular,seller.shopee.co.th,False,B,,,,,,SHOPEE-AS - SHOPEE SINGAPORE PRIVATE LIM,SGW,seller-th.dr-wan.shopeemobile.com dpamiqf3.nlb.sgw.shopeemobile.com,0,False
+popular,sellercenter.lazada.co.th,False,B,,,,,,ALIBABA-CN-NET - Alibaba (US) Technology,Tengine/Aserver,asc-hub.lazada.co.th xjp.wagbridge-lazada.alibaba-inc.com xjp.wagbridge-lazada.a,0,False
+popular,www.dtac.co.th,False,N,,,,,,DTAC-AS-TH-AP - Total Access Communicati,,,0,False
+popular,bank-crux-26,False,B,,,,,,(withheld),(withheld),(withheld),0,False
+popular,eclaim3.blueventuregroup.co.th,False,I,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Microsoft-IIS/10.0,,0,False
+popular,www.dailynews.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,bank-crux-02,False,B,,,,,,(withheld),(withheld),(withheld),0,False
+popular,www.toyota.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.toyota.co.th.cdn.cloudflare.net,4,False
+popular,std2018.vec.go.th,False,disputed,,,,,,TOT-IDC-AS-AP - Internet Data Center Ser,Apache-Coyote/1.1,,0,False
+popular,lms.psu.ac.th,False,S,,,,,,PSU-TH-AS-AP - Prince of Songkla Univers,nginx,lms2.psu.ac.th,0,False
+popular,imauth.bora.dopa.go.th,False,disputed,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,shopee.co.th,False,P,,,,,,SHOPEE-AS - SHOPEE SINGAPORE PRIVATE LIM,SGW,,0,False
+popular,www.thaipbs.or.th,True,N,Imperva,Imperva,CloudFront,Imperva,CloudFront,"INCAPSULA - Incapsula Inc, US",,e4dy9qw.x.incapdns.net,4,False
+popular,www.thairath.co.th,True,N,,,CloudFront,,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",CloudFront,,1,True
+popular,dltv.ac.th,True,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,DLTVHTTPServer,,0,False
+popular,www.lazada.co.th,False,P,,,,,,"TOT-NET - TOT Public Company Limited, TH",Tengine,www.lazada.co.th.a.lahuashanbx.com,0,False
+popular,sakloan.saksiam.co.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,s.shopee.co.th,False,P,,,,,,SHOPEE-AS - SHOPEE SINGAPORE PRIVATE LIM,SGW,u.shopee.co.th sg10-sg12.gwo2pk1d.dr-wan.shopeemobile.com clb-vs-qfvxl748.alb.sg,0,False
+popular,ttsview.railway.co.th,False,N,,,,,,AWN-RAILWAY-AS-AP - State Railway of Tha,Microsoft-IIS/10.0,,0,False
+popular,connect.egov.go.th,True,P,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",Kestrel,damrf7s59eqi5.cloudfront.net,2,True
+popular,www.intergold.co.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,bank-crux-04,True,N,Imperva,Imperva,Imperva,,Imperva,(withheld),(withheld),(withheld),3,False
+popular,package.true.th,True,P,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,d3umh3qeeh6a9p.cloudfront.net,2,True
+popular,translate.google.co.th,True,N,,,,,,"GOOGLE - Google LLC, US",ESF,,0,False
+popular,m.ais.co.th,False,N,,,,,,SUPERBROADBANDNETWORK-AS-AP - Super Broa,Apache-Coyote/1.1,,0,False
+popular,www.jtexpress.co.th,False,N,,,,,,"ACE-AS-AP - ACE, SG",nginx,www.jtexpress.co.th.eo.dnse4.com,0,False
+popular,spx.co.th,False,N,,,,,,SHOPEE-AS - SHOPEE SINGAPORE PRIVATE LIM,SGW,,0,False
+popular,track.thailandpost.co.th,False,P,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,nginx,,0,False
+popular,dlt-drivingschool.dlt.go.th,False,I,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,TI-82,dlteclassroom7.dlt.go.th,0,False
+popular,www.thaischoollunch.in.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.stou.ac.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,dmis.nhso.go.th,False,I,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,welfare.mof.go.th,False,P,,,,,,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",UploadServer,welfare-ktb.mof.go.th,0,False
+popular,www.glo.or.th,False,N,,,,,,GLO-AS-TH-AP - The Government Lottery Of,,www.gt.glo.or.th,0,False
+popular,www.bnn.in.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,asset.led.go.th,False,N,,,,,,"UIH-BBB-AS-AP - UIH, TH",,,0,False
+popular,www.mytcas.com,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,weather.bangkok.go.th,True,N,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,weather.bangkok.go.th.cdn.cloudflare.net,4,False
+popular,www.skyscanner.co.th,True,N,,,CloudFront,,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",istio-envoy,www.skyscanner.co.th.cdn.skyscannerplatform.net,1,True
+popular,www.gprocurement.go.th,False,disputed,,,,,,CGD-AS-TH-AP - Comptroller General_s Dep,,,0,False
+popular,www.tmd.go.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,elb,,0,False
+popular,service.skplus.co.th,False,S,,,,,,"UIH-BBB-AS-AP - UIH, TH",Microsoft-IIS/10.0,,0,False
+popular,www.set.or.th,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,w1.www.set.or.th npzamlp.x.incapdns.net,4,False
+popular,www.renthub.in.th,True,P,,,,,,"CDN77 - Datacamp Limited, GB",BunnyCDN-SG1-1182,renthub.b-cdn.net,0,False
+popular,aced.nacc.go.th,True,X,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,weather.tmd.go.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache,,0,False
+popular,unl-navpage.7app.7eleven.co.th,True,P,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",AmazonS3,d2g41eveptyaev.cloudfront.net,2,True
+popular,ordermonitoring.truecorp.co.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,ordermonitoring.truecorp.co.th.cdn.cloudflare.net,4,False
+popular,bank-crux-01,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+popular,vagencyweb02.viriyah.co.th,True,S,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,wlwqv4q.impervadns.net,4,False
+popular,sys.advice.co.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,sys.advice.co.th.cdn.cloudflare.net,4,False
+popular,bank-crux-24,True,B,Akamai,Akamai,,Akamai,Akamai,(withheld),(withheld),(withheld),3,True
+popular,www.powerbuy.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.powerbuy.co.th.cdn.cloudflare.net,4,False
+popular,sync.technologyland.co.th,False,disputed,,,,,,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",Apache/2.4.6 (CentOS) Ope,,0,False
+popular,vauto.viriyah.co.th,True,S,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,l6nxfkf.impervadns.net,4,False
+popular,vsmart-mso.m-society.go.th,False,disputed,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,nginx,,0,False
+popular,outback.co.th,False,X,,,,,,SIS-AS-AP - SiS Distribution (Thailand) ,Microsoft-IIS/10.0,,0,False
+popular,www.supersports.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,shops.myshopify.com,3,False
+popular,www.reg.kmitl.ac.th,False,P,,,,,,KMITL-AP - King Mongkut_s Institute of T,nginx,,0,False
+popular,www.hipflat.co.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,tpacare.thirdpartyadmin.co.th,False,I,,,,,,"radware - Radware Ltd, IL",Microsoft-IIS/10.0,,0,False
+popular,thportal.bora.dopa.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,,imauth.bora.dopa.go.th,0,False
+popular,www.roojai.com,True,P,,,,Akamai,,GLOBAL-TRANSIT-TOT-IIG-TH - TOT Public C,nginx,www.roojai.com.edgekey.net e8671.b.akamaiedge.net,1,True
+popular,www.promise.co.th,False,N,,,,,,"AMAZON-02 - Amazon.com, Inc., US",,,0,False
+popular,login.kfc.co.th,True,P,,,,Akamai,,GLOBAL-TRANSIT-TOT-IIG-TH - TOT Public C,,login.kfc.co.th.edgekey.net e182455.dscb.akamaiedge.net,1,True
+popular,www.bualuang.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.bualuang.co.th.cdn.cloudflare.net,4,False
+popular,www.decathlon.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.decathlon.co.th.cdn.cloudflare.net,4,False
+popular,www.posn.or.th,False,N,,,,,,GMO-Z-COM-TH - GMO-Z com NetDesign Holdi,nginx,posn.or.th,0,False
+popular,lsso.dla.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,Apache-Coyote/1.1,,0,False
+popular,www.sawad.co.th,False,N,,,,,,"UIH-BBB-AS-AP - UIH, TH",nginx,,0,False
+popular,www.secom.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,m.google.co.th,True,N,,,,,,"GOOGLE - Google LLC, US",sffe,m.google.com mobile.l.google.com,0,False
+popular,www.mazda.co.th,True,N,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,d2az9jgg5ae6yk.cloudfront.net,2,True
+popular,www.mkmedical.in.th,False,B,,,,,,BANGMODENTERPRISE-TH - Bangmod Enterpris,,mkmedical.in.th,0,False
+popular,c.lazada.co.th,False,disputed,,,,,,ALIBABA-CN-NET - Alibaba (US) Technology,Tengine/Aserver,xjp.wagbridge-lazada.alibaba-inc.com xjp.wagbridge-lazada.alibaba-inc.com.gds.al,0,False
+popular,www.bot.or.th,True,N,,,Akamai,Akamai,Akamai,GLOBAL-TRANSIT-TOT-IIG-TH - TOT Public C,,www.bot.or.th.edgekey.net e190828.dscb.akamaiedge.net,2,True
+popular,www.gnjoy.in.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.si.mahidol.ac.th,False,N,,,,,,"MAHIDOL-BORDER-AS - Mahidol University, ",Microsoft-IIS/10.0,,0,False
+popular,bma.thaischoollunch.in.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,bank-crux-10,False,N,,,,,,(withheld),(withheld),(withheld),0,False
+popular,xn--b3ca1bbk9asbbl3b5b8u8afg2dye.dbd.go.th,True,disputed,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,pwfjkkc.ng.impervadns.net,4,False
+popular,cosmetica.fda.moph.go.th,False,disputed,,,,,,GITS-TH-AS-AP - Government Information T,Microsoft-IIS/10.0,,0,False
+popular,www.press.in.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,regis3.opec.go.th,False,I,,,,,,TOT-IDC-AS-AP - Internet Data Center Ser,,,0,False
+popular,regis.opec.go.th,False,I,,,,,,TOT-IDC-AS-AP - Internet Data Center Ser,,,0,False
+popular,ipst-pisatest.ipst.ac.th,False,P,,,,,,GITS-TH-AS-AP - Government Information T,nginx/1.18.0 (Ubuntu),,0,False
+popular,regis2.opec.go.th,False,I,,,,,,TOT-IDC-AS-AP - Internet Data Center Ser,,,0,False
+popular,is.formulastore.in.th,False,S,,,,,,"AMAZON-02 - Amazon.com, Inc., US",Kestrel,main-loadbalance-894459380.ap-southeast-7.elb.amazonaws.com,0,False
+popular,reg.kku.ac.th,False,P,,,,,,SNAKER-AS-AP - Ministry of University Af,Microsoft-IIS/8.5,,0,False
+popular,www.suzuki.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.dohome.co.th,False,P,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,,dohome-b2c-web-prd.azurewebsites.net waws-prod-sg1-089.sip.azurewebsites.windows,0,False
+popular,regweb.mcu.ac.th,False,P,,,,,,"UNINET-AS-AP - UNINET-TH, TH",Microsoft-IIS/10.0,,0,False
+popular,register.pwa.co.th,False,P,,,,,,PWA-AS-TH - Provincial waterworks author,nginx,,0,False
+popular,reg.sru.ac.th,False,P,,,,,,SRU-AS-AP - Suratthani ratjabhat univers,Microsoft-IIS/10.0,,0,False
+popular,web-app.bora.dopa.go.th,False,disputed,,,,,,TOT-LLI-AS-AP - TOT Public Company Limit,,,0,False
+popular,ratchada.ac.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,help.shopee.co.th,False,N,,,,,,SHOPEE-AS - SHOPEE SINGAPORE PRIVATE LIM,SGW,cs-wan.dr-wan.shopeemobile.com dpamiqf3.nlb.sgw.shopeemobile.com,0,False
+popular,www.humansoft.co.th,False,N,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,,,0,False
+popular,webportal.bangkok.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,webportal.bangkok.go.th.cdn.cloudflare.net,4,False
+popular,mcpswis.mcp.ac.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,pvrs.vec.go.th,False,I,,,,,,TOT-IDC-AS-AP - Internet Data Center Ser,,,0,False
+popular,www.mpay.co.th,True,disputed,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,ut7vj8r.ng.impervadns.net,4,False
+popular,qonnect.qpm.co.th,False,X,,,,,,PROENNET-AS - Proen Corp Public Company ,Apache/2,,0,False
+popular,webapp.student.co.th,False,disputed,,,,,,CLOUDFORESTCOLTD-AS-AP - CLOUDFOREST CO.,Apache,,0,False
+popular,3bbpingtest.triplet.co.th,False,N,,,,,,TTBP-AS-AP - Triple T Broadband Public C,,,0,False
+popular,withyou.dmsc.moph.go.th,False,disputed,,,,,,MOPH-TH-AP - Information Technology Offi,nginx,,0,False
+popular,iservice.true.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,iservice.true.th.cdn.cloudflare.net,4,False
+popular,www.sephora.co.th,True,P,Akamai,Akamai,Akamai,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",AkamaiGHost,www.sephora.co.th.edgekey.net e28649.dscx.akamaiedge.net,4,False
+popular,ptd.ago.go.th,False,I,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,Apache,app327580.prod.cudawaas.com waas-prod-app-df8e60e3621e8c1f7c4a4922a98c1f10.traff,0,False
+popular,bank-crux-27,True,N,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,(withheld),(withheld),(withheld),4,False
+popular,www.muangthai.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.muangthai.co.th.cdn.cloudflare.net,4,False
+popular,rov.bu.ac.th,False,disputed,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,,,0,False
+popular,reg-mirror.kku.ac.th,False,P,,,,,,SNAKER-AS-AP - Ministry of University Af,Microsoft-IIS/8.5,,0,False
+popular,reg.buu.ac.th,False,P,,,,,,"UNINET-AS-AP - UNINET-TH, TH",Microsoft-IIS/8.5,,0,False
+popular,saraban.police.go.th,False,S,,,,,,SYMPHONY-AP-TH - Symphony Communication ,Microsoft-IIS/10.0,,0,False
+popular,bank-crux-23,True,P,,,CloudFront,CloudFront,CloudFront,(withheld),(withheld),(withheld),2,True
+popular,alllogin.ku.ac.th,False,S,,,,,,"NONTRINET-AS-AP - Kasetsart University, ",,,0,False
+popular,webapp.calcomp.co.th,False,S,,,,Akamai,,"TOT-NET - TOT Public Company Limited, TH",,webapp.calcomp.co.th.edgesuite.net a632.dscb.akamai.net,1,True
+popular,app.hrm.co.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,Microsoft-IIS/10.0,,0,False
+popular,www.adidas.co.th,True,P,Akamai,Akamai,Akamai,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",AkamaiNetStorage,www.global.adidas.com.edgekey.net e211757.dsca.akamaiedge.net,4,False
+popular,wsa.dsl.studentloan.or.th,False,P,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx,,0,False
+popular,e-phytoofficial.doa.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,Kestrel,,0,False
+popular,www.rama.mahidol.ac.th,False,N,,,,,,"TOT-NET - TOT Public Company Limited, TH",,rama.mahidol.ac.th,0,False
+popular,thaipoliceonline.go.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,e-sis.e-tech.ac.th,False,disputed,,,,,,SYMPHONY-AP-TH - Symphony Communication ,nginx,,0,False
+popular,e-saraban.dld.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache,,0,False
+popular,agent.glo.or.th,False,disputed,,,,,,GLO-AS-TH-AP - The Government Lottery Of,,agent.gt.glo.or.th,0,False
+popular,www.jdsports.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,shops.myshopify.com,3,False
+popular,www.psschool.in.th,False,disputed,,,,,,"AMAZON-02 - Amazon.com, Inc., US",Apache/2.4.37 (Amazon),,0,False
+popular,saraban.ldd.go.th,True,S,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Apache,ms2lign.ng.impervadns.net,4,False
+popular,tsid.bbtec.co.th,False,S,,,,,,"UIH-BBB-AS-AP - UIH, TH",Apache/2.4.62 (Ubuntu),,0,False
+popular,doansw.doa.go.th,False,X,,,,,,NTPCL-AS-AP - National Telecom Public Co,Microsoft-IIS/10.0,,0,False
+popular,hrms-checkin.bangkok.go.th,False,S,,,,,,BMA-AS-AP - Bangkok Metropolitan Adminis,openresty,,0,False
+popular,ffshop.xdnz.in.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,djop.eoffice.go.th,False,S,,,,Cloudflare,,INET-TH-AS - Internet Thailand Company L,APISIX,djop.eoffice.go.th.cdn.cloudflare.net,1,True
+popular,siteaccess.truecorp.co.th,True,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,siteaccess.truecorp.co.th.cdn.cloudflare.net,4,False
+popular,smartisolution.cpf.co.th,True,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,smartisolution.cpf.co.th.cdn.cloudflare.net,4,False
+popular,e-tracking.customs.go.th,False,disputed,,,,,,ThaiCustoms-AS-AP - Thai Customs Departm,,,0,False
+popular,dms.kku.ac.th,False,S,,,,,,SNAKER-AS-AP - Ministry of University Af,nginx,rev-proxy-i.kku.ac.th,0,False
+popular,cs.agentic.garena.in.th,False,P,,,,,,"GARENA-SG - Garena Online Pte Ltd, SG",nginx,,0,False
+popular,webmis.tqm.co.th,False,S,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,Microsoft-IIS/7.5,,0,False
+popular,ticketmaster.co.th,True,P,Fastly,Fastly,,,Fastly,"FASTLY - Fastly, Inc., US",,,2,True
+popular,crd.go.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx/1.24.0 (Ubuntu),,0,False
+popular,tito.triplet.co.th,True,S,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,zpyuyvx.ng.impervadns.net,4,False
+popular,member.sf.in.th,False,disputed,,,,,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",Microsoft-IIS/8.5,,0,False
+popular,gateway.truecorp.co.th,False,X,,,,Cloudflare,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",,gateway.truecorp.co.th.cdn.cloudflare.net,1,True
+popular,sinfo.kmutt.ac.th,False,disputed,,,,,,KMUTT-AP - King Mongkut_s University of ,nginx,,0,False
+popular,account.truevisions.co.th,False,P,,,,,,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",Google Frontend,,0,False
+popular,toea.doe.go.th,False,disputed,,,,,,GITS-TH-AS-AP - Government Information T,nginx,,0,False
+popular,course.mytcas.com,True,N,Fastly,Fastly,,,Fastly,"FASTLY - Fastly, Inc., US",,tcasprogram.web.app,2,True
+popular,www.lh.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.lh.co.th.cdn.cloudflare.net,4,False
+popular,www.ktc.co.th,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,snt9kcp.ng.impervadns.net,4,False
+popular,www.led.go.th,False,N,,,,,,"UIH-BBB-AS-AP - UIH, TH",,led.go.th,0,False
+popular,gcloud.dsd.go.th,False,disputed,,,,,,GITS-TH-AS-AP - Government Information T,Apache/2.4.18 (Ubuntu),,0,False
+popular,auth.gg.in.th,False,X,,,,,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",Microsoft-IIS/8.5,,0,False
+popular,www.wacoal.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,shops.myshopify.com,3,False
+popular,24social.in.th,False,P,,,,,,"OVH - OVH SAS, FR",nginx,,0,False
+popular,obt.nhso.go.th,False,disputed,,,,,,NTPCL-AS-AP - National Telecom Public Co,NSX LB,,0,False
+popular,www.nitori.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,shops.myshopify.com,3,False
+popular,order.srikrungbroker.co.th,False,disputed,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,Microsoft-Azure-Applicati,srikrungbroker-agw.eastasia.cloudapp.azure.com,0,False
+popular,nursenotes.med.nu.ac.th,False,disputed,,,,,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",nginx,reverse22.nu.ac.th,0,False
+popular,onet.niets.or.th,False,P,,,,,,"UNINET-AS-AP - UNINET-TH, TH",Microsoft-IIS/8.5,,0,False
+popular,www.nhso.go.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache/2.4.62 (Ubuntu),,0,False
+popular,online.hutchisonports.co.th,True,B,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,workd.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,dmsxagent.pea.co.th,True,S,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,denurtd5qufx5.cloudfront.net,2,True
+popular,m-learning.ru.ac.th,True,disputed,,,,,,RAMKHAMHAENG-AS-AP - Ramkhamhaeng Univer,nginx/1.31.1,,0,False
+popular,itrading.bualuang.co.th,False,P,,,,,,JASTEL-NETWORK-TH-IDC-AP - JasTel Networ,,,0,False
+popular,lms.audit.go.th,False,S,,,,,,ALIBABA-CN-NET - Alibaba (US) Technology,nginx-rc,,0,False
+popular,moodle.rmutsv.ac.th,True,S,,,,,,RMUTSV-AS-AP - Rajamangala University of,Apache/2.4.59 (Debian),,0,False
+popular,www.truevisions.co.th,True,disputed,,,CloudFront,,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",AmazonS3,truevisions.co.th,1,True
+popular,property.centralpattana.co.th,False,disputed,,,,,,"HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK",CW,,0,False
+popular,timesheet.ntplc.co.th,False,S,,,,,,TOT-IDC-AS-AP - Internet Data Center Ser,nginx/1.18.0 (Ubuntu),,0,False
+popular,sssph.siamsmile.co.th,False,S,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,Microsoft-IIS/8.5,,0,False
+popular,sso.opec.go.th,False,disputed,,,,,,"UNINET-AS-AP - UNINET-TH, TH",,,0,False
+popular,sales-report.homepro.co.th,False,S,,,,,,"UIH-BBB-AS-AP - UIH, TH",,,0,False
+popular,saraban-elibrary.rta.mi.th,True,S,,,,,,"RoyalThaiArmy-AS-AP - Royal Thai Army, T",nginx,,0,False
+popular,saraban.cmru.ac.th,False,S,,,,,,SIAMDATA-TH - Siamdata Communication Co.,nginx,,0,False
+popular,saraban.egov.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,salehere.co.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,sarabun.prd.go.th,False,S,,,,,,TOT-LLI-AS-AP - TOT Public Company Limit,Apache,,0,False
+popular,www.watsons.co.th,False,P,,,Akamai,Akamai,Akamai,GLOBAL-TRANSIT-TOT-IIG-TH - TOT Public C,AkamaiGHost,prod.aswatson.com.edgekey.net e9073.a.akamaiedge.net,2,True
+popular,e-plan.dla.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,Apache-Coyote/1.1,,0,False
+popular,e-phytoexporter.doa.go.th,False,B,,,,,,NTPCL-AS-AP - National Telecom Public Co,Kestrel,,0,False
+popular,reg1.ubu.ac.th,False,P,,,,,,"UBU-AS-AP - Ubon Ratchathani University,",Microsoft-IIS/8.5,,0,False
+popular,e-office.rmutl.ac.th,False,S,,,,,,RMUTL-AS-AP - Rajamangala University of ,nginx,,0,False
+popular,reg.nrru.ac.th,False,P,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,Microsoft-IIS/10.0,,0,False
+popular,bank-crux-30,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+popular,www.zhulian.in.th,False,disputed,,,,,,TTSSB-MY - TM TECHNOLOGY SERVICES SDN. B,Microsoft-IIS/10.0,zhulian.in.th,0,False
+popular,apply.pcshs.ac.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,apps.learn.thaimooc.ac.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,armymis.rta.mi.th,False,S,,,,,,"RoyalThaiArmy-AS-AP - Royal Thai Army, T",openresty,,0,False
+popular,dticket.railway.co.th,False,P,,,,,,INET-TH-AS - Internet Thailand Company L,,,0,False
+popular,armymis-sp3.rta.mi.th,False,S,,,,,,"RoyalThaiArmy-AS-AP - Royal Thai Army, T",openresty,,0,False
+popular,e-certify.dld.go.th,False,B,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx/1.30.3,,0,False
+popular,doh.eoffice.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,APISIX,,0,False
+popular,digitalipd.spr.go.th,False,disputed,,,,,,TTBP-AS-AP - Triple T Broadband Public C,Apache/2.4.58 (Ubuntu),,0,False
+popular,www.zontes.co.th,False,N,,,,,,BANGMODENTERPRISE-TH - Bangmod Enterpris,nginx,,0,False
+popular,datawarehouse.dbd.go.th,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,ez3zca2.x.incapdns.net,4,False
+popular,dms3.yamaha-motor.co.th,False,B,,,,,,"F5 - F5 Networks SARL, FR",volt-adc,ves-io-3f5c87b2-5b7e-4cc5-acbf-6f61dd184148.ac.vh.ves.io,0,False
+popular,e-report.dsd.go.th,True,disputed,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Microsoft-IIS/8.5,c2fhlvf.ng.impervadns.net,4,False
+popular,dlearn.rmutt.ac.th,False,S,,,,,,RIT-AS-AP - Rajamangala Institute of Tec,nginx/1.14.1,,0,False
+popular,backend.connex.in.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,bank-crux-19,True,N,,,,Akamai,,(withheld),(withheld),(withheld),1,True
+popular,csgproject.dcy.go.th,False,I,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache-Coyote/1.1,,0,False
+popular,www.studentloan.or.th,False,N,,,,,,GITS-TH-AS-AP - Government Information T,openresty,,0,False
+popular,www.thangrath.go.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,learningportal.ocsc.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,di.sino.co.th,False,X,,,,,,SIS-AS-AP - SiS Distribution (Thailand) ,Apache/2.4.34 (Win32) Ope,,0,False
+popular,khanthep.in.th,False,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.dol.go.th,True,N,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,d296fczx6fdat7.cloudfront.net,2,True
+popular,ssolaas.dla.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,ssolaas.dla.go.th.cdn.cloudflare.net,4,False
+popular,globalhouse.co.th,True,P,,,,,,"GOOGLE - Google LLC, US",Google Frontend,,0,False
+popular,srmportal.nhso.go.th,False,I,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,sso.kmutnb.ac.th,True,S,,,,,,KMITNB-AS-AP - King Mongkut_s Institute ,nginx,,0,False
+popular,ss.cpaxtra.co.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,apply.mwit.ac.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,slfrd.dsl.studentloan.or.th,False,disputed,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx,,0,False
+popular,www.mini.co.th,True,N,Akamai,Akamai,,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",,miniprod.b.edgekey.net e26331.dsca.akamaiedge.net,3,True
+popular,slfpre-approve.studentloan.or.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,smart.amway.co.th,True,disputed,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",AmazonS3,d338u6lri7ahqu.cloudfront.net,2,True
+popular,www.busonlineticket.co.th,True,P,,,,,,"SUCURI-SEC - Sucuri, US",Sucuri/Cloudproxy,busonlineticket.co.th,0,False
+popular,swe-expert.boi.go.th,False,disputed,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache,,0,False
+popular,bank-crux-21,True,disputed,Imperva,Imperva,Imperva,,Imperva,(withheld),(withheld),(withheld),3,False
+popular,efiling.dep.go.th,False,I,,,,,,SYMPHONY-AP-TH - Symphony Communication ,nginx,,0,False
+popular,dve.vec.go.th,False,I,,,,,,"UNINET-AS-AP - UNINET-TH, TH",nginx/1.22.1,,0,False
+popular,ledwebsite.led.go.th,False,disputed,,,,,,"UIH-BBB-AS-AP - UIH, TH",,,0,False
+popular,eclaim8.blueventuregroup.co.th,False,I,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Microsoft-IIS/10.0,,0,False
+popular,bank-crux-07,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,(withheld),(withheld),(withheld),3,False
+popular,kyc.cloud.ais.th,False,disputed,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,istio-envoy,,0,False
+popular,rnmps.ww.co.th,False,S,,,,,,"HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK",elb,,0,False
+popular,efarmer.doae.go.th,True,P,,,,,,"UIH-BBB-AS-AP - UIH, TH",nginx,,0,False
+popular,eoffice.treasury.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache,,0,False
+popular,efilingfn.dbd.go.th,False,B,,,,,,COMNET-TH - KSC Commercial Internet Co. ,,,0,False
+popular,efiling.rd.go.th,False,P,,,,,,"RD-TH-AS-AP - The Revenue Department, TH",nginx/1.26.1,,0,False
+popular,elms.dlt.go.th,False,P,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,nginx,,0,False
+popular,ebiz.chubbinsured.co.th,True,disputed,,,,Akamai,,GLOBAL-TRANSIT-TOT-IIG-TH - TOT Public C,Microsoft-IIS/10.0,ebiz.chubbinsured.co.th.edgekey.net e93286.dscb.akamaiedge.net,1,True
+popular,eoffice.excise.go.th,False,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,eoffice.excise.go.th.cdn.cloudflare.net,4,False
+popular,eoffice.doa.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,APISIX,,0,False
+popular,gecc.dlt.go.th,False,P,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,,,0,False
+popular,www.nstda.or.th,False,N,,,,,,"AMAZON-02 - Amazon.com, Inc., US",,waf-f5-alb-526357081.ap-southeast-7.elb.amazonaws.com,0,False
+popular,www.ofm.co.th,False,disputed,,,,,,"BEDGE-CO-LIMITED - BEDGE CO LIMITED, US",openresty,www.ofm.co.th.08f2cbaf.c.cdnhwc7.com hcdnw119.ovc.c.cdnhwc7.com,0,False
+popular,ddchpackage.dtac.co.th,False,disputed,,,,,,DTAC-AS-TH-AP - Total Access Communicati,,,0,False
+popular,elearning.sut.ac.th,False,S,,,,,,SUT-AS-AP - Suranaree University of Tech,nginx,,0,False
+popular,ddd.thailandpost.co.th,False,disputed,,,,,,THAILANDPOSTCOMPANY-AS-AP - Thailand Pos,,,0,False
+popular,e-training.tpqi.go.th,False,P,,,,,,"HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK",nginx,,0,False
+popular,creativehealthcampaign.thaihealth.or.th,False,N,,,,,,INET-TH-AS - Internet Thailand Company L,Apache,,0,False
+popular,efiling.led.go.th,True,P,,,,,,GITS-TH-AS-AP - Government Information T,Apache/2.4.65 (Win32) Ope,,0,False
+popular,edbr.dbd.go.th,True,B,Imperva,Imperva,Imperva,,Imperva,"INCAPSULA - Incapsula Inc, US",,,3,False
+popular,epp-ent.ieat.go.th,False,B,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache,,0,False
+popular,eoffice.ago.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,APISIX,,0,False
+popular,erp.mju.ac.th,False,S,,,,,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",Microsoft-IIS/10.0,erpdev1.mju.ac.th,0,False
+popular,eservice.dlt.go.th,False,P,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,,,0,False
+popular,eservice.pea.co.th,True,P,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,b6a0238a80024c1fab101aad9bb26b08.v1.radwarecloud.net d1v1lo2vq49s1o.cloudfront.n,2,True
+popular,eoffice-ops.moc.go.th,False,S,,,,,,COMNET-TH - KSC Commercial Internet Co. ,XXXXXXX,,0,False
+popular,btsmail.bts.co.th,False,S,,,,,,"BTS-AS-AP - BTS Building, 1000 Phahonyot",Microsoft-HTTPAPI/2.0,,0,False
+popular,edentu.sso.go.th,False,I,,,,,,SOCIAL-TH - 88/28 Moo 4 Tiwanont Road No,,,0,False
+popular,eofficer.doe.go.th,True,I,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,eofficer.doe.go.th.cdn.cloudflare.net,4,False
+popular,ess.bigc.co.th,False,S,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,nginx/1.9.4,bgcess.bigc.co.th,0,False
+popular,esaraban.koratpao.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,proj14.ipst.ac.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,CloudWAF,ea298f96b85f4d1c8fe66ee5bf44820a.vip3.huaweicloudwaf.com,0,False
+popular,www.tnews.co.th,False,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.thaihonda.co.th,False,N,,,,,,INET-TH-AS - Internet Thailand Company L,Microsoft-IIS/10.0,,0,False
+popular,www.thailife.com,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,zlmr2cr.ng.impervadns.net,4,False
+popular,ess.sesa37.go.th,False,I,,,,,,METRABYTE-TH - 453 Ladplacout Jorakhaebu,Apache/2,,0,False
+popular,privus.fda.moph.go.th,False,disputed,,,,,,GITS-TH-AS-AP - Government Information T,,,0,False
+popular,cct.eef.or.th,False,I,,,,,,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",,,0,False
+popular,ppes.kmutnb.ac.th,False,S,,,,,,KMITNB-AS-AP - King Mongkut_s Institute ,openresty,,0,False
+popular,checkin.dmh.go.th,False,P,,,,,,MOPH-TH-AP - Information Technology Offi,Apache/2.4.6 (CentOS) Ope,,0,False
+popular,api.paymentgateway.ais.co.th,True,disputed,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",istio-envoy,vk9x5oa.ng.impervadns.net,4,False
+popular,saraban.tmd.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,APISIX,,0,False
+popular,saraban.otep.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache,,0,False
+popular,saraban.rid.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,Microsoft-IIS/10.0,,0,False
+popular,elearning.set.or.th,False,P,,,,,,"HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK",elb,,0,False
+popular,online.krirk.ac.th,False,S,,,,,,"HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK",Apache/2.4.58 (Ubuntu),,0,False
+popular,dealer.thaihonda.co.th,True,B,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Microsoft-IIS/10.0,dwfpf5c.ng.impervadns.net,4,False
+popular,nso.eoffice.go.th,False,S,,,,Cloudflare,,INET-TH-AS - Internet Thailand Company L,APISIX,nso.eoffice.go.th.cdn.cloudflare.net,1,True
+popular,checkgon.go.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,citydata.traffy.in.th,False,N,,,,,,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",nginx/1.31.6,,0,False
+popular,gpstmc.dlt.go.th,False,B,,,,,,TOT-LLI-AS-AP - TOT Public Company Limit,,,0,False
+popular,ondemand.ru.ac.th,True,disputed,,,,,,RAMKHAMHAENG-AS-AP - Ramkhamhaeng Univer,nginx/1.31.2,,0,False
+popular,my.ku.th,False,disputed,,,,,,"AMAZON-02 - Amazon.com, Inc., US",awselb/2.0,k8s-prdmyku-c0378b2562-1530137371.ap-southeast-1.elb.amazonaws.com,0,False
+popular,graduate.mahidol.ac.th,False,N,,,,,,"MAHIDOL-BORDER-AS - Mahidol University, ",Faculty of Graduate Studi,,0,False
+popular,www.dyson.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.dyson.co.th.cdn.cloudflare.net,4,False
+popular,hdmall.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,moocs.tsu.ac.th,False,P,,,,,,"TSU-AS-AP - Name: Thaksin University, TH",Apache/2.4.37 (AlmaLinux),,0,False
+popular,www.dbd.go.th,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,kgr9ric.impervadns.net,4,False
+popular,tm30.immigration.go.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,itsc2.rsu.ac.th,False,X,,,,,,"RSU-AS-AP - Rangsit University, TH",Apache/2.4.58 (Win64) Ope,,0,False
+popular,student.mytcas.com,True,P,Fastly,Fastly,,,Fastly,"FASTLY - Fastly, Inc., US",,,2,True
+popular,reg.up.ac.th,True,P,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,nginx,,0,False
+popular,www.bangkokinsurance.com,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,hivzpri.ng.impervadns.net,4,False
+popular,newemove.dld.go.th,False,disputed,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx/1.31.1,,0,False
+popular,www.kfc.co.th,True,P,Akamai,Akamai,CloudFront,Akamai,CloudFront,"AKAMAI-ASN1 - Akamai International B.V.,",,www.kfc.co.th.edgekey.net e93118.dscx.akamaiedge.net,4,False
+popular,member.insight.rakuten.co.th,False,P,,,,,,"RAKUTEN - Rakuten Group, Inc., JP",nginx,member-insight-rakuten-co-th.gslb.rdcnw.net lb-133-237-191-117.lbaas.jpe2f.rdcnw,0,False
+popular,www.ocsc.go.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,ttsmaster.railway.co.th,False,S,,,,,,AWN-RAILWAY-AS-AP - State Railway of Tha,Microsoft-IIS/10.0,,0,False
+popular,authenservice.nhso.go.th,False,I,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,www.nissan.co.th,True,disputed,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,live-th-th.apnprod.heliosnissan.net d3fw1eo81crpfw.cloudfront.net,2,True
+popular,truevisions.co.th,True,disputed,,,CloudFront,,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",AmazonS3,,1,True
+popular,www.niets.or.th,False,N,,,,,,"UNINET-AS-AP - UNINET-TH, TH",,,0,False
+popular,intranet.pim.ac.th,False,S,,,,,,"HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK",CW,,0,False
+popular,stapp.bigc.co.th,True,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,stapp.bigc.co.th.cdn.cloudflare.net,4,False
+popular,mux.mahidol.ac.th,False,disputed,,,,Akamai,,"TOT-NET - TOT Public Company Limited, TH",,mux.mahidol.ac.th.edgesuite.net a320.dscb.akamai.net,1,True
+popular,iam.nhso.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,hpls.skl.co.th,False,S,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,,,0,False
+popular,www.lazlogistics.in.th,False,S,,,,,,ALIBABA-CN-NET - Alibaba (US) Technology,Tengine/Aserver,lazada-apollo-sg.alibaba.com lazada-apollo-sg.alibaba.com.gds.alibabadns.com laz,0,False
+popular,amway.co.th,True,P,,,CloudFront,,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",istio-envoy,,1,True
+popular,satda.tmd.go.th,False,disputed,,,,,,NTPCL-AS-AP - National Telecom Public Co,Microsoft-IIS/10.0,,0,False
+popular,bank-crux-15,True,P,,,CloudFront,CloudFront,CloudFront,(withheld),(withheld),(withheld),2,True
+popular,saraban.fisheries.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache,,0,False
+popular,bank-crux-12,True,P,Akamai,Akamai,,Akamai,Akamai,(withheld),(withheld),(withheld),3,True
+popular,ips.qpm.co.th,False,X,,,,,,PROENNET-AS - Proen Corp Public Company ,Apache/2,,0,False
+popular,reserve.dlt.go.th,False,P,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,,,0,False
+popular,portal.nhso.go.th,False,I,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,www.itemmania.in.th,False,P,,,,,,"AMAZON-02 - Amazon.com, Inc., US",server,,0,False
+popular,slfregis.studentloan.or.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.central.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.central.co.th.cdn.cloudflare.net,4,False
+popular,www.policenet.in.th,False,S,,,,,,TOT-LLI-AS-AP - TOT Public Company Limit,nginx,,0,False
+popular,oreg3.rmutt.ac.th,False,P,,,,,,RIT-AS-AP - Rajamangala Institute of Tec,Microsoft-IIS/10.0,,0,False
+popular,aftersales.toyota.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,aftersales.toyota.co.th.cdn.cloudflare.net,4,False
+popular,services.saveone.co.th,False,X,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,Microsoft-IIS/8.5,,0,False
+popular,www.bigc.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.bigc.co.th.cdn.cloudflare.net,4,False
+popular,drug.nhso.go.th,False,I,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,playserver.in.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,smart.obec.go.th,False,S,,,,,,"radware - Radware Ltd, IL",,e96b3aa76f02418c8352d659556aa8b9.v1.radwarecloud.net,0,False
+popular,www.bts.co.th,False,N,,,,,,"DE-CORP - DE-CORP, TH",N/A,,0,False
+popular,e-budget.jobobec.in.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,dsdw.eoffice.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,APISIX,,0,False
+popular,pec.thaihonda.co.th,False,disputed,,,,,,INET-TH-AS - Internet Thailand Company L,Microsoft-IIS/10.0,,0,False
+popular,directpayment.cgd.go.th,False,disputed,,,,,,CGD-AS-TH-AP - Comptroller General_s Dep,,,0,False
+popular,e-learning.dga.or.th,False,S,,,,,,"AMAZON-02 - Amazon.com, Inc., US",,gateway.dga.or.th a5d6bf23d6523453d8ae09780f459f45-36cc10e5242db914.elb.ap-south,0,False
+popular,nids.thaihonda.co.th,True,B,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,kry5j9s.ng.impervadns.net,4,False
+popular,aipass.go.th,False,P,,,,,,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",,,0,False
+popular,agency.allianz.co.th,True,S,,,,Akamai,,GLOBAL-TRANSIT-TOT-IIG-TH - TOT Public C,,agency.allianz.co.th.edgekey.net e70426.dscb.akamaiedge.net,1,True
+popular,bank-crux-29,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+popular,agent.aia.co.th,False,S,,,,,,"F5 - F5 Networks SARL, FR",volt-adc,ves-io-59c1e828-1b7a-477e-b9d0-5584f240576e.ac.vh.ves.io,0,False
+popular,aiscallcenter.ais.co.th,False,S,,,,,,SUPERBROADBANDNETWORK-AS-AP - Super Broa,nginx,,0,False
+popular,multi.dopa.go.th,True,X,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Apache,pv67m6o.ng.impervadns.net,4,False
+popular,affiliate.shopee.co.th,False,B,,,,,,SHOPEE-AS - SHOPEE SINGAPORE PRIVATE LIM,SGW,sg5-sg10.wlwobpwg.dr-wan.shopeemobile.com lgj0imrw.nlb.sgw.shopeemobile.com,0,False
+popular,my.lazada.co.th,False,P,,,,,,ALIBABA-CN-NET - Alibaba (US) Technology,Tengine/Aserver,xjp.wagbridge-lazada.alibaba-inc.com xjp.wagbridge-lazada.alibaba-inc.com.gds.al,0,False
+popular,store.true.th,True,P,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",CloudFront,d2u2xfcjb3qulz.cloudfront.net,2,True
+popular,aispoints.ais.th,False,P,,,,Cloudflare,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,istio-envoy,aispoints.ais.th.cdn.cloudflare.net,1,True
+popular,agency-rpt.gfmis.go.th,False,S,,,,,,"MOF-TH-AS-AP - Ministry of Finance, TH",,portal-2.gfmis.go.th,0,False
+popular,supreme.swu.ac.th,False,disputed,,,,,,"SWU-AS-UNINET - Education Network, TH",Apache,,0,False
+popular,www.bangkokhospital.com,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,idphrconnect.cpall.co.th,False,S,,,,,,"CPALL-AS-AP - CP All Public Co., Ltd., T",,,0,False
+popular,www.binance.th,True,P,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",nginx,d39p5riyc753c.cloudfront.net,2,True
+popular,idpeself.sso.go.th,False,P,,,,,,SOCIAL-TH - 88/28 Moo 4 Tiwanont Road No,,,0,False
+popular,www.erawancenter.bangkok.go.th,False,I,,,,,,"UIH-BBB-AS-AP - UIH, TH",nginx,,0,False
+popular,hrops.moph.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,hrops.moph.go.th.cdn.cloudflare.net,4,False
+popular,cart.lazada.co.th,False,P,,,,,,ALIBABA-CN-NET - Alibaba (US) Technology,Tengine/Aserver,secgw-xjp.wagbridge-lazada.alibaba-inc.com secgw-xjp.wagbridge-lazada.alibaba-in,0,False
+popular,hrmapp.cjlogistics.co.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,hpap.ttbleasing.co.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.fwd.co.th,False,P,,,CloudFront,,CloudFront,"F5 - F5 Networks SARL, FR",volt-adc,ves-io-28a4aa66-145c-49c2-8de6-e2f708e4e577.ac.vh.ves.io,1,True
+popular,caper.sks.go.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,mobiletu.triplet.co.th,False,S,,,,,,TTBP-AS-AP - Triple T Broadband Public C,Apache/2.4.6 (CentOS) PHP,,0,False
+popular,mooc.psu.ac.th,False,P,,,,,,PSU-TH-AS-AP - Prince of Songkla Univers,,,0,False
+popular,noalcohol.ddc.moph.go.th,False,P,,,,,,"JASTEL-NETWORK-IDC - JasTel Network, TH",Apache,,0,False
+popular,esaraban.vru.ac.th,False,S,,,,,,UNINET-AS-VRU-AP - Valaya Alongkorn Raja,Apache,,0,False
+popular,msign.mea.or.th,False,S,,,,,,MEA-AS-AP - Metropolitan Electricity Aut,,,0,False
+popular,www.goldtraders.or.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.siphhospital.com,True,N,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.siphhospital.com.cdn.cloudflare.net,4,False
+popular,ebiz.dbd.go.th,True,B,Imperva,Imperva,Imperva,,Imperva,"INCAPSULA - Incapsula Inc, US",,,3,False
+popular,cios.coj.go.th,False,P,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx,,0,False
+popular,www.healthcare.aia.co.th,True,P,Akamai,Akamai,Akamai,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",AkamaiGHost,www.healthcare.aia.co.th.edgekey.net e118055.a.akamaiedge.net,4,False
+popular,bank-crux-03,False,N,,,,,,(withheld),(withheld),(withheld),0,False
+popular,eclaim.nhso.go.th,False,I,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,edoc.cmu.ac.th,False,S,,,,,,"CMU-TH-AP - Chiang Mai University, TH",nginx/1.18.0 (Ubuntu),,0,False
+popular,ssrudlp.ssru.ac.th,False,S,,,,,,SSRU-AS-AP - Suan sunandha Rajabhat Univ,nginx,,0,False
+popular,new-elearning.pim.ac.th,False,S,,,,,,"AMAZON-02 - Amazon.com, Inc., US",nginx,pim-elearning-prod-moodle-alb-1249523889.ap-southeast-1.elb.amazonaws.com,0,False
+popular,edoc.pwa.co.th,False,S,,,,,,PWA-AS-TH - Provincial waterworks author,nginx/1.14.1,,0,False
+popular,merchant.shipsmileservices.in.th,False,B,,,,,,INET-TH-AS - Internet Thailand Company L,nginx/1.31.6,,0,False
+popular,fsw.fisheries.go.th,False,B,,,,,,FISHERIES-AS-AP - Department of Fisherie,Apache-Coyote/1.1,,0,False
+popular,www.allonline.7eleven.co.th,True,P,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",nginx,d2o0hwdutlk1i4.cloudfront.net,2,True
+popular,www.aeon.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,bank-crux-11,True,disputed,Imperva,Imperva,Imperva,,Imperva,(withheld),(withheld),(withheld),3,False
+popular,www.doe.go.th,False,N,,,,,,GITS-TH-AS-AP - Government Information T,nginx,,0,False
+popular,cmmet.tmd.go.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx,,0,False
+popular,paymentweb.payment.mpay.ais.th,True,P,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,,stmpcat2webazasseprd003-excedvb3gxgheqap.a01.azurefd.net mr-a01.tm-azurefd.net,0,False
+popular,healthcare.krungthai-axa.co.th,True,disputed,,,,Akamai,,GLOBAL-TRANSIT-TOT-IIG-TH - TOT Public C,,healthcare.krungthai-axa.co.th.edgekey.net e180225.b.akamaiedge.net,1,True
+popular,student.vec.go.th,False,disputed,,,,,,TOT-IDC-AS-AP - Internet Data Center Ser,Apache-Coyote/1.1,,0,False
+popular,www.dla.go.th,False,N,,,,,,INET-TH-AS - Internet Thailand Company L,Apache-Coyote/1.1,,0,False
+popular,tdc.thailis.or.th,False,N,,,,,,"UNINET-AS-AP - UNINET-TH, TH",Apache,f5.thailis.or.th,0,False
+popular,classic.goldtraders.or.th,False,N,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Microsoft-IIS/7.5,,0,False
+popular,lhr.dla.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,Apache-Coyote/1.1,,0,False
+popular,kengdai.co.th,False,X,,,,,,PROENNET-AS - Proen Corp Public Company ,nginx,,0,False
+popular,tcas.in.th,False,N,,,,,,"HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK",Apache,,0,False
+popular,www.yamaha-motor.co.th,False,N,,,,,,"F5 - F5 Networks SARL, FR",volt-adc,ves-io-6d9a7b87-853f-41a0-8adf-6c8e3d483875.ac.vh.ves.io,0,False
+popular,www.7eleven.co.th,True,N,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,d4tv2bpgmeaia.cloudfront.net,2,True
+popular,www.hongpak.in.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.yellowpages.co.th,True,B,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",nginx,zmz7ce8.impervadns.net,4,False
+popular,ces.wu.ac.th,False,X,,,,,,"WU-TH-AP - Walailuk University, TH",Microsoft-IIS/7.5,,0,False
+popular,www.tops.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.tops.co.th.cdn.cloudflare.net,4,False
+popular,bank-crux-25,True,X,,,,Akamai,,(withheld),(withheld),(withheld),1,True
+popular,ilabplus.dmsc.moph.go.th,False,disputed,,,,,,MOPH-TH-AP - Information Technology Offi,Microsoft-IIS/10.0,,0,False
+popular,beta-e-service.ru.ac.th,False,disputed,,,,,,RAMKHAMHAENG-AS-AP - Ramkhamhaeng Univer,Apache/2.4.7 (Ubuntu),,0,False
+popular,bic.business-idea.co.th,False,S,,,,,,SIS-AS-AP - SiS Distribution (Thailand) ,nginx/1.20.1,,0,False
+popular,lims.dld.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx/1.31.1,,0,False
+popular,esaraban.mod.go.th,False,S,,,,,,OOTPSFD-AS-AP - Office of the Permanent ,nginx,,0,False
+popular,insx.pea.co.th,True,P,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,c973047187c44ad7952c546aeba064d6.v1.radwarecloud.net d3oh8obnqb6l2a.cloudfront.n,2,True
+popular,laas.dla.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,laas.dla.go.th.cdn.cloudflare.net,4,False
+popular,www.mtsgold.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.mtsgold.co.th.cdn.cloudflare.net,4,False
+popular,identity.the1.co.th,False,P,,,,,,"AMAZON-02 - Amazon.com, Inc., US",,,0,False
+popular,lex.th,False,N,,,,,,ALIBABA-CN-NET - Alibaba (US) Technology,Tengine/Aserver,,0,False
+popular,bank-crux-36,False,disputed,,,,,,(withheld),(withheld),(withheld),0,False
+popular,eemsweb.pea.co.th,False,S,,,,,,PEATHAILAND-AS-AP - Provincial Electrici,Apache/2.4.53 (Win64) Ope,,0,False
+popular,eoffice.mahidol.ac.th,False,S,,,,Akamai,,"TOT-NET - TOT Public Company Limited, TH",,eoffice.mahidol.ac.th.edgesuite.net a2044.dscb.akamai.net,1,True
+popular,eclaim15.blueventuregroup.co.th,False,I,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Microsoft-IIS/10.0,,0,False
+popular,emsportal-idems.niems.go.th,False,I,,,,,,INET-TH-AS - Internet Thailand Company L,nginx/1.28.2,,0,False
+popular,epod.central.co.th,False,disputed,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,nginx/1.31.6,,0,False
+popular,siamrath.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.coway.co.th,True,disputed,,,,,,"AMAZON-02 - Amazon.com, Inc., US",nginx,,0,False
+popular,bmatax.bangkok.go.th,False,P,,,,,,BMA-AS-AP - Bangkok Metropolitan Adminis,Microsoft-IIS/10.0,,0,False
+popular,orasis.crru.ac.th,False,disputed,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,APISIX/3.6.0,,0,False
+popular,branch.nescen.in.th,True,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,branch.nescen.in.th.cdn.cloudflare.net,4,False
+popular,book.busticket.in.th,False,P,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx,bus-tickets-corp.busx.com,0,False
+popular,shopeepay.co.th,False,disputed,,,,,,SHOPEE-AS - SHOPEE SINGAPORE PRIVATE LIM,SGW,,0,False
+popular,selfservice.ksp.or.th,False,P,,,,,,NTPCL-AS-AP - National Telecom Public Co,kong,,0,False
+popular,edoc.airportthai.co.th,False,S,,,,,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",Microsoft-IIS/10.0,,0,False
+popular,eoffice.moph.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,APISIX,,0,False
+popular,www.turbo.co.th,False,N,,,,,,"AMAZON-02 - Amazon.com, Inc., US",,network-nlb-to-public-inbound-bfc13e796c9cf1b8.elb.ap-southeast-7.amazonaws.com,0,False
+popular,edu.mju.ac.th,False,X,,,,,,"UNINET-AS-AP - UNINET-TH, TH",Microsoft-IIS/10.0,,0,False
+popular,login-process5.gprocurement.go.th,False,N,,,,,,CGD-AS-TH-AP - Comptroller General_s Dep,,,0,False
+popular,logbook.tpmap.in.th,False,I,,,,,,PUBNET-TH-AS - Thailand Public backbone ,Caddy,,0,False
+popular,lostandfound.airportthai.co.th,False,disputed,,,,,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",,,0,False
+popular,www.transporter.ais.co.th,False,S,,,,,,SUPERBROADBANDNETWORK-AS-AP - Super Broa,AIS,,0,False
+popular,erp3.elife.co.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,Apache,,0,False
+popular,eoffice.moac.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,APISIX,,0,False
+popular,shelfie.cjmore.co.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,elearning.nrru.ac.th,False,S,,,,,,NRRU-AS-AP - Nakorn Ratchasima Rajabhat ,Apache/2.4.58 (Ubuntu),,0,False
+popular,search.ipthailand.go.th,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,s84lr4n.ng.impervadns.net,4,False
+popular,ebill.ais.co.th,False,P,,,,,,SUPERBROADBANDNETWORK-AS-AP - Super Broa,AIS,,0,False
+popular,iccs-reg.iccs.ac.th,False,P,,,,,,SYMPHONY-AP-TH - Symphony Communication ,nginx/1.27.0,,0,False
+popular,ids.ais.co.th,False,S,,,,,,SUPERBROADBANDNETWORK-AS-AP - Super Broa,WSO2 Carbon Server,,0,False
+popular,scms.spu.ac.th,False,disputed,,,,,,"SPU-AS-TH - Sripatum University, TH",Microsoft-IIS/10.0,mic99.spu.ac.th,0,False
+popular,www.vachiraphuket.go.th,False,N,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,Apache,vachiraphuket.go.th,0,False
+popular,hrcs.doae.go.th,False,S,,,,,,"UIH-BBB-AS-AP - UIH, TH",Apache/2.4.41 (Ubuntu),,0,False
+popular,honda.bike-parts.co.th,False,P,,,,,,"OVH - OVH SAS, FR",Apache,,0,False
+popular,hr.moph.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,hr.moph.go.th.cdn.cloudflare.net,4,False
+popular,edoc.dopa.go.th,True,S,Imperva,Imperva,Imperva,,Imperva,"INCAPSULA - Incapsula Inc, US",Apache/2.4.6 (CentOS) Ope,,3,False
+popular,lec.dla.go.th,False,disputed,,,,,,INET-TH-AS - Internet Thailand Company L,Apache-Coyote/1.1,,0,False
+popular,lms.crma.ac.th,True,S,,,,,,CRMA-AS-AP - Chulachomklao Royal Militar,Apache,,0,False
+popular,learnerdata.dole.go.th,False,I,,,,,,ALIBABA-CN-NET - Alibaba (US) Technology,Apache/2.4.52 (Ubuntu),,0,False
+popular,lifeif.or.th,False,N,,,,,,"DE-CORP - DE-CORP, TH",Apache/2,,0,False
+popular,esarabunops.mot.go.th,False,S,,,,,,TPSMOTOT-AS-AP - The Permanent Secretary,Apache,,0,False
+popular,www.nacc.go.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,eself.sso.go.th,False,P,,,,,,SOCIAL-TH - 88/28 Moo 4 Tiwanont Road No,,,0,False
+popular,esaraban.admincourt.go.th,False,S,,,,,,TOT-LLI-AS-AP - TOT Public Company Limit,Microsoft-IIS/10.0,,0,False
+popular,bizportal.go.th,True,B,,,CloudFront,,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",Kestrel,,1,True
+popular,info.dla.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,Apache-Coyote/1.1,,0,False
+popular,hris.pt.co.th,True,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,hris.pt.co.th.cdn.cloudflare.net,4,False
+popular,store-cms.vdm.cpall.co.th,True,S,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,d3vcfya6n4e586.cloudfront.net,2,True
+popular,live.thethaibar.or.th,False,P,,,,,,INET-TH-AS - Internet Thailand Company L,Microsoft-IIS/10.0,,0,False
+popular,lms.ubu.ac.th,False,S,,,,,,"UBU-AS-AP - Ubon Ratchathani University,",Apache,,0,False
+popular,chat.irc.in.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.eucerin.co.th,True,N,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,,beiersdorf-prd-1-c3fdeygbbxf4e2am.z01.azurefd.net mr-z01.tm-azurefd.net,0,False
+popular,kmlaas.dla.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,kmlaas.dla.go.th.cdn.cloudflare.net,4,False
+popular,www5.tisi.go.th,False,X,,,,,,"UIH-BBB-AS-AP - UIH, TH",Microsoft-IIS/10.0,esrv1.tisi.go.th,0,False
+popular,hdc.moph.go.th,False,disputed,,,,,,MOPH-TH-AP - Information Technology Offi,,,0,False
+popular,kmutnb.ac.th,False,N,,,,,,KMITNB-AS-AP - King Mongkut_s Institute ,Microsoft-IIS/8.5,,0,False
+popular,www.royaloffice.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.springnews.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.epson.co.th,True,N,Imperva,Imperva,Imperva,,Imperva,"INCAPSULA - Incapsula Inc, US",*,,3,False
+popular,hatcepc.honda.co.th,False,disputed,,,,,,"AMAZON-02 - Amazon.com, Inc., US",,epc-application-loadbalancer-63700384.ap-southeast-1.elb.amazonaws.com,0,False
+popular,levi.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,sunrise.co.th,True,B,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.allianz.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.allianz.co.th.cdn.cloudflare.net,4,False
+popular,student.udru.ac.th,False,disputed,,,,,,"UNINET-AS-AP - UNINET-TH, TH",Microsoft-IIS/8.0,,0,False
+popular,bank-crux-08,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,(withheld),(withheld),(withheld),3,False
+popular,claimweb.bangkokinsurance.com,True,disputed,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,v2ira2k.ng.impervadns.net,4,False
+popular,khuruplatform.ksp.or.th,False,P,,,,,,"HETZNER-CLOUD4-AS - Hetzner Online GmbH,",nginx/1.27.4,,0,False
+popular,www.ago.go.th,False,N,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,,app691577.prod.cudawaas.com waas-prod-app-0fb029a74b3505983020cd1a02193bcf.traff,0,False
+popular,studentscms.spu.ac.th,False,disputed,,,,,,"SPU-AS-TH - Sripatum University, TH",Microsoft-IIS/10.0,,0,False
+popular,sub.led.go.th,False,X,,,,,,"UIH-BBB-AS-AP - UIH, TH",,,0,False
+popular,chiangmailocal.go.th,False,N,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Apache/2,,0,False
+popular,menu.ocha.in.th,False,N,,,,,,SHOPEE-AS - SHOPEE SINGAPORE PRIVATE LIM,nginx/1.24.0,,0,False
+popular,goedu.kmitl.ac.th,True,P,,,,,,KMITL-AP - King Mongkut_s Institute of T,nginx/1.31.2,,0,False
+popular,www.aia.co.th,True,N,Akamai,Akamai,Akamai,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",AkamaiGHost,aia.com.edgekey.net e40391.x.akamaiedge.net,4,False
+popular,erp2.sitemcorp.co.th,False,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.pandora.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,healthsurvey.thaihealth.or.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,bis.rid.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,bgcsps.bigc.co.th,True,B,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,bgcsps.bigc.co.th.cdn.cloudflare.net,4,False
+popular,bgcess.bigc.co.th,False,S,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,nginx/1.9.4,,0,False
+popular,www.best-inc.co.th,False,N,,,,,,ALIBABA-CN-NET - Alibaba (US) Technology,nginx/1.26.1,,0,False
+popular,kfc.qsa.co.th,False,S,,,,,,"NTTCT-AS-TH-AP - NTTCTNET, TH",Apache/2.4.54 (Win64) Ope,,0,False
+popular,ge.up.ac.th,False,S,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,,,0,False
+popular,sso.moph.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,gisweb1.pwa.co.th,False,disputed,,,,,,PWA-AS-TH - Provincial waterworks author,nginx/1.20.1,,0,False
+popular,muopenhouse.mahidol.ac.th,False,disputed,,,,Akamai,,"TOT-NET - TOT Public Company Limited, TH",,muopenhouse.mahidol.ac.th.edgesuite.net a1158.dscb.akamai.net,1,True
+popular,eoffice.yst2.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,enroll.tsu.ac.th,True,P,,,,,,"TSU-AS-AP - Name: Thaksin University, TH",nginx,,0,False
+popular,eoffice.pcd.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,APISIX,,0,False
+popular,edoc.tsu.ac.th,False,S,,,,,,"TSU-AS-AP - Name: Thaksin University, TH",Apache-Coyote/1.1,,0,False
+popular,elearning.stou.ac.th,False,S,,,,,,STOU-AS-TH - Sukhothai Thammathirat Open,nginx,,0,False
+popular,entry.wu.ac.th,False,P,,,,,,"WU-TH-AP - Walailuk University, TH",nginx,,0,False
+popular,ereg.dbd.go.th,True,B,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,ckk8npe.x.incapdns.net,4,False
+popular,efiling4.coj.go.th,False,P,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,efiling3.coj.go.th,False,P,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,elearning.ra.mahidol.ac.th,False,N,,,,Akamai,,"TOT-NET - TOT Public Company Limited, TH",,elearning.ra.mahidol.ac.th.edgesuite.net a1727.dscb.akamai.net,1,True
+popular,office68.sakonnakhon3.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,mtisurvey.muangthaiinsurance.com,False,S,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,Microsoft-IIS/10.0,rpx2108.muangthaiinsurance.com,0,False
+popular,wp-auditdocs.cad.go.th,False,S,,,,Cloudflare,,"KIRZ-AS-TH - KIRZ Service Provider, TH",Apache/2.4.62 (Rocky Linu,wp-auditdocs.cad.go.th.cdn.cloudflare.net,1,True
+popular,www.doh.go.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx/1.24.0 (Ubuntu),,0,False
+popular,notify.ais.co.th,False,P,,,,,,SUPERBROADBANDNETWORK-AS-AP - Super Broa,nginx/1.28.2,,0,False
+popular,elink.hbc.co.th,True,disputed,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Microsoft-IIS/10.0,oagsita.ng.impervadns.net,4,False
+popular,eservice.labour.go.th,False,disputed,,,,,,NTPCL-AS-AP - National Telecom Public Co,BigIP,,0,False
+popular,www.diw.go.th,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,rat6wqy.ng.impervadns.net,4,False
+popular,newonetresult.niets.or.th,False,P,,,,,,"UNINET-AS-AP - UNINET-TH, TH",Microsoft-IIS/8.5,,0,False
+popular,nsw.md.go.th,False,B,,,,,,GITS-TH-AS-AP - Government Information T,,,0,False
+popular,checkout.lianlianpay.co.th,False,P,,,,,,"AMAZON-02 - Amazon.com, Inc., US",nginx,elb-uni-web-1719416633.ap-southeast-1.elb.amazonaws.com,0,False
+popular,www.thaipoliceonline.go.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,nriis.go.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,onlinewebadt2.oic.or.th,True,disputed,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,d6zla2o.ng.impervadns.net,4,False
+popular,officework.co.th,False,disputed,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Apache/2,,0,False
+popular,moph.id.th,False,disputed,,,,Cloudflare,,INET-TH-AS - Internet Thailand Company L,nginx,moph.id.th.cdn.cloudflare.net,1,True
+popular,mi-test.obec.go.th,False,disputed,,,,,,OBEC-AS-AP - Office of the basic educati,nginx,,0,False
+popular,infocenter.oic.go.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,CloudWAF,a9758e15a0f54c6b92f5b69a9a16b091.vip3.huaweicloudwaf.com,0,False
+popular,mooc.dtam.moph.go.th,True,P,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Apache/2.4.52 (Ubuntu),cmymy7b.ng.impervadns.net,4,False
+popular,www.garena.co.th,False,disputed,,,,,,PROENNET-AS - Proen Corp Public Company ,nginx,,0,False
+popular,bpsnet.patana.ac.th,False,N,,,,,,AWN-BANGKOK-PATANA-SCHOOL-AS-AP - Bangko,Microsoft-IIS/10.0,,0,False
+popular,www.mercedes-benz.co.th,True,N,Akamai,Akamai,,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",,cdn.oneweb.mercedes-benz.com cdn.oneweb.mercedes-benz.com.edgekey.net e40215.dsc,3,True
+popular,mooc.pim.ac.th,False,P,,,,,,"AMAZON-02 - Amazon.com, Inc., US",nginx/1.10.3 (Ubuntu),pim-edx-elb-1536841059.ap-southeast-1.elb.amazonaws.com,0,False
+popular,amss.aya1.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,CloudWAF,,0,False
+popular,amss.sukhothai2.go.th,False,S,,,,,,"DRAGONHISPEED-AS-AP - dragonhispeed, TH",nginx/1.24.0 (Ubuntu),,0,False
+popular,afc.ccib.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,smartoffice.phitsanulok2.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,alro.eoffice.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,alro.eoffice.go.th.cdn.cloudflare.net,4,False
+popular,col.tleasing.co.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,academic.dusit.ac.th,False,disputed,,,,,,"SDU-AS-AP - Suan Dusit University, TH",,,0,False
+popular,amss.kkn5.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,amss.korat3.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,hrms.otepc.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,nginx/1.21.6,,0,False
+popular,iexpense.tungthanasin.co.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,allprocess.cpall.co.th,True,S,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,d8rqh91ck1u59.cloudfront.net,2,True
+popular,amss.ksn1.go.th,False,S,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,nginx,,0,False
+popular,www.forest.go.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,mylocker.virginactive.co.th,False,P,,,,,,TIDCC-AS-AP - True Internet Data Center ,Microsoft-IIS/8.5,,0,False
+popular,anyregis.nbtc.go.th,False,P,,,,,,NBTC-THAI-AS-TH - Office of the National,Microsoft-IIS/10.0,,0,False
+popular,admission.su.ac.th,False,P,,,,,,"UNINET-AS-SU-AP - Silpakorn University, ",Apache/2.4.52 (Ubuntu),admissions.su.ac.th,0,False
+popular,tdac.immigration.go.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,mhesi.eoffice.go.th,False,S,,,,Cloudflare,,INET-TH-AS - Internet Thailand Company L,APISIX,mhesi.eoffice.go.th.cdn.cloudflare.net,1,True
+popular,apdsouth.fisheries.go.th,True,X,,,,,,FISHERIES-AS-AP - Department of Fisherie,Apache/2.4.66 (Unix) Open,,0,False
+popular,www.synphaet.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.sony.co.th,True,N,Akamai,Akamai,,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",,www.gwt-amea.edgekey.net e175588.dsca.akamaiedge.net,3,True
+popular,muhr.mahidol.ac.th,False,S,,,,Akamai,,"TOT-NET - TOT Public Company Limited, TH",,muhr.mahidol.ac.th.edgesuite.net a873.dscb.akamai.net,1,True
+popular,www.vmdrug.co.th,True,B,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,digital-id.triplet.co.th,False,P,,,,,,TTBP-AS-AP - Triple T Broadband Public C,,,0,False
+popular,myoffice.atg.go.th,False,S,,,,,,"DRAGONHISPEED-AS-AP - dragonhispeed, TH",nginx,,0,False
+popular,amss.nkpedu1.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,amss.cme2.go.th,False,S,,,,,,AWN-IDC-AS - Internet Datacenter Network,Apache/2,,0,False
+popular,b2beservice.bangchak.co.th,False,B,,,,,,ICS-AS-AP - True Internet assigned for I,,,0,False
+popular,agency-wol.gfmis.go.th,False,S,,,,,,"MOF-TH-AS-AP - Ministry of Finance, TH",,portal-2.gfmis.go.th,0,False
+popular,alro-servicecenter.alro.go.th,False,P,,,,,,TTBP-AS-AP - Triple T Broadband Public C,nginx,,0,False
+popular,amss.nayok.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,admission.reg.cmu.ac.th,True,P,,,,,,"CMU-TH-AP - Chiang Mai University, TH",nginx,proxy.reg.cmu.ac.th,0,False
+popular,iguitarmusic.co.th,False,P,,,,,,BANGMODENTERPRISE-TH - Bangmod Enterpris,Nginx_Rc-Cr,,0,False
+popular,www.ramafoundation.or.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,ams.krungthai-axa.co.th,True,S,,,,Akamai,,GLOBAL-TRANSIT-TOT-IIG-TH - TOT Public C,,ams.krungthai-axa.co.th.edgekey.net e180225.b.akamaiedge.net,1,True
+popular,admission.msu.ac.th,True,P,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,admission.msu.ac.th.cdn.cloudflare.net,4,False
+popular,www.prd.go.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache,,0,False
+popular,www.bumrungrad.com,True,N,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.bumrungrad.com.cdn.cloudflare.net,4,False
+popular,agentsk.srikrungbroker.co.th,False,S,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,,srikrungbroker-agw.eastasia.cloudapp.azure.com,0,False
+popular,docconzol.team.co.th,False,S,,,,,,"UIH-BBB-AS-AP - UIH, TH",Microsoft-IIS/10.0,,0,False
+popular,dpa-sso.otepc.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,nginx/1.18.0 (Ubuntu),,0,False
+popular,dohgis.doh.go.th,True,N,Imperva,Imperva,Imperva,,Imperva,"INCAPSULA - Incapsula Inc, US",Microsoft-IIS/8.5,,3,False
+popular,www.electrolux.co.th,True,disputed,Akamai,Akamai,Akamai,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",AkamaiGHost,www.electrolux.com.edgekey.net e367774.dsca.akamaiedge.net,4,False
+popular,ams.cpall.co.th,True,S,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,d32w7kv4otg6xl.cloudfront.net,2,True
+popular,smartarea.srb1.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,bank-crux-38,False,P,,,,,,(withheld),(withheld),(withheld),0,False
+popular,school.nacc.go.th,True,X,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,shoponline.mrdiy.co.th,True,P,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",nginx,d1s5d0l8d42u9u.cloudfront.net,2,True
+popular,services.eastspring.co.th,True,P,Imperva,Imperva,Imperva,,Imperva,"INCAPSULA - Incapsula Inc, US",Microsoft-IIS/10.0,,3,False
+popular,smart.ubn1.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,Apache/2,,0,False
+popular,e-saraban.rmutp.ac.th,False,S,,,,,,"RMUTP-AS-AP - University campus network,",Apache,,0,False
+popular,e-office-amss.cmarea3.go.th,False,S,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,nginx,,0,False
+popular,e-office.rlpd.go.th,False,S,,,,Cloudflare,,INET-TH-AS - Internet Thailand Company L,APISIX,e-office.rlpd.go.th.cdn.cloudflare.net,1,True
+popular,smart1662.pwa.co.th,False,S,,,,,,PWA-AS-TH - Provincial waterworks author,nginx/1.14.1,,0,False
+popular,pacc.eoffice.go.th,False,S,,,,Cloudflare,,INET-TH-AS - Internet Thailand Company L,APISIX,pacc.eoffice.go.th.cdn.cloudflare.net,1,True
+popular,pealife.pea.co.th,True,S,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,djs166pedjfqk.cloudfront.net,2,True
+popular,www.expedia.co.th,True,P,Akamai,Akamai,,Akamai,Akamai,"AKAMAI-ASN1 - Akamai International B.V.,",istio-envoy,wwwexpediacoth.dv.edgekey.net e91552.dscx.akamaiedge.net,3,True
+popular,service.co.th,False,X,,,,,,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",nginx,,0,False
+popular,otop2.cdd.go.th,False,B,,,,,,"UIH-BBB-AS-AP - UIH, TH",nginx/1.24.0 (Ubuntu),,0,False
+popular,smart.oic.or.th,True,X,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,r6haoue.ng.impervadns.net,4,False
+popular,udh-dh.moph.go.th,True,disputed,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,nginx,,0,False
+popular,fdh.moph.go.th,True,I,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,fdh.moph.go.th.cdn.cloudflare.net,4,False
+popular,www.chubb.com,True,N,,,Akamai,Akamai,Akamai,GLOBAL-TRANSIT-TOT-IIG-TH - TOT Public C,AkamaiGHost,www.chubb.com.edgekey.net e7494.dscb.akamaiedge.net,2,True
+popular,saraban.dla.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,Apache-Coyote/1.1,,0,False
+popular,saraban.fio.co.th,False,S,,,,,,TTBP-AS-AP - Triple T Broadband Public C,Apache,,0,False
+popular,sara.rmutk.ac.th,False,S,,,,,,GITS-TH-AS-AP - Government Information T,Apache,,0,False
+popular,sarabun.opm.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,Apache,,0,False
+popular,www.lifeif.or.th,False,N,,,,,,"DE-CORP - DE-CORP, TH",Apache/2,,0,False
+popular,fmis-front.railway.co.th,False,S,,,,,,AWN-RAILWAY-AS-AP - State Railway of Tha,,,0,False
+popular,home.sia.co.th,False,N,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,nginx/1.18.0 (Ubuntu),,0,False
+popular,www.kstsystem.co.th,True,P,,,,,,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",openresty,sites.readyplanet.net,0,False
+popular,hris.tistr.or.th,False,S,,,,,,SYMPHONY-AP-TH - Symphony Communication ,Microsoft-IIS/10.0,,0,False
+popular,mdes.eoffice.go.th,False,S,,,,Cloudflare,,INET-TH-AS - Internet Thailand Company L,APISIX,mdes.eoffice.go.th.cdn.cloudflare.net,1,True
+popular,hris.port.co.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,www.kpp2.go.th,False,N,,,,,,GITS-TH-AS-AP - Government Information T,Apache/2.4.58 (Ubuntu),,0,False
+popular,hris.mch.mfu.ac.th,False,S,,,,,,UNINET-AS-MFU - Mae Fah Luang University,nginx,,0,False
+popular,s.lazada.co.th,False,P,,,,,,ALIBABA-CN-NET - Alibaba (US) Technology,Tengine/Aserver,xjp.wagbridge-lazada.alibaba-inc.com xjp.wagbridge-lazada.alibaba-inc.com.gds.al,0,False
+popular,hris-v11.nok.co.th,False,S,,,,,,"AMAZON-02 - Amazon.com, Inc., US",nginx,tnchrmsfrontend02-alb-1826132388.ap-southeast-1.elb.amazonaws.com,0,False
+popular,medicina.fda.moph.go.th,False,X,,,,,,GITS-TH-AS-AP - Government Information T,,,0,False
+popular,saranukromthai.or.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,bank-crux-28,False,N,,,,,,(withheld),(withheld),(withheld),0,False
+popular,gold2go.intergold.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,newtrade.mtsgold.co.th,False,P,,,,,,INET-TH-AS - Internet Thailand Company L,nginx,,0,False
+popular,anan-hosp.go.th,False,N,,,,,,TOT-LLI-AS-AP - TOT Public Company Limit,Microsoft-IIS/10.0,,0,False
+popular,internal.railway.co.th,False,S,,,,,,AWN-RAILWAY-AS-AP - State Railway of Tha,Microsoft-IIS/10.0,,0,False
+popular,member-thaieasypass.exat.co.th,False,P,,,,,,EXAT-NET-TH - Expressway Authority of Th,,,0,False
+popular,nisit.co.th,False,disputed,,,,,,BANGMODENTERPRISE-TH - Bangmod Enterpris,nginx,,0,False
+popular,imis.psru.ac.th,False,S,,,,,,PSRU-AS-AP - PibulSongkramRajabhat Unive,Apache/2.4.18 (FreeBSD) O,,0,False
+popular,addin.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,alrolandonline.alro.go.th,True,P,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",nginx,pwwvuwt.ng.impervadns.net,4,False
+popular,alimentum.fda.moph.go.th,False,X,,,,,,GITS-TH-AS-AP - Government Information T,Microsoft-IIS/10.0,,0,False
+popular,amss.surat2.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,CloudWAF,,0,False
+popular,amss.pattani1.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,alro.go.th,True,N,Imperva,Imperva,Imperva,,Imperva,"INCAPSULA - Incapsula Inc, US",,,3,False
+popular,amss.ednan1.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache/2.4.10 (Unix) Open,,0,False
+popular,www.bora.dopa.go.th,False,N,,,,,,TOT-LLI-AS-AP - TOT Public Company Limit,,,0,False
+popular,aisplay.ais.th,True,P,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,d2rdhkuvubjsn2.cloudfront.net,2,True
+popular,www.kkzone1.go.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,akaorder.zengroup.co.th,True,disputed,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",Microsoft-IIS/10.0,d2ykok8zas0utk.cloudfront.net,2,True
+popular,myoffice2569.brm1.go.th,True,S,,,,,,POP-IDC-TH - POPIDC powered by CSLoxinfo,nginx,,0,False
+popular,myoffice.pbn2.go.th,False,S,,,,,,"DRAGONHISPEED-AS-AP - dragonhispeed, TH",nginx,,0,False
+popular,intranet.cad.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,intranet.cad.go.th.cdn.cloudflare.net,4,False
+popular,regis.rmutl.ac.th,False,disputed,,,,,,RMUTL-AS-AP - Rajamangala University of ,nginx,,0,False
+popular,www.pea.co.th,True,N,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,debd0u2hjjunk.cloudfront.net,2,True
+popular,ddc.moph.go.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,myoffice.srn3.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,tsmthai.dlt.go.th,False,disputed,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,Microsoft-IIS/10.0,,0,False
+popular,www.kmutt.ac.th,False,N,,,,,,KMUTT-AP - King Mongkut_s University of ,nginx,mainwebreverse.kmutt.ac.th,0,False
+popular,trading.maybank.co.th,True,P,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",MBT Server,lor5wn6.ng.impervadns.net,4,False
+popular,www.khonkaenram.com,False,N,,,,,,"AMAZON-02 - Amazon.com, Inc., US",nginx/1.24.0 (Ubuntu),,0,False
+popular,reg4.sut.ac.th,False,P,,,,,,SUT-AS-AP - Suranaree University of Tech,Microsoft-HTTPAPI/2.0,,0,False
+popular,tosm-portal.exe.in.th,True,X,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,report.dopa.go.th,False,disputed,,,,,,GITS-TH-AS-AP - Government Information T,Microsoft-IIS/8.5,,0,False
+popular,www.thailandpost.co.th,True,N,,,,Akamai,,GLOBAL-TRANSIT-TOT-IIG-TH - TOT Public C,,thailandpost-coth.edgekey.net e331282.dscb.akamaiedge.net,1,True
+popular,topclinic.in.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,netsat.kku.ac.th,False,P,,,,,,SNAKER-AS-AP - Ministry of University Af,nginx,rev-proxy-c00.kku.ac.th,0,False
+popular,www.amoney.co.th,False,N,,,,,,INET-TH-AS - Internet Thailand Company L,Apache,amoney.co.th,0,False
+popular,register.thaimooc.ac.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.amr.pea.co.th,False,disputed,,,,,,"SAMART-INFONET-AS - Samart Infonet Co., ",Microsoft-IIS/7.5,,0,False
+popular,cs8.chi.or.th,False,I,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,,,0,False
+popular,www.easymoney.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,bank-crux-09,False,B,,,,,,(withheld),(withheld),(withheld),0,False
+popular,mis-doi.rta.mi.th,False,S,,,,,,"RoyalThaiArmy-AS-AP - Royal Thai Army, T",openresty,,0,False
+popular,bank-crux-22,True,disputed,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+popular,misweb.chonburi.spu.ac.th,False,S,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,******************,,0,False
+popular,jms.jtexpress.co.th,False,S,,,,,,"ACE-AS-AP - ACE, SG",nginx,jms.jtexpress.co.th.eo.dnse4.com,0,False
+popular,dd.samsunglife.co.th,False,S,,,,,,"F5 - F5 Networks SARL, FR",volt-adc,ves-io-3cc5062e-1849-44b5-9c29-fbab040ad465.ac.vh.ves.io,0,False
+popular,gypstore.co.th,False,disputed,,,,,,METRABYTE-TH - 453 Ladplacout Jorakhaebu,nginx,,0,False
+popular,cloud.workplus.co.th,False,S,,,,,,PROENNET-AS - Proen Corp Public Company ,Microsoft-IIS/8.0,,0,False
+popular,mooc.buu.ac.th,False,P,,,,,,"UNINET-AS-AP - UNINET-TH, TH",Caddy,,0,False
+popular,mis5.bsru.ac.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.demononline.in.th,False,P,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache/2.4.10 (Debian),demononline.in.th,0,False
+popular,hcode.moph.go.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,hcode.moph.go.th.cdn.cloudflare.net,4,False
+popular,ticket.harborland.co.th,False,P,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Microsoft-IIS/10.0,,0,False
+popular,www.fiber.3bb.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,fiber.3bb.co.th.cdn.cloudflare.net,4,False
+popular,govwelfare.cgd.go.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,rpbs-vii.rta.mi.th,False,S,,,,,,"RoyalThaiArmy-AS-AP - Royal Thai Army, T",Apache/2.4.65 (Ubuntu),,0,False
+popular,myoffice2569.surat3.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,CloudWAF,ac4c3298646a40c39c56d48aa980666b.vip3.huaweicloudwaf.com,0,False
+popular,tftrack.tfg.co.th,False,S,,,,,,"F5 - F5 Networks SARL, FR",volt-adc,ves-io-57724c37-4cab-4317-b555-f25a57493c9c.ac.vh.ves.io,0,False
+popular,sasom.co.th,True,P,,,,,,"AMAZON-02 - Amazon.com, Inc., US",Vercel,,0,False
+popular,saraban.swu.ac.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,APISIX,,0,False
+popular,ns2.kksec.go.th,False,X,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Apache/2,,0,False
+popular,saraban.hss.moph.go.th,False,S,,,,,,MOPH-TH-AP - Information Technology Offi,Apache,,0,False
+popular,sarabun.sk1edu.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,centralfoodwholesale.co.th,True,B,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,safesmart.tokiomarinesafety.co.th,True,S,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Microsoft-IIS/10.0,d9soq5o.ng.impervadns.net,4,False
+popular,mpp.sbpac.go.th,True,disputed,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,Apache/2.4.54 (Debian),,0,False
+popular,rps-sev.gif.or.th,False,P,,,,,,"ORACLE-BMC-31898 - Oracle Corporation, U",ZENEDGE,rps-sev-gif-or-th.o.waas.oci.oraclecloud.net tm.inregion.waas.oci.oraclecloud.ne,0,False
+popular,ossbkn.moe.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx/1.18.0 (Ubuntu),,0,False
+popular,www.topnews.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,gdcatalog.go.th,False,N,,,,,,GITS-TH-AS-AP - Government Information T,,,0,False
+popular,prod-api.nextcapital.co.th,False,disputed,,,,,,"AMAZON-02 - Amazon.com, Inc., US",nginx/1.27.2,,0,False
+popular,eprocurement.pea.co.th,True,B,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,ab851dc6987c4571874b0f011f6e35f5.v1.radwarecloud.net d1icfae9eernw3.cloudfront.n,2,True
+popular,www.opsmoac.go.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache,,0,False
+popular,esaraban.fda.moph.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,APISIX,,0,False
+popular,eservice.ic.or.th,False,X,,,,,,"HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK",CW,ae9a71fccc2e4eb39c9a2d8abd1be89e.vip1.huaweicloudwaf.com,0,False
+popular,www.peaceandliving.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,csgcheck.dcy.go.th,False,P,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache-Coyote/1.1,,0,False
+popular,etrainingtdi.bangkok.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,etrainingtdi.bangkok.go.th.cdn.cloudflare.net,4,False
+popular,csso.fwd.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,fwdssoth-cd-hxxudd1s4vfzzshl.edge.tenants.au.auth0.com fwdssoth.au.auth0.com lru,4,False
+popular,creator.shopee.co.th,False,B,,,,,,SHOPEE-AS - SHOPEE SINGAPORE PRIVATE LIM,SGW,mp-others-sg7-sg8-32.dr-wan.shopeemobile.com e3dk718k.nlb.sgw.shopeemobile.com,0,False
+popular,eoffice.bsru.ac.th,False,S,,,,,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",Microsoft-IIS/10.0,,0,False
+popular,employmentguide.doe.go.th,False,P,,,,,,NTPCL-AS-AP - National Telecom Public Co,CloudWAF,b12ed14212544115a258c429180f67c8.vip3.huaweicloudwaf.com,0,False
+popular,eoffice.energy.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,APISIX,,0,False
+popular,edoc.railway.co.th,False,S,,,,,,AWN-RAILWAY-AS-AP - State Railway of Tha,Microsoft-IIS/10.0,,0,False
+popular,epp-ieat.ieat.go.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache,,0,False
+popular,ddc.eoffice.go.th,False,S,,,,Cloudflare,,INET-TH-AS - Internet Thailand Company L,APISIX,ddc.eoffice.go.th.cdn.cloudflare.net,1,True
+popular,eoffice.parliament.go.th,False,S,,,,,,SHR-AS-AP - The Secretariat of House of ,,,0,False
+popular,c7.sk3.go.th,True,X,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,checkmd.tmc.or.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,ro.gnjoy.in.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,gcc.go.th,False,N,,,,,,TOT-IDC-AS-AP - Internet Data Center Ser,nginx/1.31.1,,0,False
+popular,elab.cpe.ku.ac.th,False,S,,,,,,"NONTRINET-AS-AP - Kasetsart University, ",nginx/1.18.0 (Ubuntu),,0,False
+popular,eoffice.mbu.ac.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,APISIX,,0,False
+popular,gecanvas.kku.ac.th,False,S,,,,,,SNAKER-AS-AP - Ministry of University Af,nginx,,0,False
+popular,eoffice.moj.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,APISIX,,0,False
+popular,smart.chaiyaphum3.go.th,False,S,,,,,,OBEC-AS-AP - Office of the basic educati,Apache/2.4.6 (CentOS) Ope,,0,False
+popular,elearning.rpphosp.go.th,False,S,,,,,,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",nginx-rc,,0,False
+popular,eprotection.labour.go.th,False,disputed,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,qmixchana.qmix.co.th,False,S,,,,,,COMNET-TH - KSC Commercial Internet Co. ,Microsoft-IIS/8.5,,0,False
+popular,tcl99bms.transport.co.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,nginx/1.14.1,,0,False
+popular,edoc.ubu.ac.th,False,S,,,,,,"UBU-AS-AP - Ubon Ratchathani University,",Apache,,0,False
+popular,lead.in.th,False,P,,,,,,PUBNET-TH-AS - Thailand Public backbone ,nginx,,0,False
+popular,taekwondo.or.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,learning.redcross.or.th,False,P,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,nginx,,0,False
+popular,student.netsat.kku.ac.th,False,P,,,,,,SNAKER-AS-AP - Ministry of University Af,nginx,rev-proxy-b.kku.ac.th,0,False
+popular,kumooc.ku.th,False,P,,,,,,"HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK",nginx,,0,False
+popular,eform.ais.co.th,False,S,,,,,,SUPERBROADBANDNETWORK-AS-AP - Super Broa,"Advance Info Service Co.,",,0,False
+popular,tbsc.myhr.co.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx,,0,False
+popular,sut.eoffice.go.th,False,S,,,,Cloudflare,,INET-TH-AS - Internet Thailand Company L,APISIX,sut.eoffice.go.th.cdn.cloudflare.net,1,True
+popular,www.customs.go.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,Apache,,0,False
+popular,swis.acs.ac.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,swis.act.ac.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,bank-crux-32,True,B,Akamai,Akamai,,Akamai,Akamai,(withheld),(withheld),(withheld),3,True
+popular,pfs.opec.go.th,False,I,,,,,,"UNINET-AS-AP - UNINET-TH, TH",,,0,False
+popular,www.doa.go.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,volt-adc,,0,False
+popular,smart.mdh.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,smartdata.amnat-ed.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.camphub.in.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,mso.eoffice.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,APISIX,,0,False
+popular,app.dtac.co.th,True,P,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,d17yxeq059ymu1.cloudfront.net,2,True
+popular,sru.ac.th,True,N,,,,,,SRU-AS-AP - Suratthani ratjabhat univers,nginx,,0,False
+popular,easybio.in.th,False,X,,,,,,METRABYTE-TH - 453 Ladplacout Jorakhaebu,nginx,,0,False
+popular,www.newbalance.co.th,True,P,Fastly,Fastly,,Fastly,Fastly,"FASTLY - Fastly, Inc., US",,n.sni.global.fastly.net,3,True
+popular,app.me2plus.co.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,ssonext.kku.ac.th,False,S,,,,,,SNAKER-AS-AP - Ministry of University Af,nginx,rev-proxy.kku.ac.th,0,False
+popular,sso.thaimooc.ac.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,postbase.thailandpost.co.th,True,N,,,,Akamai,,GLOBAL-TRANSIT-TOT-IIG-TH - TOT Public C,,thailandpost-coth.edgekey.net e331282.dscb.akamaiedge.net,1,True
+popular,proms.truecorp.co.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,proms.truecorp.co.th.cdn.cloudflare.net,4,False
+popular,dms.appleauction.co.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,sportbooking.mfu.ac.th,False,disputed,,,,,,UNINET-AS-MFU - Mae Fah Luang University,nginx,,0,False
+popular,smartoffice.ska1.go.th,False,S,,,,,,NTPCL-AS-AP - National Telecom Public Co,CloudWAF,c37bb5c885bd4087b4d0d2f954ce04ca.vip3.huaweicloudwaf.com,0,False
+popular,learner.thaimooc.ac.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,patplms.panyapiwat.ac.th,False,S,,,,,,COMNET-TH - KSC Commercial Internet Co. ,nginx,,0,False
+popular,digital-id.ais.th,False,P,,,,,,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft ,,,0,False
+popular,ksp2569-2.inet.co.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,ksp2569-2.inet.co.th.cdn.cloudflare.net,4,False
+popular,www2.reg.chula.ac.th,False,P,,,,,,"ERX-CHULANET - Chulalongkorn University,",nginx/1.18.0,,0,False
+popular,cs.stou.ac.th,True,X,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.lcbp.co.th,True,P,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,nginx,lcbp.co.th,0,False
+popular,www.tcc.or.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.dsd.go.th,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Microsoft-IIS/8.5,d8sjdwl.ng.impervadns.net,4,False
+popular,e-manage.rmutto.ac.th,False,S,,,,,,UNINET-AS-RMUTTO-BP - Rajamangala Univer,Microsoft-IIS/10.0,,0,False
+popular,dpa-req.otepc.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,nginx/1.18.0 (Ubuntu),,0,False
+popular,loan.fsmartcapital.co.th,False,S,,,,,,SYMPHONY-AP-TH - Symphony Communication ,Apache,,0,False
+popular,www.ksp.or.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx,,0,False
+popular,apply.rmutt.ac.th,False,P,,,,,,RIT-AS-AP - Rajamangala Institute of Tec,nginx,,0,False
+popular,digital.car.chula.ac.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARESPECTRUM - Cloudflare London, ",cloudflare,dcchula.bepress.com,3,False
+popular,report-ppsf.doae.go.th,False,S,,,,,,"UIH-BBB-AS-AP - UIH, TH",Apache/2.4.41 (Ubuntu),,0,False
+popular,sprdd.fanghospital.go.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,reg.lru.ac.th,False,P,,,,,,"LRU-AS-AP - LOEI university network ,LOE",nginx/1.14.0 (Ubuntu),,0,False
+popular,reg2.sut.ac.th,False,P,,,,,,SUT-AS-AP - Suranaree University of Tech,Microsoft-IIS/10.0,,0,False
+popular,regis.rmu.ac.th,False,P,,,,,,RMU-AS-AP - Rajabhat Mahasarakham Univer,Microsoft-IIS/10.0,,0,False
+popular,www.smig.co.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,reg3.sut.ac.th,False,P,,,,,,SUT-AS-AP - Suranaree University of Tech,Microsoft-IIS/10.0,,0,False
+popular,redeem.fconline.garena.in.th,False,P,,,,,,PROENNET-AS - Proen Corp Public Company ,nginx,,0,False
+popular,recruitment.rta.mi.th,False,P,,,,,,"RoyalThaiArmy-AS-AP - Royal Thai Army, T",Apache/2.4.6 (CentOS) Ope,,0,False
+popular,e-office.bde.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,APISIX,,0,False
+popular,e-service.port.co.th,False,B,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,e-sign.buu.ac.th,False,S,,,,,,"UNINET-AS-AP - UNINET-TH, TH",Apache/2.4.56 (Debian),azure-intweb.buu.ac.th,0,False
+popular,smartpos.aurora.co.th,False,S,,,,,,"UIH-BBB-AS-AP - UIH, TH",Microsoft-IIS/10.0,,0,False
+popular,rms.tatc.ac.th,False,S,,,,,,SYMPHONY-AP-TH - Symphony Communication ,Apache/2.4.6 (CentOS) Ope,,0,False
+popular,ro5web.triplet.co.th,False,S,,,,,,TTBP-AS-AP - Triple T Broadband Public C,,,0,False
+popular,bds.sme.go.th,False,B,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,Microsoft-IIS/10.0,,0,False
+popular,e-dp.scgp.co.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,saraban.dot.go.th,False,S,,,,,,"DOT-AS-AP - Department of Tourism, TH",Apache,,0,False
+popular,s2.bwlogistics.co.th,False,disputed,,,,,,TIDCC-AS-AP - True Internet Data Center ,Apache,,0,False
+popular,saraban.nesdc.go.th,False,S,,,,,,PROENNET-AS - Proen Corp Public Company ,2.0.0,,0,False
+popular,www.immigration.go.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,sasukoonchai.anamai.moph.go.th,False,N,,,,,,MOPH-TH-AP - Information Technology Offi,Microsoft-IIS/10.0,www3.anamai.moph.go.th,0,False
+popular,www.itax.in.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.nha.co.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,www.vibhavadi.com,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,spm.pwa.co.th,False,S,,,,,,PWA-AS-TH - Provincial waterworks author,,,0,False
+popular,bgcp-salesman.bigc.co.th,False,S,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,BlackBox,,0,False
+popular,www.autosoftware.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www4.fisheries.go.th,True,disputed,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,yhmi37f.ng.impervadns.net,4,False
+popular,www.charleskeith.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,commcloud.prod-bcwj-charleskeith-co-th.cc-ecdn.net commcloud.prod-bcwj-charleske,4,False
+popular,www.tyreplus.co.th,False,N,,,,,,"AMAZON-02 - Amazon.com, Inc., US",Apache,,0,False
+popular,dlearning.spu.ac.th,False,S,,,,,,"SPU-AS-TH - Sripatum University, TH",Apache/2.4.37 (centos) Op,,0,False
+popular,www.tsn.ac.th,False,N,,,,,,"AMAZON-02 - Amazon.com, Inc., US",nginx,,0,False
+popular,itap.nacc.go.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.ttnplus.co.th,False,N,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,Apache/2,,0,False
+popular,itas.nacc.go.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,amss.nst2.go.th,False,S,,,,,,"MOE-AS-AP - Ministry of education, TH",Apache/2.4.6 (CentOS) Ope,,0,False
+popular,sso.tisi.go.th,False,B,,,,,,INET-TH-AS - Internet Thailand Company L,Apache/2.4.37 (centos) Op,,0,False
+popular,dss.deves.co.th,True,S,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,vqym87e.x.incapdns.net,4,False
+popular,login.mea.or.th,False,disputed,,,,,,MEA-AS-AP - Metropolitan Electricity Aut,,,0,False
+popular,misn.pbri.ac.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,mooc.chula.ac.th,False,P,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,nginx/1.18.0 (Ubuntu),www.mooc.chula.ac.th,0,False
+popular,mms.sso.go.th,False,disputed,,,,,,SOCIAL-TH - 88/28 Moo 4 Tiwanont Road No,,,0,False
+popular,metro.bemplc.co.th,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,gz7yz53.ng.impervadns.net,4,False
+popular,marineapp.md.go.th,False,disputed,,,,,,GITS-TH-AS-AP - Government Information T,Apache/2.4.41 (Ubuntu),,0,False
+popular,bank-crux-34,False,X,,,,,,(withheld),(withheld),(withheld),0,False
+popular,medeva.fda.moph.go.th,False,X,,,,,,GITS-TH-AS-AP - Government Information T,,,0,False
+popular,www.wepay.in.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,seamlessfordmis.nhso.go.th,False,I,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,science.buu.ac.th,False,N,,,,,,"UNINET-AS-AP - UNINET-TH, TH",nginx/1.24.0 (Ubuntu),,0,False
+popular,onlinetraining.dsd.go.th,False,P,,,,,,GITS-TH-AS-AP - Government Information T,nginx/1.18.0 (Ubuntu),,0,False
+popular,www.lifelong.cmu.ac.th,False,N,,,,,,"CMU-TH-AP - Chiang Mai University, TH",nginx,,0,False
+popular,www.twinkl.co.th,True,P,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,vzoqcxe.x.incapdns.net,4,False
+popular,compasia.co.th,True,P,,,CloudFront,,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,,1,True
+popular,www.ntplc.co.th,False,N,,,,,,TOT-IDC-AS-AP - Internet Data Center Ser,Microsoft-IIS/10.0,,0,False
+popular,correct.eoffice.go.th,False,S,,,,Cloudflare,,INET-TH-AS - Internet Thailand Company L,APISIX,correct.eoffice.go.th.cdn.cloudflare.net,1,True
+popular,wf3bb.triplet.co.th,False,S,,,,,,TTBP-AS-AP - Triple T Broadband Public C,nginx,,0,False
+popular,wzzo.truecorp.co.th,True,X,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,wzzo.truecorp.co.th.cdn.cloudflare.net,4,False
+popular,wesafe.pea.co.th,True,S,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,d3l7x8xc0kqud5.cloudfront.net,2,True
+popular,welfare.dla.go.th,False,I,,,,,,"UIH-BBB-AS-AP - UIH, TH",Apache-Coyote/1.1,,0,False
+popular,shoponline.ondemand.in.th,False,P,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,nginx,,0,False
+popular,webapp5.icc.co.th,False,S,,,,,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",Microsoft-IIS/7.5,,0,False
+popular,app.dos.co.th,False,X,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,Microsoft-IIS/10.0,,0,False
+popular,cs10.chi.or.th,False,I,,,,,,"ANET-TH-AP - A-Net Co., Ltd., TH",Microsoft-IIS/10.0,,0,False
+popular,app.shopeepay.co.th,False,P,,,,,,SHOPEE-AS - SHOPEE SINGAPORE PRIVATE LIM,SGW,,0,False
+popular,services.tnmc.or.th,False,P,,,,,,SYMPHONY-AP-TH - Symphony Communication ,nginx/1.15.10,,0,False
+popular,dbdregcom.dbd.go.th,True,B,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Apache,iq9dfr5.ng.impervadns.net,4,False
+popular,arrest.dopa.go.th,True,I,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",nginx/1.20.1,wxivmou.ng.impervadns.net,4,False
+popular,apps.itd.co.th,False,S,,,,,,SYMPHONY-AP-TH - Symphony Communication ,nginx/1.19.10,,0,False
+popular,appdb.tisi.go.th,False,disputed,,,,,,GITS-TH-AS-AP - Government Information T,Apache/2,,0,False
+popular,crocs.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,apps.flexspacelms.ssru.ac.th,False,S,,,,,,COMNET-TH - KSC Commercial Internet Co. ,Caddy,,0,False
+popular,www.tqm.co.th,False,disputed,,,,,,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",Google Frontend,,0,False
+popular,armymis-sp5.rta.mi.th,False,S,,,,,,"RoyalThaiArmy-AS-AP - Royal Thai Army, T",openresty,,0,False
+popular,bank-crux-18,False,X,,,,,,(withheld),(withheld),(withheld),0,False
+popular,www.treasury.go.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,de-system.svoa.co.th,False,disputed,,,,,,"ANET-TH-AP - A-Net Co., Ltd., TH",Microsoft-IIS/10.0,system.svoa.co.th,0,False
+popular,dmama2.pwa.co.th,False,disputed,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx,,0,False
+popular,dmama.pwa.co.th,False,disputed,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx/1.30.1,,0,False
+popular,e-learning.itcity.co.th,False,disputed,,,,,,"UIH-BBB-AS-AP - UIH, TH",nginx,,0,False
+popular,bank-crux-35,False,N,,,,,,(withheld),(withheld),(withheld),0,False
+popular,skj-customer.mazda.co.th,False,P,,,,,,"AMAZON-02 - Amazon.com, Inc., US",nginx/1.25.4,sky-journey-alb-1537884167.ap-southeast-1.elb.amazonaws.com,0,False
+popular,dssj.stou.ac.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,wbsc.dusit.ac.th,False,disputed,,,,,,"SDU-AS-AP - Suan Dusit University, TH",nginx,,0,False
+popular,e-cosys.rmutl.ac.th,False,disputed,,,,,,RMUTL-AS-AP - Rajamangala University of ,nginx,,0,False
+popular,smart.cr3.go.th,False,S,,,,,,CAPL-AS-AP - Contabo Asia Private Limite,Microsoft-IIS/10.0,,0,False
+popular,vnonmotor.viriyah.co.th,True,S,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",nginx,dgeb8vy.impervadns.net,4,False
+popular,smart.nb1.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,smart.sakon2.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,smartarea.nongkhai2.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,trueapp-insufficient.true.th,True,disputed,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",AmazonS3,d4e64cztrsxsk.cloudfront.net,2,True
+popular,vsurveyor.viriyah.co.th,False,S,,,,,,"UIH-BBB-AS-AP - UIH, TH",,,0,False
+popular,hronline.tungthanasin.co.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,idp.mahidol.ac.th,False,S,,,,,,"MAHIDOL-BORDER-AS - Mahidol University, ",Microsoft-HTTPAPI/2.0,,0,False
+popular,hrms.wu.ac.th,False,S,,,,,,"WU-TH-AP - Walailuk University, TH",nginx,,0,False
+popular,hrtoday.tfg.co.th,False,S,,,,,,"NTTCT-AS-TH-AP - NTTCTNET, TH",,,0,False
+popular,hotel.otep.go.th,False,P,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,nginx,,0,False
+popular,iel.co.th,False,N,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,nginx,,0,False
+popular,exam.cmu.ac.th,False,S,,,,,,"CMU-TH-AP - Chiang Mai University, TH",Apache,,0,False
+popular,foodhandler.anamai.moph.go.th,False,P,,,,,,MOPH-TH-AP - Information Technology Offi,Apache/2.4.58 (Win64) Ope,,0,False
+popular,rb-2.go.th,False,disputed,,,,,,TOT-IDC-AS-AP - Internet Data Center Ser,Apache/2.4.62 (AlmaLinux),,0,False
+popular,srmcitizen.nhso.go.th,False,P,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,assessprice.treasury.go.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,,,0,False
+popular,www.ku.ac.th,False,N,,,,,,"NONTRINET-AS-AP - Kasetsart University, ",XXXXXXX,,0,False
+popular,stat.bora.dopa.go.th,False,N,,,,,,TOT-LLI-AS-AP - TOT Public Company Limit,,,0,False
+popular,smr.pea.co.th,True,X,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,d3hzwbhl10xjtd.cloudfront.net,2,True
+popular,e-saraban.moi.go.th,True,S,,,,,,"MOINET-AS-AP - Ministry of Interior, TH",nginx,,0,False
+popular,e-report.energy.go.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,Microsoft-IIS/10.0,,0,False
+popular,ewp.doe.go.th,True,P,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,ewp.doe.go.th.cdn.cloudflare.net,4,False
+popular,e-waste.diw.go.th,False,B,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx,,0,False
+popular,www.psu.ac.th,True,N,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.psu.ac.th.cdn.cloudflare.net,4,False
+popular,instore.bnn.in.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,tedet.or.th,False,P,,,,,,METRABYTE-TH - 453 Ladplacout Jorakhaebu,Microsoft-IIS/10.0,,0,False
+popular,www.mcdonalds.co.th,True,disputed,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",Apache,d31ktsgrix5gpp.cloudfront.net,2,True
+popular,roc.gnjoy.in.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.kayak.co.th,True,N,Fastly,Fastly,,Fastly,Fastly,"FASTLY - Fastly, Inc., US",KAYAK/1.0,kayak.r9cdn.net dualstack.kayak.map.fastly.net,3,True
+popular,bank-crux-20,True,disputed,Imperva,Imperva,Imperva,,Imperva,(withheld),(withheld),(withheld),3,False
+popular,bank-crux-16,False,disputed,,,,,,(withheld),(withheld),(withheld),0,False
+popular,www.krungthai-axa.co.th,True,N,,,,Akamai,,GLOBAL-TRANSIT-TOT-IIG-TH - TOT Public C,,www.krungthai-axa.co.th.edgekey.net e180225.b.akamaiedge.net,1,True
+popular,thaimooc.ac.th,False,P,,,,,,GITS-TH-AS-AP - Government Information T,openresty,,0,False
+popular,www.3bb.co.th,False,N,,,,,,TTBP-AS-AP - Triple T Broadband Public C,,,0,False
+popular,amssplus.nsw2.go.th,False,S,,,,,,"MOE-AS-AP - Ministry of education, TH",Apache/2.4.6 (CentOS) Ope,,0,False
+popular,app.kwanchai.co.th,False,X,,,,,,GMO-Z-COM-TH - GMO-Z com NetDesign Holdi,Apache/2.4.6 (CentOS) Ope,app.nexta.co.th,0,False
+popular,3doctor.hss.moph.go.th,False,disputed,,,,,,SYMPHONY-AP-TH - Symphony Communication ,nginx/1.18.0 (Ubuntu),,0,False
+popular,saraban.amlo.go.th,False,S,,,,,,TTBP-AS-AP - Triple T Broadband Public C,Apache,,0,False
+popular,apps.rtaf.mi.th,False,S,,,,,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",nginx,,0,False
+popular,www.motorist.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,vpn.mittare.com,False,S,,,,,,COMNET-TH - KSC Commercial Internet Co. ,BigIP,,0,False
+popular,www.kaned3.go.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,admission.swu.ac.th,False,P,,,,,,"SWU-AS-UNINET - Education Network, TH",Apache,,0,False
+popular,waste.dla.go.th,False,disputed,,,,,,INET-TH-AS - Internet Thailand Company L,Apache-Coyote/1.1,,0,False
+popular,vogue.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,ams.forthsmart.co.th,False,S,,,,,,SYMPHONY-AP-TH - Symphony Communication ,Apache,,0,False
+popular,sarabun.kmutnb.ac.th,False,S,,,,,,INET-TH-AS - Internet Thailand Company L,APISIX,,0,False
+popular,ams.chubblife-agency.in.th,True,S,,,,Akamai,,GLOBAL-TRANSIT-TOT-IIG-TH - TOT Public C,,ams.chubblife-agency.in.th.edgekey.net e83355.b.akamaiedge.net,1,True
+popular,reg.mju.ac.th,False,P,,,,,,"UNINET-AS-AP - UNINET-TH, TH",Microsoft-IIS/8.5,,0,False
+popular,reg.chandra.ac.th,False,P,,,,,,CRU-AS-AP - Chandrakasem Rajabahat Unive,Microsoft-IIS/10.0,,0,False
+popular,reg5.sut.ac.th,False,P,,,,,,SUT-AS-AP - Suranaree University of Tech,Microsoft-IIS/10.0,,0,False
+popular,bank-crux-39,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,(withheld),(withheld),(withheld),3,False
+popular,reg2.ubu.ac.th,False,P,,,,,,"UBU-AS-AP - Ubon Ratchathani University,",Microsoft-IIS/8.5,,0,False
+popular,reg.thonburi-u.ac.th,False,P,,,,,,"UIH-BBB-AS-AP - UIH, TH",Microsoft-IIS/7.5,,0,False
+popular,reg.tni.ac.th,True,P,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,gaxsz83.ng.impervadns.net,4,False
+popular,ratchakitcha.soc.go.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.cgd.go.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.sgb.co.th,True,P,,,,,,"SUCURI-SEC - Sucuri, US",Sucuri/Cloudproxy,,0,False
+popular,www.infoquest.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,saving.egat.co.th,False,disputed,,,,,,EGAT-CO-TH - Electricity Generating Auth,Apache/2.4.4 (Unix) OpenS,,0,False
+popular,www.skechers.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,shop.myshopify.com shops.myshopify.com,3,False
+popular,www.chula.ac.th,True,N,Imperva,Imperva,Imperva,,Imperva,"INCAPSULA - Incapsula Inc, US",,,3,False
+popular,whtsvs.rd.go.th,False,disputed,,,,,,"RD-TH-AS-AP - The Revenue Department, TH",,,0,False
+popular,propertyscout.co.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.lottery.co.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,pvis.vec.go.th,False,I,,,,,,TOT-IDC-AS-AP - Internet Data Center Ser,,,0,False
+popular,www.interhome.co.th,False,disputed,,,,,,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",nginx,,0,False
+popular,media-center.moe.go.th,False,N,,,,,,"UNINET-AS-AP - UNINET-TH, TH",Apache,,0,False
+popular,bank-crux-06,True,P,Akamai,Akamai,,Akamai,Akamai,(withheld),(withheld),(withheld),3,True
+popular,bank-crux-17,False,disputed,,,,,,(withheld),(withheld),(withheld),0,False
+popular,www.ru.ac.th,False,N,,,,,,RAMKHAMHAENG-AS-AP - Ramkhamhaeng Univer,Apache/2.4.25 (Debian),,0,False
+popular,www.impact.co.th,False,N,,,,,,CSLOX-IDC-AS-AP - CS LOXINFO Public Comp,nginx,,0,False
+popular,mail.workd.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,mail.police.go.th,False,S,,,,,,SYMPHONY-AP-TH - Symphony Communication ,nginx,,0,False
+popular,recipe.ajinomoto.co.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.nakornthon.com,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,webga2020.mittare.com,False,S,,,,,,COMNET-TH - KSC Commercial Internet Co. ,,,0,False
+popular,webtime.hatari.co.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,webapp.generali.co.th,True,X,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,yzzrgzv.impervadns.net,4,False
+popular,rdmeter.pwa.co.th,False,S,,,,,,PWA-AS-TH - Provincial waterworks author,,,0,False
+popular,welfare.dcy.go.th,False,I,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx,,0,False
+popular,register-n3.glo.or.th,False,disputed,,,,,,GLO-AS-TH-AP - The Government Lottery Of,,register-n3.gt.glo.or.th,0,False
+popular,reg.npru.ac.th,False,P,,,,,,UNINET-AS-NPRU-AP - Nakhon Pathom Rajabh,Microsoft-IIS/8.5,,0,False
+popular,register.atc.chula.ac.th,False,P,,,,,,"ERX-CHULANET - Chulalongkorn University,",Microsoft-IIS/8.0,,0,False
+popular,reg.rmutp.ac.th,False,P,,,,,,"RMUTP-AS-AP - University campus network,",Microsoft-IIS/10.0,,0,False
+popular,registrar.ku.ac.th,True,P,,,,,,"NONTRINET-AS-AP - Kasetsart University, ",nginx,,0,False
+popular,www.dlt.go.th,False,N,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,,,0,False
+popular,vsinter.rd.go.th,False,B,,,,,,"RD-TH-AS-AP - The Revenue Department, TH",,,0,False
+popular,www.hardwarehouse.co.th,False,P,,,,,,PROENNET-AS - Proen Corp Public Company ,Apache,,0,False
+popular,www.mea.or.th,False,N,,,,,,MEA-AS-AP - Metropolitan Electricity Aut,,,0,False
+popular,thephub.in.th,True,P,,,,,,AS-HOSTINGER - Hostinger International L,hcdn,,0,False
+popular,www.sp2.go.th,False,N,,,,,,"DRAGONHISPEED-AS-AP - dragonhispeed, TH",nginx,,0,False
+popular,bank-crux-33,False,B,,,,,,(withheld),(withheld),(withheld),0,False
+popular,www.spu.ac.th,False,N,,,,,,"radware - Radware Ltd, IL",,,0,False
+popular,bank-crux-13,True,P,Imperva,Imperva,Imperva,Imperva,Imperva,(withheld),(withheld),(withheld),4,False
+popular,www.bu.ac.th,False,N,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,,,0,False
+popular,wcfp.sso.go.th,False,disputed,,,,,,SOCIAL-TH - 88/28 Moo 4 Tiwanont Road No,,,0,False
+popular,bank-crux-37,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,(withheld),(withheld),(withheld),3,False
+popular,hoka.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.gwm.co.th,True,N,Fastly,Fastly,,Fastly,Fastly,"FASTLY - Fastly, Inc., US",,cdn.adobeaemcloud.com adobe-aem.map.fastly.net,3,True
+popular,www.business-idea.co.th,False,N,,,,,,"DIGITALOCEAN-ASN - DigitalOcean, LLC, US",Apache/2,,0,False
+popular,process4.gprocurement.go.th,False,B,,,,,,CGD-AS-TH-AP - Comptroller General_s Dep,,,0,False
+popular,program.sesaorb.go.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.cosmenet.in.th,False,N,,,,,,"NIPA-AS-TH - NIPA TECHNOLOGY CO., LTD, T",nginx,server01.cosmenet.in.th,0,False
+popular,phc-learning.hss.moph.go.th,False,S,,,,,,SYMPHONY-AP-TH - Symphony Communication ,,,0,False
+popular,pharmacy.mahidol.ac.th,False,N,,,,Akamai,,"TOT-NET - TOT Public Company Limited, TH",,pharmacy.mahidol.ac.th.edgesuite.net a307.dscb.akamai.net,1,True
+popular,xn--72c5abh2bf8icw0m9d.doe.go.th,False,P,,,,,,GITS-TH-AS-AP - Government Information T,nginx,,0,False
+popular,www.msig-thai.com,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",nginx,xu8xoge.x.incapdns.net,4,False
+popular,core.bata.co.th,False,S,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,Apache,,0,False
+popular,ppim.pea.co.th,False,B,,,,,,PEATHAILAND-AS-AP - Provincial Electrici,,,0,False
+popular,www.pizzahut.co.th,True,P,,,CloudFront,,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",nginx,,1,True
+popular,www.dsi.go.th,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",nginx,juik25w.ng.impervadns.net,4,False
+popular,www.pim.ac.th,False,N,,,,,,"HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK",CW,,0,False
+popular,fi-gl.livingjoy.co.th,True,S,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.student.co.th,False,disputed,,,,,,CLOUDFORESTCOLTD-AS-AP - CLOUDFOREST CO.,SDC,,0,False
+popular,login.ticketmaster.co.th,True,P,,,CloudFront,,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",awselb/2.0,,1,True
+popular,www.reg.cmu.ac.th,True,P,,,,,,"CMU-TH-AP - Chiang Mai University, TH",nginx,proxy.reg.cmu.ac.th,0,False
+popular,lms.ntplc.co.th,False,S,,,,,,TOT-IDC-AS-AP - Internet Data Center Ser,nginx/1.18.0 (Ubuntu),,0,False
+popular,tm47.immigration.go.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.columbia.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,shops.myshopify.com,3,False
+popular,www.residences.in.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,swis.montfort.ac.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,transport.dit.go.th,True,B,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.hoteljob.in.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,swis.sl.ac.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.gungallery.in.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,ucapps4.nhso.go.th,False,I,,,,,,TOT-LLI-AS-AP - TOT Public Company Limit,,,0,False
+popular,xshot.winwin.co.th,False,disputed,,,,,,PROENNET-AS - Proen Corp Public Company ,nginx/1.20.1,,0,False
+popular,tvl.safety.co.th,True,S,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",Lotus-Domino,rrtczaq.ng.impervadns.net,4,False
+popular,su-mooc.su.ac.th,True,P,,,,,,"UNINET-AS-SU-AP - Silpakorn University, ",nginx,,0,False
+popular,tcl99web.transport.co.th,False,disputed,,,,,,INET-TH-AS - Internet Thailand Company L,nginx/1.14.1,,0,False
+popular,www.bb.go.th,True,N,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,www.bb.go.th.cdn.cloudflare.net,4,False
+popular,food.fda.moph.go.th,False,N,,,,,,"TRUEINTERNET-AS-AP - TRUE INTERNET Co.,L",nginx,,0,False
+popular,www.ford.co.th,True,N,,,Akamai,Akamai,Akamai,GLOBAL-TRANSIT-TOT-IIG-TH - TOT Public C,AkamaiGHost,www.ford.co.th.edgekey.net e6037.dscx.akamaiedge.net,2,True
+popular,www.qualityexpress.co.th,False,N,,,,,,NTPCL-AS-AP - National Telecom Public Co,nginx,,0,False
+popular,officer.thaipoliceonline.go.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.gogoprint.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,offdsc.kph.go.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,op.nhso.go.th,False,I,,,,,,TOT-LLI-AS-AP - TOT Public Company Limit,,,0,False
+popular,dictionary.orst.go.th,False,N,,,,,,GITS-TH-AS-AP - Government Information T,Apache,,0,False
+popular,onetracksmart.onelink.co.th,False,disputed,,,,,,PROENNET-AS - Proen Corp Public Company ,nginx,,0,False
+popular,v6gas.inspection.dlt.go.th,False,disputed,,,,,,UIH-RBL-AS-AP - United Information Highw,Caddy,,0,False
+popular,nonhr.moph.go.th,True,S,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,nonhr.moph.go.th.cdn.cloudflare.net,4,False
+popular,th.yanhee.net,False,N,,,,,,INET-TH-AS - Internet Thailand Company L,Microsoft-IIS/8.5,,0,False
+popular,www.firstchoice.co.th,True,N,Imperva,Imperva,Imperva,Imperva,Imperva,"INCAPSULA - Incapsula Inc, US",,g6qfhrx.ng.impervadns.net,4,False
+popular,ursa2.bu.ac.th,False,disputed,,,,,,SBN-AWN-AS-02-AP - SBN-ISP/AWN-ISP and S,,,0,False
+popular,www.pwa.co.th,False,N,,,,,,PWA-AS-TH - Provincial waterworks author,Microsoft-IIS/8.5,pwa.co.th,0,False
+popular,www.finearts.go.th,False,N,,,,,,COMNET-TH - KSC Commercial Internet Co. ,XXXXXX,,0,False
+popular,www.es.co.th,False,disputed,,,,,,CSLOXINFO-AS-AP - CS LOXINFO PUBLIC COMP,Microsoft-IIS/10.0,,0,False
+popular,www.rev.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,shops.myshopify.com,3,False
+popular,www.fazwaz.co.th,True,disputed,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.bigcamera.co.th,False,P,,,,,,BANGMODENTERPRISE-TH - Bangmod Enterpris,nginx/1.28.0,,0,False
+popular,vbs.truevisions.co.th,True,disputed,,,CloudFront,CloudFront,CloudFront,"AMAZON-02 - Amazon.com, Inc., US",,d1l2fbh773h1m7.cloudfront.net,2,True
+popular,www.sys.oop.cmu.ac.th,False,S,,,,,,"CMU-TH-AP - Chiang Mai University, TH",nginx,,0,False
+popular,www.auct.co.th,True,P,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,vmdrug.co.th,True,B,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False
+popular,www.bathandbodyworks.co.th,False,P,Cloudflare,Cloudflare,Cloudflare,Cloudflare,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,commcloud.prod-blfz-bathandbodyworks-co-th.cc-ecdn.net commcloud.prod-blfz-batha,4,False
+popular,berthongsuk.in.th,True,N,Cloudflare,Cloudflare,Cloudflare,,Cloudflare,"CLOUDFLARENET - Cloudflare, Inc., US",cloudflare,,3,False

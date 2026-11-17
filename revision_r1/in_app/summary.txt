@@ -1,0 +1,7 @@
+iPhone (iOS 26.6.2), 11-12 Nov 2026, one capture of <=180 s per app (two for ThaID), first author's own accounts;
+only cleartext handshake fields kept, raw captures deleted, third-party hosts not reported.
+Own-domain connections: 336, of which PQ negotiated 103 (Paotang 75).
+Where the app offered X25519MLKEM768 to a host found statically and reached by the scanner, the scanner's PQ status
+matched the in-app outcome in 102 of 102 connections.
+Connections with a classical-only offer to a host the scanner found PQ-capable: 49 (Tang Rat 24, banking app C 25).
+Connections to hosts not found by static extraction: 149 of 336.

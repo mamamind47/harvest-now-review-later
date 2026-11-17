@@ -10,7 +10,7 @@ The study measures whether the web endpoints of 288 Thai banks, insurers, hospit
 python3 recompute.py
 ```
 
-This prints the headline figures of Sections 4.1–4.5 from the released data, including the server-software breakdown, Wilson intervals and the matched within-organisation comparison. It needs Python 3 and no extra packages.
+This prints the headline figures of Sections 4.1–4.5 from the released data, including the server-software breakdown, Wilson intervals and the matched within-organisation comparison. It needs Python 3 and no extra packages. It reproduces the figures of the originally submitted version; the revised manuscript removes five hosts (see *Revision R1* below), which changes counts by at most one host per cell, for example homepages 127/250 instead of 128/252.
 
 ## Contents
 
@@ -22,7 +22,7 @@ This prints the headline figures of Sections 4.1–4.5 from the released data, i
 | `pipeline/extract_hosts.py` | Static hostname extraction from Android packages, with signer verification via `apksigner`. |
 | `frame/frame.csv` | The sampling frame: 288 organisations with their homepage hosts and the list each came from. |
 | `coding/CODEBOOK.md`, `CODEBOOK_TH.md` | Codebook for classifying candidate endpoints (English and Thai). |
-| `coding/endpoint_codes.csv` | Codes for the 93 candidate endpoints, assigned by an AI model applying the codebook and spot-checked informally by the first author (see the paper, Section 3.2). |
+| `coding/endpoint_codes.csv` | Codes for the 93 candidate endpoints, assigned by an AI model applying the codebook (see the paper, Section 3.2). Blind human re-codes of the 78 Thai-facing candidates are in `revision_r1/human_validation/`. |
 | `data/web_hosts.csv` | Per-host results for all web hosts at both vantage points. |
 | `data/app_aggregates.csv` | Per-app counts of service and content hosts and how many negotiated PQ. |
 | `data/app_unique_host_totals.csv` | App-host totals counting each host once, even if several apps reference it. The paper's app figures use this file. |
@@ -35,6 +35,24 @@ This prints the headline figures of Sections 4.1–4.5 from the released data, i
 - `kx_nt`: the group that was negotiated.
 - `cdn_nt`: whether the host sits behind a TLS-terminating CDN (Cloudflare, Akamai, Imperva, Fastly or CloudFront).
 - `server_family_nt`: server software named in the HTTP `Server` header (nginx, Apache, IIS, other, or not disclosed). Self-reported and unverified.
+
+## Revision R1 (November 2026)
+
+Materials added in response to the reviewers, in `revision_r1/`. Section numbers refer to the revised manuscript.
+
+| Path | What it is |
+|---|---|
+| `human_validation/web_endpoint_codes_r1.csv` | AI and blind human codes for the 78 Thai-facing candidate endpoints (`endpoint_id` matches `coding/endpoint_codes.csv`), with the evidence the human used, a confidence level and the reason for any unclassifiable code (Section 3.5). |
+| `human_validation/popular_host_codes_r1.csv` | Both AI coders' codes and the human code for a stratified sample of 160 popular hosts, with sampling stratum and weight. |
+| `human_validation/app_host_confusion_r1.csv` | AI against human service/content classes for the 118 app hosts, as counts only (app hostnames are not released). |
+| `human_validation/validation.txt` | Confusion matrices, agreement, κ, and the effect of the human codes on the headline rates (Section 4.7). |
+| `clustering/cluster_stats.txt` | Cluster-bootstrap intervals and GEE results for every headline comparison (Section 3.7). |
+| `cdn_attribution/` | CDN signals per web and popular host (ASN of first and of any address, headers, CNAME chain) and the recomputation under alternative attributions (Section 4.8). |
+| `in_app/` | Per-app summary of handshakes observed in app use on iOS: main host (government apps only), connections, hybrid offers and negotiated group (Section 4.5). Raw captures were not retained. |
+| `cross_country/` | Per-host results for 22,616 popular hosts in nine countries, scanned from Bangkok on 11 November 2026, and the country summary (Section 4.9). |
+| `scripts/` | The analysis scripts. Several read inputs that are withheld for the reasons below, so they document the method rather than run here. |
+
+During the revision, two abroad-facing hosts and two redirect targets outside the frame were removed from the web sample, and one host outside the selection rule from the popular sample; `data/` still holds the files of the original submission. Pseudonyms are unchanged; in the in-app summary, banking apps C and I belong to the same bank.
 
 ## What is not released, and why
 

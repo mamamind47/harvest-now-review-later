@@ -1,0 +1,10 @@
+app,main_host,connections,app_offered_hybrid,pq_negotiated,negotiated
+banking app I,withheld,9,9,0,TLS 1.2
+banking app C,withheld,30,5,5,X25519MLKEM768 (5) / X25519 (25)
+banking app D,withheld,6,6,0,TLS 1.2
+banking app E,withheld,16,16,0,TLS 1.2 (12) / QUIC unanswered (4)
+banking app J,withheld,35,35,0,TLS 1.2
+Paotang,withheld,42,42,42,X25519MLKEM768 (QUIC)
+ThaID,imauth.bora.dopa.go.th,73,41,0,X25519
+Tang Rat,czp.apps.go.th,24,0,0,X25519
+Kor Yor Sor Connect,api.dsl.studentloan.or.th,7,7,0,TLS 1.2

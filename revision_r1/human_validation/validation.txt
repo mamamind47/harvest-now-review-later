@@ -1,0 +1,109 @@
+Item 1. Human validation of the AI codes. One human coder, blind to the AI codes, PQ status and CDN; coding finished 17 Nov 2026.
+Rows coded from the live page unless noted; X/U reasons mapped from the coder's notes (see merged.csv).
+
+== A. Organisational web endpoints (census of the 78 Thai-facing candidates; AI = Claude, the operative codes)
+
+   confusion matrix (counts; rows = AI, columns = human)
+      AI \ human         P       I       B       S       N       X   total
+      P                 29       2       0       0       9       4      44
+      I                  0       2       0       1       1       0       4
+      B                  2       0       4       2       1       2      11
+      S                  1       0       0       6       0       5      12
+      N                  0       0       1       0       2       0       3
+      X                  0       0       0       1       0       3       4
+      total             32       4       5      10      13      14      78
+   exact agreement 59.0% [48.7-70.5]   Cohen's kappa 0.43
+   excluding rows either side left unclassifiable (n=63): agreement 68.3%, kappa 0.50
+   human high-confidence rows only (n=57): agreement 73.7%
+   per-class (human reference): P: AI recall 91% (n=32), I: AI recall 50% (n=4), B: AI recall 80% (n=5), S: AI recall 60% (n=10), N: AI recall 15% (n=13), X: AI recall 21% (n=14)
+   personal-data group (P or I): AI 48, human 36, both 33; sensitivity 91.7%, specificity 64.3%, PPV 68.8%
+   human-unclassifiable rows by reason: X/ambiguous 2, X/error 6, X/unreachable 6
+   human evidence: {'live': 66, '-': 12}; confidence: {'high': 57, '-': 12, 'low': 9}
+
+== B. App-referenced hosts (census of 118 non-test hosts; AI = Claude's service/content label)
+
+   confusion matrix (counts; rows = AI, columns = human)
+      AI \ human         S       C       U   total
+      S                 46       9       0      55
+      C                  4      51       1      56
+      U                  3       4       0       7
+      total             53      64       1     118
+   exact agreement 82.2% [74.6-89.0]   Cohen's kappa 0.67
+   excluding rows either side left unclassifiable (n=110): agreement 88.2%, kappa 0.76
+   human high-confidence rows only (n=110): agreement 84.5%
+   per-class (human reference): S: AI recall 87% (n=53), C: AI recall 80% (n=64), U: AI recall 0% (n=1)
+   human-unclassifiable rows by reason: U/error 1
+   human evidence: {'name': 56, 'live': 61, '-': 1}; confidence: {'low': 7, 'high': 110, '-': 1}
+
+== C. Popular hosts (stratified sample of 160; frame = 992 hosts)
+
+  -- coder Claude
+
+   confusion matrix (weighted to the frame; rows = AI, columns = human)
+      AI \ human         P       I       B       S       N       X   total
+      P              199.0     3.0     3.0     8.9    41.6     3.0   258.4
+      I               21.1     6.8     0.0     3.8    11.4     3.8    46.9
+      B               32.2     0.0    15.1     3.0    16.4     3.0    69.6
+      S               81.2    56.7     0.0   148.7     3.0     0.0   289.7
+      N               32.3     3.0     3.0    13.2   197.8     0.0   249.2
+      X               14.8     6.3     0.0    19.1    15.7    22.4    78.2
+      total          380.6    75.8    21.0   196.7   285.8    32.1   992.0
+   exact agreement 59.5% [51.4-67.2]   Cohen's kappa 0.47
+   excluding rows either side left unclassifiable (n=132): agreement 62.8%, kappa 0.49
+   human high-confidence rows only (n=142): agreement 59.0%
+   per-class (human reference): P: AI recall 52% (n=60), I: AI recall 9% (n=12), B: AI recall 72% (n=6), S: AI recall 76% (n=27), N: AI recall 69% (n=45), X: AI recall 70% (n=10)
+   personal-data (P/I), weighted: sensitivity 50.4%, specificity 85.9%, PPV 75.3%; prevalence by Claude 30.8% vs by human 46.0% [38.3-53.6]
+
+  -- coder Codex
+
+   confusion matrix (weighted to the frame; rows = AI, columns = human)
+      AI \ human         P       I       B       S       N       X   total
+      P              196.1     0.0     5.9    14.8    65.2     8.9   290.8
+      I               18.1     3.8     0.0     9.7    11.4     3.8    46.8
+      B               38.1     5.9    12.1     3.0     7.5     0.0    66.7
+      S              101.9    56.7     0.0   142.8     8.9     5.9   316.2
+      N               26.4     0.0     3.0    10.2   183.1     0.0   222.7
+      X                0.0     9.3     0.0    16.1     9.8    13.6    48.8
+      total          380.6    75.8    21.0   196.7   285.8    32.1   992.0
+   exact agreement 55.6% [47.7-63.0]   Cohen's kappa 0.41
+   excluding rows either side left unclassifiable (n=139): agreement 58.2%, kappa 0.43
+   human high-confidence rows only (n=142): agreement 55.5%
+   per-class (human reference): P: AI recall 52% (n=60), I: AI recall 5% (n=12), B: AI recall 58% (n=6), S: AI recall 73% (n=27), N: AI recall 64% (n=45), X: AI recall 42% (n=10)
+   personal-data (P/I), weighted: sensitivity 47.8%, specificity 77.7%, PPV 64.6%; prevalence by Codex 34.0% vs by human 46.0% [38.6-53.4]
+
+  -- by stratum (unweighted): human agrees with the agreed AI code / with either coder in the disagreement stratum
+   agree_B    n= 10  agree 2  human codes {'P': 7, 'N': 1, 'B': 2}
+   agree_I    n= 10  agree 1  human codes {'N': 3, 'P': 4, 'S': 1, 'X': 1, 'I': 1}
+   agree_N    n= 20  agree 17  human codes {'N': 17, 'S': 1, 'P': 2}
+   agree_P    n= 25  agree 20  human codes {'P': 20, 'S': 1, 'N': 4}
+   agree_S    n= 25  agree 13  human codes {'P': 7, 'I': 5, 'S': 13}
+   agree_X    n= 10  agree 4  human codes {'S': 3, 'N': 2, 'X': 4, 'I': 1}
+   disagree   n= 60  = Claude 24, = Codex 11, neither 25
+   human-unclassifiable rows by reason: X/ambiguous 1, X/blank 2, X/error 5, X/retired 1, X/unreachable 1
+   human evidence: {'live': 151, '-': 9}; confidence: {'high': 142, '-': 10, 'low': 8}
+
+== Headline results under AI vs human codes (PQ = X25519MLKEM768 in the original scans)
+   A web endpoints              PD by AI Claude                                    n= 47  PQ  36.2% [22.4-51.0]
+   A web endpoints              PD by human                                        n= 36  PQ  41.7% [26.3-58.8]
+   A web endpoints              PD by human, high confidence                       n= 36  PQ  41.7% [25.9-57.9]
+   A web endpoints              PD by human P/I or X (worst case X counted as PD)  n= 46  PQ  41.3% [27.3-55.6]
+   A web endpoints              non-PD by human (B/S/N)                         n= 26  PQ  38.5%
+   C popular frame (weighted)   PD by AI Claude                                    n= 50  PQ  25.6% [12.6-39.5]
+   C popular frame (weighted)   PD by AI Codex                                     n= 61  PQ  34.5% [21.9-48.1]
+   C popular frame (weighted)   PD by human                                        n= 72  PQ  24.6% [14.1-35.7]
+   C popular frame (weighted)   PD by human, high confidence                       n= 69  PQ  24.5% [14.1-36.4]
+   C popular frame (weighted)   PD by human P/I or X (worst case X counted as PD)  n= 82  PQ  24.4% [14.2-35.3]
+   C popular frame (weighted)   non-PD by human (B/S/N)                         n= 78  PQ  43.5%
+   B app hosts                  AI service                                           n= 55  PQ  30.9% [19.6-43.4]
+   B app hosts                  human service                                        n= 53  PQ  35.8% [22.8-49.1]
+   B app hosts                  AI content                                           n= 56  PQ  66.1% [52.9-78.2]
+   B app hosts                  human content                                        n= 64  PQ  60.9% [48.6-72.6]
+   (hosts with no reachable scan record are left out: A 6, B 0, C 0)
+
+== C: paired difference and difference estimator for the frame (PD = P or I)
+   ai_claude  exact frame PQ|PD  37.4% (302 hosts); human minus AI on the sample  -1.0 pp [-11.8 to +9.6]; human-coded frame estimate  36.5% [25.7-47.0]
+   ai_codex   exact frame PQ|PD  43.4% (341 hosts); human minus AI on the sample  -9.9 pp [-20.3 to +0.6]; human-coded frame estimate  33.5% [23.1-44.0]
+   A web: human minus AI  +5.5 pp [-3.3 to +14.6]
+   B app service hosts: human minus AI  +4.9 pp [-2.7 to +12.9]
+   B service minus content gap under ai_claude: -35.2 pp [-51.7 to -16.8]
+   B service minus content gap under human    : -25.1 pp [-43.4 to -7.6]

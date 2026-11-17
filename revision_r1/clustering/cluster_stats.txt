@@ -1,0 +1,81 @@
+== 1. Organisational web sample (cluster = organisation; NT vantage, 26 Sep)
+   all reachable web hosts            154/320 =  48.1% | naive Wilson 42.7-53.6 | cluster-bootstrap 41.2-55.1 | 234 clusters, 125 with any PQ host (53.4%) | ICC 0.74, design effect 1.27
+   homepages                          127/250 =  50.8% | naive Wilson 44.6-56.9 | cluster-bootstrap 44.4-57.5 | 234 clusters, 122 with any PQ host (52.1%) | ICC 0.75, design effect 1.05
+   personal-data endpoints (P+I)      16/46 =  34.8% | naive Wilson 22.7-49.2 | cluster-bootstrap 20.5-52.1 | 36 clusters, 15 with any PQ host (41.7%) | ICC 0.79, design effect 1.22
+   CDN-fronted                        148/152 =  97.4% | naive Wilson 93.4-99.0 | cluster-bootstrap 94.5-99.4 | 123 clusters, 119 with any PQ host (96.7%) | ICC 1.00, design effect 1.24
+   other                              6/168 =   3.6% | naive Wilson  1.6- 7.6 | cluster-bootstrap  1.1- 6.6 | 119 clusters, 6 with any PQ host (5.0%) | ICC 0.61, design effect 1.25
+   CDN-fronted vs other (all web hosts)
+      difference +93.8 pp; organisation-cluster bootstrap 95% CI +89.6 to +97.3 (234 clusters, 10000 valid resamples)
+      GEE: OR 988.69 (95% CI 271.01-3606.93), robust p = 1.6e-25, working corr 0.01
+      cluster level: 119/123 clusters with any PQ host vs 6/119
+      (naive host-level test in the submitted paper: Fisher p < 1e-70)
+   homepages vs personal-data endpoints
+      difference +16.0 pp; organisation-cluster bootstrap 95% CI -0.4 to +30.2 (234 clusters, 10000 valid resamples)
+      GEE: OR 1.27 (95% CI 0.78-2.06), robust p = 0.34, working corr 0.70
+      cluster level: 122/234 clusters with any PQ host vs 15/36
+      (naive host-level test in the submitted paper: Fisher p = 0.054)
+      GEE adjusted for CDN (personal-data endpoint vs homepage): OR 0.56 (95% CI 0.25-1.28), robust p = 0.17
+   CDN-fronted hosts only: homepages 121/125 vs personal-data 16/16
+   other hosts only: homepages 6/125 vs personal-data 0/30
+
+== 2. App-referenced hosts (cluster = registrable domain of the host)
+   service hosts                      17/55 =  30.9% | naive Wilson 20.3-44.0 | cluster-bootstrap 19.5-44.0 | 27 clusters, 13 with any PQ host (48.1%) | ICC 0.06, design effect 1.06
+   content hosts                      37/56 =  66.1% | naive Wilson 53.0-77.1 | cluster-bootstrap 48.3-80.9 | 32 clusters, 21 with any PQ host (65.6%) | ICC 0.58, design effect 1.43
+   service vs content hosts
+      difference -35.2 pp; organisation-cluster bootstrap 95% CI -51.9 to -16.5 (45 clusters, 10000 valid resamples)
+      GEE: OR 0.33 (95% CI 0.17-0.67), robust p = 0.002, working corr 0.24
+      cluster level: 13/27 clusters with any PQ host vs 21/32
+      (naive host-level test in the submitted paper: Fisher p = 0.0003)
+      GEE adjusted for CDN (service vs content): OR 0.56 (95% CI 0.18-1.68), robust p = 0.3
+   sensitivity, cluster = app (first app that referenced the host):
+   service vs content hosts (cluster = app)
+      difference -35.2 pp; organisation-cluster bootstrap 95% CI -49.7 to -16.1 (20 clusters, 10000 valid resamples)
+      GEE: OR 0.55 (95% CI 0.26-1.17), robust p = 0.12, working corr 0.34
+      cluster level: 11/15 clusters with any PQ host vs 14/19
+   within-app paired view: 15 apps with both kinds of host; service rate lower in 6, higher in 4, tied in 5; exact sign test p = 0.754
+   composition: CDN share service 19/55, content 38/56
+   CDN-fronted: service 13/19 | content 34/38
+   other: service 4/36 | content 3/18
+
+== 3. Popular-host sample (cluster = registrable domain; 1039 reachable hosts in 576 domains)
+   all reachable popular hosts        405/1039 =  39.0% | naive Wilson 36.1-42.0 | cluster-bootstrap 34.9-43.3 | 576 clusters, 292 with any PQ host (50.7%) | ICC 0.47, design effect 1.38
+ -- codes: consensus
+   personal-data (P+I)                119/280 =  42.5% | naive Wilson 36.8-48.4 | cluster-bootstrap 35.3-50.2 | 192 clusters, 98 with any PQ host (51.0%) | ICC 0.62, design effect 1.29
+   public-facing (P)                  116/238 =  48.7% | naive Wilson 42.5-55.1 | cluster-bootstrap 41.4-56.2 | 177 clusters, 97 with any PQ host (54.8%) | ICC 0.51, design effect 1.18
+   institutional (I)                  3/42 =   7.1% | naive Wilson  2.5-19.0 | cluster-bootstrap  0.0-18.8 | 22 clusters, 3 with any PQ host (13.6%) | ICC 1.00, design effect 1.91
+   P+I: CDN-fronted vs other
+      difference +84.3 pp; organisation-cluster bootstrap 95% CI +77.4 to +90.3 (192 clusters, 10000 valid resamples)
+      GEE: OR 168.92 (95% CI 54.97-519.06), robust p = 3.4e-19, working corr 0.11
+      cluster level: 80/83 clusters with any PQ host vs 20/117
+   P vs I
+      difference +41.6 pp; organisation-cluster bootstrap 95% CI +28.2 to +52.5 (192 clusters, 10000 valid resamples)
+      GEE: OR 4.69 (95% CI 1.73-12.73), robust p = 0.0024, working corr 0.35
+      cluster level: 97/177 clusters with any PQ host vs 3/22
+ -- codes: Claude
+   personal-data (P+I)                126/324 =  38.9% | naive Wilson 33.7-44.3 | cluster-bootstrap 32.2-45.9 | 217 clusters, 102 with any PQ host (47.0%) | ICC 0.60, design effect 1.30
+   public-facing (P)                  119/266 =  44.7% | naive Wilson 38.9-50.7 | cluster-bootstrap 37.9-51.8 | 199 clusters, 100 with any PQ host (50.3%) | ICC 0.48, design effect 1.16
+   institutional (I)                  7/58 =  12.1% | naive Wilson  6.0-22.9 | cluster-bootstrap  4.2-24.4 | 29 clusters, 7 with any PQ host (24.1%) | ICC 0.85, design effect 1.85
+   P+I: CDN-fronted vs other
+      difference +85.7 pp; organisation-cluster bootstrap 95% CI +79.4 to +91.2 (217 clusters, 10000 valid resamples)
+      GEE: OR 201.21 (95% CI 65.38-619.23), robust p = 2.3e-20, working corr 0.13
+      cluster level: 83/86 clusters with any PQ host vs 21/142
+   P vs I
+      difference +32.7 pp; organisation-cluster bootstrap 95% CI +19.1 to +43.1 (217 clusters, 10000 valid resamples)
+      GEE: OR 2.79 (95% CI 1.36-5.72), robust p = 0.005, working corr 0.38
+      cluster level: 100/199 clusters with any PQ host vs 7/29
+ -- codes: Codex
+   personal-data (P+I)                161/362 =  44.5% | naive Wilson 39.4-49.6 | cluster-bootstrap 37.7-51.5 | 237 clusters, 128 with any PQ host (54.0%) | ICC 0.60, design effect 1.32
+   public-facing (P)                  151/303 =  49.8% | naive Wilson 44.2-55.4 | cluster-bootstrap 43.1-56.7 | 218 clusters, 123 with any PQ host (56.4%) | ICC 0.56, design effect 1.22
+   institutional (I)                  10/59 =  16.9% | naive Wilson  9.5-28.5 | cluster-bootstrap  5.6-31.6 | 31 clusters, 7 with any PQ host (22.6%) | ICC 0.64, design effect 1.58
+   P+I: CDN-fronted vs other
+      difference +84.2 pp; organisation-cluster bootstrap 95% CI +77.9 to +89.6 (237 clusters, 10000 valid resamples)
+      GEE: OR 206.26 (95% CI 68.45-621.55), robust p = 2.8e-21, working corr 0.12
+      cluster level: 105/108 clusters with any PQ host vs 26/141
+   P vs I
+      difference +32.9 pp; organisation-cluster bootstrap 95% CI +16.3 to +47.0 (237 clusters, 10000 valid resamples)
+      GEE: OR 2.26 (95% CI 1.11-4.62), robust p = 0.025, working corr 0.43
+      cluster level: 123/218 clusters with any PQ host vs 7/31
+ -- sector rates among consensus P+I hosts (cluster bootstrap)
+   ecommerce                          46/64 =  71.9% | naive Wilson 59.9-81.4 | cluster-bootstrap 58.1-85.5 | 57 clusters, 43 with any PQ host (75.4%) | ICC 1.00, design effect 1.12
+   gov                                17/49 =  34.7% | naive Wilson 22.9-48.7 | cluster-bootstrap 18.4-51.0 | 30 clusters, 11 with any PQ host (36.7%) | ICC 0.50, design effect 1.32
+   education                          19/70 =  27.1% | naive Wilson 18.1-38.5 | cluster-bootstrap 15.1-40.5 | 47 clusters, 15 with any PQ host (31.9%) | ICC 0.51, design effect 1.25
