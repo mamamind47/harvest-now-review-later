@@ -10,7 +10,7 @@ The study measures whether the web endpoints of 288 Thai banks, insurers, hospit
 python3 recompute.py
 ```
 
-This prints the headline figures of Sections 4.1–4.5 from the released data, including the server-software breakdown, Wilson intervals and the matched within-organisation comparison. It needs Python 3 and no extra packages. It reproduces the figures of the originally submitted version; the revised manuscript removes five hosts (see *Revision R1* below), which changes counts by at most one host per cell, for example homepages 127/250 instead of 128/252.
+This prints the headline figures of Sections 4.1–4.5 from the released data, including the server-software breakdown, Wilson intervals and the matched within-organisation comparison. It needs Python 3 and no extra packages. The app and popular-host figures match the paper. The web figures are those of the originally submitted version; the paper removes four more web hosts (see *Revision R1* below), so some counts differ slightly, for example homepages 127/250 instead of 128/252.
 
 ## Contents
 
@@ -26,7 +26,7 @@ This prints the headline figures of Sections 4.1–4.5 from the released data, i
 | `data/web_hosts.csv` | Per-host results for all web hosts at both vantage points. |
 | `data/app_aggregates.csv` | Per-app counts of service and content hosts and how many negotiated PQ. |
 | `data/app_unique_host_totals.csv` | App-host totals counting each host once, even if several apps reference it. The paper's app figures use this file. |
-| `data/popular_hosts.csv` | CrUX-derived popular-host sample: Thailand list, August 2026, top 10,000, `.th` or frame-organisation domains (1,103 unique hosts selected). The file has one row per host reachable on 3 October 2026 (1,040), with CDN attribution and the role and sector codes of two independent AI coders (`coding/AI_CODING_INSTRUCTIONS.md`). Hosts are unweighted. Bank hosts appear as `bank-crux-NN`. |
+| `data/popular_hosts.csv` | CrUX-derived popular-host sample: Thailand list, August 2026, top 10,000, `.th` or frame-organisation domains (1,102 unique hosts after removing one outside the selection rule). The file has one row per host reachable on 3 October 2026 (1,039), with CDN attribution and the role and sector codes of two independent AI coders (`coding/AI_CODING_INSTRUCTIONS.md`). Hosts are unweighted. Bank hosts appear as `bank-crux-NN`. |
 
 ### Columns of `data/web_hosts.csv`
 
@@ -52,7 +52,7 @@ Materials added in response to the reviewers, in `revision_r1/`. Section numbers
 | `cross_country/` | Per-host results for 22,616 popular hosts in nine countries, scanned from Bangkok on 11 November 2026, and the country summary (Section 4.9). |
 | `scripts/` | The analysis scripts. Several read inputs that are withheld for the reasons below, so they document the method rather than run here. |
 
-During the revision, two abroad-facing hosts and two redirect targets outside the frame were removed from the web sample, and one host outside the selection rule from the popular sample; `data/` still holds the files of the original submission. Pseudonyms are unchanged; in the in-app summary, banking apps C and I belong to the same bank.
+During the revision, two abroad-facing hosts and two redirect targets outside the frame were removed from the web sample, and one host outside the selection rule from the popular sample; `data/web_hosts.csv` still holds the web sample of the original submission, while `data/popular_hosts.csv` now matches the paper (1,039 hosts; `dcs2w.honda.th.com` was removed in December 2026). Pseudonyms are unchanged; in the in-app summary, banking apps C and I belong to the same bank.
 
 **Correction (December 2026).** Two errors in the human-validation files were fixed after acceptance. No conclusion changes.
 

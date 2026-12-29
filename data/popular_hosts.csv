@@ -104,7 +104,6 @@ eservice.labour.go.th,10000,y,True,False,P-256,TLS 1.2,other,,P,gov,I,gov
 e-report.energy.go.th,10000,n,True,False,X25519,TLS 1.3,other,,S,gov,S,gov
 saraban.swu.ac.th,10000,y,True,False,X25519,TLS 1.3,other,,S,education,S,education
 media-center.moe.go.th,10000,n,True,False,X25519,TLS 1.3,other,,N,education,N,education
-dcs2w.honda.th.com,10000,y,True,False,X25519,TLS 1.3,other,,B,other,B,other
 bank-crux-31,1000,y,True,False,P-256,TLS 1.2,other,,P,bank,B,bank
 classic.goldtraders.or.th,5000,n,True,False,P-384,TLS 1.2,other,,N,finance-other,N,finance-other
 tedet.or.th,10000,n,True,False,X25519,TLS 1.2,other,,P,education,P,education
