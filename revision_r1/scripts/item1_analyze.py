@@ -4,10 +4,13 @@ treatment of unclassifiable cases and class-specific errors ... A confusion matr
 Input : item1_validation/frozen_20261117/{A_web_78,B_app_118,C_popular_160}.csv  (one human coder, blind to AI codes)
         item1_validation/_sealed/key.csv                                         (strata, AI codes, sampling weights)
 Output: item1_validation/results/validation.txt, merged.csv
-A and B are censuses (weight 1). C is a stratified sample of the popular-host frame (all popular hosts minus the 48
-human-checked in the submitted version): 100 rows where the two AI coders agreed (by agreed code) + 60 where they
+A and B are censuses (weight 1). C is a stratified sample of the popular-host frame (the 1,039 popular hosts minus 48
+used in an earlier human check = 991): 100 rows where the two AI coders agreed (by agreed code) + 60 where they
 disagreed; weight = stratum size / stratum sample size, so weighted figures estimate the whole frame.
 Personal-data group, as in the paper: P or I.
+Corrected December 2026: (1) the frame is 991, not 992: one host outside the selection rule had been left in the agree_B
+stratum (never sampled), so that weight is 45/10 = 4.5, not 4.6; (2) PQ rates for the web endpoints count each hostname once
+(the 78 candidate rows contain 76 hostnames).
 """
 import csv, pathlib, collections, re
 import numpy as np
@@ -42,7 +45,8 @@ for name in ("A_web_78", "B_app_118", "C_popular_160"):
         ev = r["evidence"].strip().lower()
         # rows with neither evidence nor confidence are the coder's unreachable/error rows (explained in the note)
         a1 = APP.get(k["ai_claude"], k["ai_claude"]); a2 = APP.get(k["ai_codex"], k["ai_codex"]) if k["ai_codex"] else ""
-        rows.append(dict(no=r["no"], dataset=k["dataset"], host=k["host"], stratum=k["stratum"], w=float(k["weight"]),
+        rows.append(dict(no=r["no"], dataset=k["dataset"], host=k["host"], stratum=k["stratum"],
+                         w=4.5 if k["stratum"] == "agree_B" else float(k["weight"]),   # see correction (1) above
                          human=h, evidence=ev, confidence=conf or "-", reason=reason(r["note"], h),
                          ai_claude=a1, ai_codex=a2, note=r["note"].strip().replace("\n", " ")))
         if h in ("X", "U") and not r["note"].strip():   # B113: the reason was typed into the confidence cell
@@ -60,13 +64,14 @@ def kappa(pairs, wts=None):
     return (po - pe) / (1 - pe) if pe < 1 else np.nan
 
 
-def boot(rs, stat, B=2000):
+def boot(rs, stat, B=2000, gen=None):
     """bootstrap within strata (C) or simple (A, B)"""
+    gen = gen or rng
     g = collections.defaultdict(list)
     for r in rs: g[r["stratum"] if r["dataset"] == "popular" else "all"].append(r)
     v = []
     for _ in range(B):
-        s = [x for grp in g.values() for x in (grp[j] for j in rng.integers(0, len(grp), len(grp)))]
+        s = [x for grp in g.values() for x in (grp[j] for j in gen.integers(0, len(grp), len(grp)))]
         try:
             x = stat(s)
         except ZeroDivisionError:
@@ -184,21 +189,33 @@ def pqrate(rs, sel, w=False):
     return (100 * sum(W(r) for r in s if pq[r["host"]]) / den if den else float("nan")), len(s)
 
 
+# correction (2): one row per hostname for PQ rates. These intervals use their own generator; the calls on A that follow keep
+# the shared generator in step, so the intervals of the other samples are the same as before the correction.
+seen = set(); A1 = [r for r in A if not (r["host"] in seen or seen.add(r["host"]))]
+
+
+def boot_web(stat):
+    boot(A, stat)
+    return boot(A1, stat, B=10000, gen=np.random.default_rng(20261117))
+
+
 Q("\n== Headline results under AI vs human codes (PQ = X25519MLKEM768 in the original scans)")
 for nm, rs, w in (("A web endpoints", A, False), ("C popular frame (weighted)", C, True)):
     for lab, f in (("AI Claude", lambda r: pd(r["ai_claude"])), ("AI Codex", lambda r: pd(r["ai_codex"])),
                    ("human", lambda r: pd(r["human"])), ("human, high confidence", lambda r: pd(r["human"]) and r["confidence"] == "high"),
                    ("human P/I or X (worst case X counted as PD)", lambda r: r["human"] in ("P", "I", "X"))):
         if lab == "AI Codex" and nm.startswith("A"): continue
-        v, n = pqrate(rs, f, w); lo, hi = boot(rs, lambda s: pqrate(s, f, w)[0])
+        web = rs is A
+        v, n = pqrate(A1 if web else rs, f, w); st = lambda s: pqrate(s, f, w)[0]
+        lo, hi = boot_web(st) if web else boot(rs, st)
         Q(f"   {nm:28} PD by {lab:44} n={n:3}  PQ {v:5.1f}% [{lo:.1f}-{hi:.1f}]")
-    v, n = pqrate(rs, lambda r: not pd(r["human"]) and r["human"] != "X", w)
+    v, n = pqrate(A1 if rs is A else rs, lambda r: not pd(r["human"]) and r["human"] != "X", w)
     Q(f"   {nm:28} non-PD by human (B/S/N){'':24} n={n:3}  PQ {v:5.1f}%")
 for lab, f in (("AI service", lambda r: r["ai_claude"] == "S"), ("human service", lambda r: r["human"] == "S"),
                ("AI content", lambda r: r["ai_claude"] == "C"), ("human content", lambda r: r["human"] == "C")):
     v, n = pqrate(B, f); lo, hi = boot(B, lambda s: pqrate(s, f)[0])
     Q(f"   {'B app hosts':28} {lab:52} n={n:3}  PQ {v:5.1f}% [{lo:.1f}-{hi:.1f}]")
-Q(f"   (hosts with no reachable scan record are left out: A {sum(r['host'] not in pq for r in A)}, "
+Q(f"   (hosts with no reachable scan record are left out: A {sum(r['host'] not in pq for r in A1)}, "
   f"B {sum(r['host'] not in pq for r in B)}, C {sum(r['host'] not in pq for r in C)})")
 txt2 = "\n".join(out2) + "\n"
 (O / "validation.txt").write_text(txt + txt2, encoding="utf-8"); print(txt2)
@@ -221,7 +238,7 @@ for ai, col in (("ai_claude", "code_claude"), ("ai_codex", "code_codex")):
       f"human-coded frame estimate {exact + d:5.1f}% [{exact + lo:.1f}-{exact + hi:.1f}]")
 for nm, rs in (("A web endpoints", A),):
     dif = lambda s: pqrate(s, lambda r: pd(r["human"]))[0] - pqrate(s, lambda r: pd(r["ai_claude"]))[0]
-    lo, hi = boot(rs, dif); Q(f"   A web: human minus AI {dif(rs):+5.1f} pp [{lo:+.1f} to {hi:+.1f}]")
+    lo, hi = boot_web(dif); Q(f"   A web (each hostname once): human minus AI {dif(A1):+5.1f} pp [{lo:+.1f} to {hi:+.1f}]")
 dif = lambda s: pqrate(s, lambda r: r["human"] == "S")[0] - pqrate(s, lambda r: r["ai_claude"] == "S")[0]
 lo, hi = boot(B, dif); Q(f"   B app service hosts: human minus AI {dif(B):+5.1f} pp [{lo:+.1f} to {hi:+.1f}]")
 gap = lambda s, k: pqrate(s, lambda r: r[k] == "S")[0] - pqrate(s, lambda r: r[k] == "C")[0]

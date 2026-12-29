@@ -54,6 +54,11 @@ Materials added in response to the reviewers, in `revision_r1/`. Section numbers
 
 During the revision, two abroad-facing hosts and two redirect targets outside the frame were removed from the web sample, and one host outside the selection rule from the popular sample; `data/` still holds the files of the original submission. Pseudonyms are unchanged; in the in-app summary, banking apps C and I belong to the same bank.
 
+**Correction (December 2026).** Two errors in the human-validation files were fixed after acceptance. No conclusion changes.
+
+- The popular-host validation frame is 991 hosts, not 992. The excluded host outside the selection rule had been left in one stratum (it was never sampled), so the `agree_B` weight is 4.5, not 4.6. The weighted percentages reported in the paper move by at most 0.1 points.
+- One web endpoint with an inferred personal-data function appeared twice among the 78 candidates and was counted twice in the PQ rates. Counting each hostname once, the human-minus-AI difference is +6.9 points (95% CI −1.6 to +16.0), not +5.5.
+
 ## What is not released, and why
 
 - **Banks are pseudonymised.** Bank hosts and organisations in `data/` and `coding/` appear as `bank-host-NN` and `bank-NN`, and bank subsectors are blank. Bank apps appear as `banking app A`–`N`.
