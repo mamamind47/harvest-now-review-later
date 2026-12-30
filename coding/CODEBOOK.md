@@ -1,6 +1,6 @@
 # Codebook: is this host a place where the public's personal data flows?
 
-**File to fill in:** `data_bearing_coding_han.csv` (93 rows). Fill in only the `code` column, and `note` when unsure.
+**Rows to code:** the 93 candidate endpoints. Fill in only the `code` column, and `note` when unsure.
 **Method:** open `evidence_url` in your normal browser and look at the page.
 **Do not** log in, submit a form, or enter any data.
 
@@ -27,4 +27,4 @@
 - The same host appears twice (e.g. generali.co.th and www.generali.co.th) → code both rows the same. This is a duplicate in the frame and will be deduplicated later.
 
 ## How the codes were produced
-The script tags hosts from keywords, which is noisy (vehicle booking and statistics pages got counted), so every candidate was classified against this codebook. The operative codes were assigned by an AI model (Claude, Anthropic) from each candidate's URL, anchor text, and the title and form fields of the fetched page. The first author spot-checked these organisational-sample codes informally but did not record a systematic sample. The same procedure was validated on the popular-host sample (two AI coders plus a blind human sample; see the paper, Section 3.4).
+The operative codes were assigned by an AI model (Claude, Anthropic) applying this codebook, as described in Section 3.2 of the paper. The 78 Thai-facing candidates were then re-coded by a human coder blind to the AI codes (Section 3.5; results in Section 4.7).
